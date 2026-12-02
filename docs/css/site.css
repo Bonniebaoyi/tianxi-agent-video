@@ -162,7 +162,7 @@ h2 {
   scroll-margin-top: calc(var(--header-h) + 18px);
 }
 
-h3 { margin: 0 0 6px; font-size: 1.16rem; line-height: 1.45; }
+h3 { margin: 0 0 6px; font-size: 1.16rem; line-height: 1.45; scroll-margin-top: calc(var(--header-h) + 18px); }
 
 .lede {
   margin: 0 0 0.7em;
@@ -234,7 +234,7 @@ h3 { margin: 0 0 6px; font-size: 1.16rem; line-height: 1.45; }
 
 .poster-foot.dim { color: var(--quiet); margin-top: 4px; }
 
-.section { margin-top: 56px; }
+.section { margin-top: 56px; scroll-margin-top: calc(var(--header-h) + 12px); }
 
 .hero p,
 .doc-head p,
@@ -1108,6 +1108,26 @@ table.bench a { text-underline-offset: 0.16em; }
   font-size: 0.95rem;
   border-top: 1px solid var(--line);
 }
+
+.kickoff > h3 { margin-top: 28px; }
+
+.kickoff h4 {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  line-height: 1.45;
+  font-weight: 600;
+}
+
+.kickoff ol {
+  margin: 8px 0 0;
+  padding-left: 1.35em;
+}
+
+.kickoff ol li + li { margin-top: 4px; }
+
+.kickoff .doc-card .plain-list { margin-top: 8px; }
+
+.kickoff .doc-card .plain-list + p { margin-top: 8px; }
 
 
 .video-lightbox {
