@@ -2,3 +2,4 @@
 *.mp4
 *.mov
 *.zip
+!docs/media/refs/*.mp4

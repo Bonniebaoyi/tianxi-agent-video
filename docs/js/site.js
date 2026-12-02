@@ -138,3 +138,66 @@
     });
   }
 })();
+
+
+(function () {
+  var box = document.getElementById("video-lightbox");
+  if (!box) return;
+  var video = box.querySelector("video");
+  var titleEl = document.getElementById("video-lightbox-title");
+  var cards = Array.prototype.slice.call(document.querySelectorAll("article.ref-card[data-video]"));
+  if (!video || !cards.length) return;
+  var lastFocus = null;
+
+  function openFromCard(card) {
+    var src = card.getAttribute("data-video");
+    if (!src) return;
+    lastFocus = card;
+    var poster = card.getAttribute("data-poster") || "";
+    var heading = card.querySelector(".ref-title");
+    var title = heading ? heading.textContent.trim() : "对标参考视频";
+    if (titleEl) titleEl.textContent = title;
+    video.pause();
+    video.muted = false;
+    video.poster = poster;
+    video.src = src;
+    box.hidden = false;
+    document.body.style.overflow = "hidden";
+    var closeBtn = box.querySelector(".video-lightbox-close");
+    if (closeBtn) closeBtn.focus();
+    var playPromise = video.play();
+    if (playPromise && playPromise.catch) playPromise.catch(function () {});
+  }
+
+  function closeLightbox() {
+    if (box.hidden) return;
+    video.pause();
+    video.removeAttribute("src");
+    video.load();
+    box.hidden = true;
+    document.body.style.overflow = "";
+    if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+  }
+
+  cards.forEach(function (card) {
+    card.addEventListener("click", function () {
+      openFromCard(card);
+    });
+    card.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openFromCard(card);
+      }
+    });
+  });
+
+  box.addEventListener("click", function (event) {
+    if (event.target && event.target.getAttribute && event.target.getAttribute("data-close")) {
+      closeLightbox();
+    }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") closeLightbox();
+  });
+})();
