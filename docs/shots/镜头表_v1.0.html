@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
 <title>天禧 AI 4.7 镜头表</title>
 <style>
 :root{--bg:#f7f6fb;--card:#fff;--ink:#1f1f2b;--sub:#6b6a7d;--line:#e6e4f0;--acc:#6c5ce7;--g1:#4285f4;--g2:#9b72cb;--g3:#d96570;--c1:#7f77dd;--c2:#1d9e75;--c3:#d85a30;--c4:#d4537e;--warn:#b26a00;--warnbg:#fff4de}
@@ -30,7 +32,7 @@ h1 b{background:linear-gradient(90deg,var(--g1),var(--g2),var(--g3));-webkit-bac
 .tlk{display:flex;justify-content:space-between;font-size:11px;color:var(--sub);font-family:Consolas,monospace}
 .legend{font-size:12px;color:var(--sub);margin-top:6px}
 .legend i{display:inline-block;width:14px;height:10px;border:2px dashed var(--warn);vertical-align:-1px;margin-right:4px}
-nav{position:sticky;top:0;z-index:5;background:rgba(247,246,251,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:0 -24px 20px;padding:8px 24px;display:flex;gap:5px;flex-wrap:wrap}
+nav{position:sticky;top:52px;z-index:5;background:rgba(247,246,251,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:0 -24px 20px;padding:8px 24px;display:flex;gap:5px;flex-wrap:wrap}
 nav a{font-size:12px;color:var(--ink);text-decoration:none;padding:2px 9px;border-radius:7px;border:1px solid var(--line);background:#fff}
 nav a.c{color:#fff;border:0}
 .chap{margin:36px 0 12px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
@@ -65,10 +67,21 @@ nav a.c{color:#fff;border:0}
 .g{color:var(--g2)}
 footer{color:var(--sub);font-size:13px;margin-top:36px}
 @media (max-width:820px){.bd{grid-template-columns:1fr}.bd>div+div{border-left:0;border-top:1px solid var(--line)}.tl .seg{font-size:0}}
-@media print{nav,body:before{display:none}.shot{break-inside:avoid}}
+@media print{.site-tabs,nav,body:before{display:none}.shot{break-inside:avoid}}
+
+.site-tabs{position:sticky;top:0;z-index:12;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;min-height:52px;padding:0 24px;background:rgba(247,246,251,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.site-tabs-brand{color:var(--ink);text-decoration:none;font-weight:600;letter-spacing:.04em;white-space:nowrap;font-size:15px}
+.site-tabs-nav{display:flex;gap:2px;min-width:0;overflow-x:auto}
+.site-tabs-nav a{color:#3d3f44;text-decoration:none;min-height:44px;padding:8px 10px;font-size:15px;white-space:nowrap;border:0;border-bottom:2px solid transparent;border-radius:0;display:inline-flex;align-items:center;background:transparent}
+.site-tabs-nav a:hover{color:var(--ink);border-color:transparent;background:transparent}
+.site-tabs-nav a[aria-current="page"]{color:#1a6b56;border-bottom-color:#3aa089}
 </style>
 </head>
 <body>
+<div class="site-tabs">
+<a class="site-tabs-brand" href="../index.html">天禧 Agent 宣传片</a>
+<div class="site-tabs-nav" aria-label="站点"><a href="../index.html">首页</a><a href="../benchmark.html">对标</a><a href="../feedback.html">客户意见</a><a href="镜头表_v1.0.html" aria-current="page">镜头表</a></div>
+</div>
 <div class="wrap">
 <h1><b>天禧 AI 4.7</b> 镜头表</h1>
 <p class="lead">2 分钟，4 章 23 镜。每镜写清：画面、按秒的动作顺序、屏幕上的文字、怎么接下一个镜头，以及对照谷歌片哪一段。参考图见 <a href="分镜参考板_v1.0.html">分镜参考板 v1.0</a>，每镜右上角也能直接跳过去。</p>

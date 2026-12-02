@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
 <title>天禧 AI 4.7 分镜参考板</title>
 <style>
 :root{--bg:#f7f6fb;--card:#fff;--ink:#1f1f2b;--sub:#6b6a7d;--line:#e6e4f0;--acc:#6c5ce7;--g1:#4285f4;--g2:#9b72cb;--g3:#d96570}
@@ -16,7 +18,7 @@ h1 b{background:linear-gradient(90deg,var(--g1),var(--g2),var(--g3));-webkit-bac
 .tips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .tip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--sub)}
 .tip i{font-style:normal;color:var(--acc);font-weight:600}
-nav{position:sticky;top:0;z-index:5;background:rgba(247,246,251,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:0 -24px 24px;padding:10px 24px;display:flex;gap:6px;flex-wrap:wrap}
+nav{position:sticky;top:52px;z-index:5;background:rgba(247,246,251,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:0 -24px 24px;padding:10px 24px;display:flex;gap:6px;flex-wrap:wrap}
 nav a{font-size:13px;color:var(--ink);text-decoration:none;padding:3px 10px;border-radius:8px;border:1px solid var(--line);background:#fff}
 nav a:hover{border-color:var(--acc);color:var(--acc)}
 nav a.ch{background:var(--ink);color:#fff;border-color:var(--ink)}
@@ -53,9 +55,20 @@ nav a.ch{background:var(--ink);color:#fff;border-color:var(--ink)}
 .lb button{background:#fff;color:var(--ink)}
 footer{color:var(--sub);font-size:13px;margin-top:40px}
 @media (max-width:760px){.shot{grid-template-columns:1fr}.base .two{grid-template-columns:1fr}.grid{columns:2 120px}}
+
+.site-tabs{position:sticky;top:0;z-index:12;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;min-height:52px;padding:0 24px;background:rgba(247,246,251,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.site-tabs-brand{color:var(--ink);text-decoration:none;font-weight:600;letter-spacing:.04em;white-space:nowrap;font-size:15px}
+.site-tabs-nav{display:flex;gap:2px;min-width:0;overflow-x:auto}
+.site-tabs-nav a{color:#3d3f44;text-decoration:none;min-height:44px;padding:8px 10px;font-size:15px;white-space:nowrap;border:0;border-bottom:2px solid transparent;border-radius:0;display:inline-flex;align-items:center;background:transparent}
+.site-tabs-nav a:hover{color:var(--ink);border-color:transparent;background:transparent}
+.site-tabs-nav a[aria-current="page"]{color:#1a6b56;border-bottom-color:#3aa089}
 </style>
 </head>
 <body>
+<div class="site-tabs">
+<a class="site-tabs-brand" href="../index.html">天禧 Agent 宣传片</a>
+<div class="site-tabs-nav" aria-label="站点"><a href="../index.html">首页</a><a href="../benchmark.html">对标</a><a href="../feedback.html">客户意见</a><a href="镜头表_v1.0.html" aria-current="page">镜头表</a></div>
+</div>
 <div class="wrap">
 <h1><b>天禧 AI 4.7</b> 分镜参考板</h1>
 <p class="lead">按分镜总览图的 4 章 23 个镜头，逐镜列出 Pinterest 参考图。风格向之前复刻的谷歌 Gemini 发布片看齐：白底配淡紫淡粉光晕，白色卡片悬浮带三维倾斜，文字动画加渐变关键词。每个镜头都标了谷歌片里能对照的那一段。</p>
