@@ -22,9 +22,11 @@ body{background:#fff;font-size:14px;line-height:1.5}
 .client-anchors{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
 .client-anchors a{color:#3658d7;text-decoration:none;font-size:14px}
 .client-anchors a[aria-current="true"]{color:#1d1e20;font-weight:650}
+main{padding:12px 0 28px}
 .client-page{
-  width:min(1080px, calc(100% - 32px));
-  margin:16px auto 40px;
+  width:auto;
+  max-width:none;
+  margin:0 clamp(16px, 2.4vw, 40px) 28px;
   display:block;
   font-size:14px;
   line-height:1.5;
@@ -35,8 +37,10 @@ body{background:#fff;font-size:14px;line-height:1.5}
 .client-page ul{margin:8px 0 0;padding-left:1.15em}
 .client-page li+li{margin-top:4px}
 .pic-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin-top:12px}
+.vi-row{grid-template-columns:repeat(3, minmax(0, 1fr))}
 .client-page figure{margin:0}
 .pic-open{display:block;width:100%;margin:0;padding:0;border:0;background:none;cursor:zoom-in;text-align:left;color:inherit;font:inherit}
+.pic-open.on-dark,.pic-open.on-dark img{background:#1d1e20}
 .client-page figure img{display:block;width:100%;height:auto;border:1px solid #d6dce7;border-radius:8px;background:#fff}
 #pic-zoom{position:fixed;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;padding:56px 16px 16px;background:rgba(17,17,17,.92);transition:none;animation:none}
 #pic-zoom[hidden]{display:none !important}
@@ -46,7 +50,7 @@ body{background:#fff;font-size:14px;line-height:1.5}
 .mark{text-decoration:underline;text-decoration-color:#e10600;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-skip-ink:none}
 .demo-video{display:block;width:100%;height:auto;margin:10px 0 8px;background:#111;border-radius:8px}
 @media (max-width:720px){
-  .pic-grid{grid-template-columns:1fr}
+  .pic-grid,.vi-row{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -66,6 +70,20 @@ body{background:#fff;font-size:14px;line-height:1.5}
 <section id="style" aria-labelledby="style-title">
 <h2 id="style-title">风格定义</h2>
 <p>风格对齐 Gemini 发布片：画面<span class="mark">白、干净，搜索框做主角</span>。用天禧自己的<span class="mark">浅色球体和浅色 logo</span>，<span class="mark">不要用深色 logo</span>，也<span class="mark">不要把 Google 的四色 Spark 或 Google Sans 搬进来</span>。搜索框居中，做成大圆角白色胶囊，周围留白。<span class="mark">光和渐变只出现在输入、思考、出结果时</span>；动效有起点和终点，<span class="mark">一镜讲清输入、变化和结果</span>。中文用思源黑体（强调 Heavy，说明 Normal），英文用已授权的 Gotham，logo 用矢量。<span class="mark">视觉还要更优雅</span>，图标和质感一起更新。</p>
+<div class="pic-grid vi-row">
+<figure>
+<button type="button" class="pic-open" aria-label="放大查看：天禧浅色球体"><img src="images/vi/orb-light.webp" alt="天禧浅色球体，浅蓝浅紫，边缘有暖橙光" width="508" height="511"></button>
+<figcaption>天禧浅色球体。浅蓝浅紫，暖橙高光。</figcaption>
+</figure>
+<figure>
+<button type="button" class="pic-open on-dark" aria-label="放大查看：天禧浅色字标"><img src="images/vi/wordmark-light.svg" alt="天禧浅色字标，白字" width="238" height="70"></button>
+<figcaption>天禧浅色字标。白字，浅色模式。</figcaption>
+</figure>
+<figure>
+<button type="button" class="pic-open" aria-label="放大查看：天禧浅色球体动态"><img src="images/vi/orb-motion-light.webp" alt="天禧浅色球体动态，浅蓝浅紫，暖橙高光" width="480" height="480"></button>
+<figcaption>天禧浅色球体动态。浅色底上循环。</figcaption>
+</figure>
+</div>
 <div class="pic-grid">
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：白底发布片"><img src="images/delivery/style/gemini-video-neural-expressive-ask.jpg" alt="白底发布片：Neural Expressive，手机里是星标和圆角 Ask Gemini" width="1920" height="1080"></button>
@@ -174,6 +192,7 @@ body{background:#fff;font-size:14px;line-height:1.5}
   function openZoom(img) {
     zoomImg.src = img.currentSrc || img.getAttribute("src");
     zoomImg.alt = img.alt || "";
+    zoomImg.style.background = img.closest(".on-dark") ? "#1d1e20" : "#fff";
     zoom.hidden = false;
   }
   function closeZoom() {
