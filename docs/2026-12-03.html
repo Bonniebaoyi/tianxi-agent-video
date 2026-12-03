@@ -8,37 +8,47 @@
 <meta name="theme-color" content="#ffffff">
 <title>12月3日晚 · 天禧 Agent 宣传片</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/site.css?v=20261203-1708">
+<link rel="stylesheet" href="css/site.css?v=20261203-1724">
 <style>
-body{background:#fff}
+body{background:#fff;font-size:14px;line-height:1.5}
 .client-bar{
   position:sticky;top:0;z-index:20;
-  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
-  padding:14px clamp(16px, 2.4vw, 40px);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  padding:10px clamp(16px, 2.4vw, 40px);
   background:#fff;border-bottom:1px solid #d6dce7;
 }
-.client-bar .brand{color:#1d1e20;font-weight:600;text-decoration:none;letter-spacing:.04em}
-.client-anchors{display:flex;flex-wrap:wrap;gap:8px 18px}
-.client-anchors a{color:#3658d7;text-decoration:none;font-size:15px}
+.client-bar .brand{color:#1d1e20;font-weight:600;text-decoration:none;font-size:15px}
+.client-anchors{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.client-anchors a{color:#3658d7;text-decoration:none;font-size:14px}
 .client-anchors a:hover{text-decoration:underline}
 .client-page{
-  width:min(960px, calc(100% - 32px));
-  margin:28px auto 64px;
+  width:min(1080px, calc(100% - 32px));
+  margin:16px auto 40px;
   display:block;
+  font-size:14px;
+  line-height:1.5;
 }
-.client-page figure{margin:16px 0 22px}
-.client-page figure img{display:block;width:100%;height:auto;border:1px solid #d6dce7;border-radius:12px;background:#fff}
-.client-page figcaption{margin-top:6px;color:#585c62;font-size:14px;line-height:1.55}
-.client-page section{scroll-margin-top:84px}
+.client-page h1{margin:0 0 12px;font-size:23px;line-height:1.3;font-weight:650;letter-spacing:0}
+.client-page h2{margin:0 0 8px;font-size:19px;line-height:1.35;font-weight:650;scroll-margin-top:64px}
+.client-page h3{margin:14px 0 6px;font-size:15px;line-height:1.4;font-weight:650}
+.client-page p,.client-page li{font-size:14px;line-height:1.5}
+.client-page .lede{margin:0 0 8px;max-width:none;font-size:14px;line-height:1.5}
+.client-page .section{margin-top:20px;scroll-margin-top:64px}
+.client-page ul{margin:6px 0 0;padding-left:1.15em}
+.client-page li+li{margin-top:4px}
+.pic-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin-top:12px}
+.client-page figure{margin:0}
+.client-page figure img{display:block;width:100%;height:auto;border:1px solid #d6dce7;border-radius:8px;background:#fff}
+.client-page figcaption{margin-top:4px;color:#585c62;font-size:12px;line-height:1.45}
+.demo-video{display:block;width:100%;height:auto;margin:10px 0 8px;background:#111;border-radius:8px}
 .day-download{
   display:inline-flex;align-items:center;justify-content:center;
-  min-height:36px;padding:0 14px;border-radius:999px;
-  background:#1d1e20;color:#fff;text-decoration:none;font-size:14px;font-weight:600;
+  min-height:32px;padding:0 12px;border-radius:999px;
+  background:#1d1e20;color:#fff;text-decoration:none;font-size:13px;font-weight:600;
 }
 .day-download:hover{color:#fff;text-decoration:none}
-.demo-video{
-  display:block;width:100%;max-width:960px;height:auto;
-  margin:18px 0 12px;background:#111;border-radius:12px;
+@media (max-width:720px){
+  .pic-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -55,206 +65,77 @@ body{background:#fff}
 </header>
 <main id="content">
 <div class="client-page">
-<p class="eyebrow">2026-12-03</p>
 <h1>12月3日晚</h1>
-<p class="lede">天禧 Agent 单镜头搜索框小样。这一页有三部分：风格定义、脚本建议修改、搜索框 Demo。</p>
 
-<section id="style" aria-labelledby="style-title">
-<p class="eyebrow">12月3日晚</p>
+<section class="section" id="style" aria-labelledby="style-title">
 <h2 id="style-title">风格定义</h2>
-<p class="lede">给今晚天禧 Agent 单镜头搜索框小样用。材料截至 2026-12-03。项目名写天禧。</p>
-<p>客户要的是 Gemini 那种发布片：白、干净，搜索框做主角。不是把 Google 的四色 Spark，或 Google Sans，搬进天禧。</p>
-
-<section class="section" id="close" aria-labelledby="close-title">
-<h3 id="close-title">结论</h3>
-<p>官方 Gemini 的做法可以收成一句：界面尽量简单、几乎是灰白底，再用「能量」（有方向的渐变、光、动效）告诉人系统在听、在想，还是已经准备好。这和武哲在启动会上说的「白色、干净，像 ChatGPT 或 Gemini 发布片」对得上。</p>
-<p>今晚这一镜建议这样：</p>
-<ul class="plain-list">
-<li>浅色底。用天禧自己的浅色球体和浅色 logo。不要用深色 logo，客户说很像 Kimi。</li>
-<li>搜索框居中，做成大圆角白色胶囊，周围留白要充足。</li>
-<li>渐变和光只用在「状态」上：输入、思考、出结果。不要铺满画面当装饰。</li>
-<li>动效要有起点和终点。一镜里尽量看清：输入了什么，产品有什么变化，最后拿到什么。</li>
-<li>字不要用 Google 的字体。天禧没有单独公开发布的字体。成片正文按联想 Brand World：中文思源黑体，英文 Gotham。字标是矢量轮廓，不是活字。</li>
+<p>客户要 Gemini 那种发布片：白、干净，搜索框做主角。不要把 Google 四色 Spark 或 Google Sans 搬进天禧。</p>
+<ul>
+<li>浅色底。用天禧自己的浅色球体和浅色 logo；深色 logo 客户说很像 Kimi。</li>
+<li>搜索框居中，大圆角白色胶囊，周围留白充足。</li>
+<li>渐变和光只用在状态上：输入、思考、出结果，不要铺满画面。</li>
+<li>动效要有起点和终点。一镜里看清：输入了什么，产品有什么变化，最后拿到什么。</li>
+<li>字：中文思源黑体（强调 Heavy，说明 Normal）；英文用已授权 Gotham。logo 放矢量，不要用字体重打「天禧」。不要用 Google Sans。</li>
+<li>视觉还要更优雅，不是只演示功能；这是版本更新，图标和质感也要换新。第二章要能看到质感、图标和冲击。</li>
 </ul>
-</section>
-
-<section class="section" id="client" aria-labelledby="client-title">
-<h3 id="client-title">客户已经说死的调性</h3>
-<p>来源是 2026-12-02 飞书妙记《联想视频制作启动会》，对接人武哲。已写进 <a href="feedback.html">客户意见</a>。标志摘要见 <a href="vi.html">天禧 VI</a>。</p>
-<ul class="plain-list">
-<li>风格调性「以 Gemini 为主、主色、主线」。分镜脚本里偏蓝紫，是 AI 画的，不是最终品牌预期。</li>
-<li>「整体片子的调子应该是白色的，是干净的，就是 ChatGPT 或 Gemini 这种发布的感觉。」</li>
-<li>Logo 有浅色、深色两套。浅色底上仍建议用浅色 logo：深色 logo 很像 Kimi；浅色 logo 更像浅蓝色、浅紫色。</li>
-<li>每一帧尽量讲清三件事：输入了什么，产品有什么变化，最后能拿到什么。</li>
-<li>更早的微信意见（2026-12-01）：叙事已经达到；视觉还不够，略显简单，希望更优雅。这是整体版本更新，既要新功能，也要 UI 换新（图标、质感）。</li>
-<li>第二章视觉要单独看到质感、图标和冲击，可以用比较炫的翻页、刷页面。</li>
-</ul>
-<p><a href="benchmark.html">对标参考</a>收的是各家产品视频，不能代替这份 Gemini 风格定义。下面的点都以公开的 Google 官方或可归因资料为准。不把第三方还原的色值当成官方色板。</p>
-</section>
-
-<section class="section" id="points" aria-labelledby="points-title">
-<h3 id="points-title">Gemini 风格</h3>
-<p>每一点写它是什么、跟今晚搜索框小样有什么关系、出处。公开资料截至 2026-12-03。</p>
-
-<h4 id="p1">先做「极度简化」，再用能量把模型做活</h4>
-<p>Google 设计师 Henry Villiers 的原话是：Gemini 需要 radical simplicity。收掉多余的容器，用轻量图标，依托低饱和的灰度框架。这份简单，是为了让「能量」把模型点亮。能量是指半透明层、发光的颜色、会响应的渐变，把「在听、在推理、已就绪」做成人眼能看见的状态。</p>
-<p>对今晚小样：底要白、干净、少框少装饰。美感应来自搜索框本身，以及输入之后那一下状态变化，而不是先铺一套花的背景。</p>
-
-<h4 id="p2">标志：四角 Spark</h4>
-<p>官方说明：Gemini 标志由四个相邻圆的负空间构成。圆形是基础形，用来表达简单、和谐、安心。界面按钮和容器也多用圆角。2025 年 9 月 29 日，Google 官方博客写：更亮的四色渐变「G」已在当年 6 月用到 Gemini 的 spark 上。2026 年 I/O 又发布了名为「Gemini Spark」的 24 小时 Agent 功能，和这个标志同名不同物，不要混。</p>
-<p>对今晚小样：不要把 Google 的四色星标放到天禧画面里。天禧用自己的球体。可借鉴的是「标志本身像能量、会呼吸」，而不是借形。</p>
-
-<h4 id="p3">色彩：灰白做底，渐变做能量</h4>
-<ul class="plain-list">
-<li>产品侧：简化的灰度框架是舞台，彩色能量才是主角。</li>
-<li>品牌侧：四色不是生硬混色。官方写，设计师手选高亮度配对，让红偏向暖粉、蓝偏向电青，交界处会多出一个意料之外的第三色。</li>
-<li>2026 年 5 月 19 日 I/O：官方把新设计语言叫 Neural Expressive，特点是流动的动画、更鲜明的颜色、新字体，以及触感反馈。但 2026-12-03 截到的未登录官网首页，仍然是浅白底加一层很淡的浅蓝光晕，中间是白色胶囊输入框，并不是把整个屏幕做成浓彩渐变。</li>
-<li>Porto Rocha 案例里有一组浅蓝到浅紫、再到深蓝的色带，和武哲说的「浅蓝色、浅紫色」观感接近。这是合作方案例，不是天禧色板。</li>
-</ul>
-<p>对今晚小样：片子底色按客户要求走浅、走白。天禧球体上的浅蓝浅紫和暖橙高光，可以在搜索框进入思考或出结果时轻轻响应，不要做成 Google 四色条。<a href="vi.html">天禧 VI</a> 里的四个色都标了「取样」，不是正式色板。</p>
-
-<h4 id="p4">字体：Gemini 用 Google Sans，天禧不要跟</h4>
-<ul class="plain-list">
-<li>Porto Rocha 案例列出的字体是 Google Sans Medium、Google Sans Regular。</li>
-<li>Google Design 后来说，Google Sans Flex 已接替 Google Sans，成为主要品牌字体。</li>
-<li>这些都是 Google 的字。天禧成片不要用。</li>
-</ul>
-<p>2026-12-03 没有查到公开的「天禧 AI」独立字体手册。<a href="vi.html">天禧 VI</a> 也写明：没有查到公开的天禧 AI 独立 VI 手册。联想集团 Brand World 的红色规范不是天禧产品 VI，不要混用。</p>
-<ul class="plain-list">
-<li>联想 Brand World 字体页：英文品牌字体是 Gotham（按设备数购买商业授权）；中文是开源的思源黑体。突出信息首选思源黑体 Heavy，正文可用较细的 Normal。</li>
-<li>同一页还写：共享文档可用 Arial / 微软雅黑；网页优先 Montserrat。这是集团规范里的补充，不是天禧另发的字体。</li>
-<li>品牌标识定版里，「天禧」「AI」字标是矢量轮廓，不是活字。画板说明文字用了汉仪旗黑，那是文件里的说明字，不是已发布的产品字体规范。</li>
-</ul>
-<p>对今晚小样：中文标题和界面字用思源黑体（强调 Heavy，说明 Normal）。英文若出现，用已授权的 Gotham。logo 直接放矢量，不要用字体重打「天禧」。</p>
-
-<h4 id="p5">布局：页面就是输入框</h4>
-<p>2026-12-03 打开 gemini.google.com（未登录）：浅白画布，中间一句问候「Hi, I'm Gemini. Where should we start?」，下方是全圆角白色「Ask Gemini」胶囊，再下面是 Chat / Task 小胶囊。顶栏很轻。搜索框就是视觉中心。</p>
-<p>Google Design 把搜索栏的圆角曲线，写成硬件和软件共用的轮廓语言。合作方案例里，手机主屏上也是星标图标贴着一条大圆角白色搜索条。</p>
-<p>2026 年 5 月官方介绍 Neural Expressive 时说：整套体验重做，动效更流动，回复不再是一堵字墙，而会按内容排成图、时间线、可视化。新闻报道还写到首页改成胶囊形提示框。那是 9to5Google 的报道，不是官方设计文，只作产品形态旁证。</p>
-<p>对今晚小样：这一镜就应该是「搜索框当英雄」。框够大、居中、圆角足够，周围留白。输入前后的变化要清楚。图标走轻量、细线、圆角，并让人感觉到质感。</p>
+<div class="pic-grid">
 <figure>
-<img src="images/delivery/style/24-gemini-homepage.png" alt="gemini.google.com 未登录首页：浅白底，中间问候语，白色胶囊输入框，下面是 Chat 和 Task" width="1600" height="1000">
-<figcaption>2026-12-03 截图：未登录的 gemini.google.com。浅白底，白色胶囊输入框，下面是 Chat / Task。出处：<a href="https://gemini.google.com/" target="_blank" rel="noopener">gemini.google.com<span class="sr-only">，新标签打开</span></a></figcaption>
-</figure>
-
-<h4 id="p6">动效：不是装饰，是在带路</h4>
-<p>官方把 Gemini 的动效叫 intentional motion：</p>
-<ul class="plain-list">
-<li>每段动画有明确的起点和终点，方向跟着用户动作走。</li>
-<li>内部在动，是为了把思考、分析做透明。</li>
-<li>速度上先有期待，再释放。</li>
-<li>径向渐变的涟漪，可以表示声音。</li>
-<li>渐变把视线带到功能图标；图标本身也可以动，用来提示新功能。</li>
-<li>目标是软、直接、向前：让人觉得被带着走，而不是看一场秀。</li>
-</ul>
-<p>对今晚小样：输入之后，用有方向的光或渐变表示「在处理」，出结果时再收住。不要循环空转，也不要无来由的粒子。</p>
-<figure>
-<img src="images/delivery/style/gemini-video-spark-ui-result.jpg" alt="浅色手机界面：一段请求之后出现已加入购物车的结果和商品卡片" width="1920" height="1080">
-<figcaption>官方视频关键帧，不是网页截图。来自同一篇博文里的 Gemini Spark 演示片：浅色留白的结果页，输入之后出现清单和卡片，对应「输入—变化—结果」。原片：<a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UI_Gemini_GeminiSpark_v16.mp4" target="_blank" rel="noopener">Gemini Spark 演示片<span class="sr-only">，新标签打开</span></a></figcaption>
-</figure>
-
-<h4 id="p7">发布片：放大界面，把提问当主角</h4>
-<p>Porto Rocha 为 Google 做的识别和营销系统，核心是把 Spark「激活」：用运动开启探索、揭示内容。他们把产品界面放大、提炼到只剩「给出答案、指出重点」。户外和发布场合常见的是大留白、短句、Spark 和产品提问，例如 “Can’t find the words? Just ask”“Find what’s on your mind.”。官方 I/O 2026 博文主视觉也是白底、圆角卡片、中间放星标和字标。</p>
-<p>对今晚小样：调性对齐这种发布片。白、干净、界面被放大，而不是氛围 CG 开场。真实场景可以按启动会说的「看看效果」再穿插。今晚这一镜不必先上复杂实拍。</p>
-<figure>
-<img src="images/delivery/style/gemini-video-neural-expressive-ask.jpg" alt="白底发布片构图：左边写着 Neural Expressive，右边手机界面中间是彩色星标，下方是圆角 Ask Gemini 胶囊" width="1920" height="1080">
-<figcaption>官方视频关键帧，不是网页截图。来自 2026-05-19 博文里的 Neural Expressive 介绍片：白底发布片构图，手机界面中间是 Spark，下方是大圆角「Ask Gemini」。原片：<a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/smallNeuralExpressiveAvailPadding_a9QdufQ.mp4" target="_blank" rel="noopener">Neural Expressive 介绍片<span class="sr-only">，新标签打开</span></a>。博文：<a href="https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/" target="_blank" rel="noopener">The Gemini app becomes more agentic<span class="sr-only">，新标签打开</span></a></figcaption>
+<img src="images/delivery/style/gemini-video-neural-expressive-ask.jpg" alt="白底发布片：Neural Expressive，手机里是星标和圆角 Ask Gemini" width="1920" height="1080">
+<figcaption>视频截帧。Neural Expressive 介绍片，白底，手机里是 Spark 和圆角「Ask Gemini」。原片 <a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/smallNeuralExpressiveAvailPadding_a9QdufQ.mp4" target="_blank" rel="noopener">在此<span class="sr-only">，新标签打开</span></a>，博文 <a href="https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/" target="_blank" rel="noopener">2026-05-19<span class="sr-only">，新标签打开</span></a>。</figcaption>
 </figure>
 <figure>
-<img src="images/delivery/style/gemini-site-io2026-bento-hero.jpg" alt="白底上的圆角卡片，中间是彩色星标和 Gemini 字标" width="1300" height="731">
-<figcaption>官网博文主视觉，不是视频截帧。白底、圆角卡片、星标和字标。来源：<a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Geminiapp_Bento_hero.width-1300.jpg" target="_blank" rel="noopener">博文主图<span class="sr-only">，新标签打开</span></a>，同一篇 <a href="https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/" target="_blank" rel="noopener">2026-05-19 博文<span class="sr-only">，新标签打开</span></a>。</figcaption>
+<img src="images/delivery/style/gemini-video-spark-ui-result.jpg" alt="浅色结果页：请求之后出现清单和商品卡片" width="1920" height="1080">
+<figcaption>视频截帧。同一篇博文的 Gemini Spark 演示片，浅色结果页，输入之后出现清单和卡片。原片 <a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UI_Gemini_GeminiSpark_v16.mp4" target="_blank" rel="noopener">在此<span class="sr-only">，新标签打开</span></a>。</figcaption>
 </figure>
+<figure>
+<img src="images/delivery/style/gemini-site-io2026-bento-hero.jpg" alt="白底圆角卡片，中间是星标和 Gemini 字标" width="1300" height="731">
+<figcaption>官网主视觉，不是视频截帧。白底、圆角卡片、星标和字标。<a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Geminiapp_Bento_hero.width-1300.jpg" target="_blank" rel="noopener">博文主图<span class="sr-only">，新标签打开</span></a>。</figcaption>
+</figure>
+<figure>
+<img src="images/delivery/style/24-gemini-homepage.png" alt="gemini.google.com 未登录首页，浅白底，居中白色 Ask Gemini 胶囊" width="2880" height="2200">
+<figcaption>官网截图，不是视频截帧。2026-12-03 未登录 <a href="https://gemini.google.com/" target="_blank" rel="noopener">gemini.google.com<span class="sr-only">，新标签打开</span></a>：浅白底，居中白色「Ask Gemini」胶囊。</figcaption>
+</figure>
+</div>
+<p>字体出处：<a href="https://brandworld.lenovo.com/ch/visual-identity/typography/" target="_blank" rel="noopener">联想 Brand World · 字体<span class="sr-only">，新标签打开</span></a>。天禧没有单独公开发布的字体；字标是矢量，不是活字。</p>
 </section>
 
-<section class="section" id="dont" aria-labelledby="dont-title">
-<h3 id="dont-title">今晚不要做</h3>
-<ul class="plain-list">
-<li>不要复制 Google 四色 Spark，也不要用 Google Sans / Google Sans Flex。</li>
-<li>不要默认深色片，或把深色天禧 logo 放在浅底上。</li>
-<li>不要把浓彩渐变铺满全屏，来「显得更 Gemini」。官方自己也是先简化，再让能量出现。</li>
-<li>不要只有功能演示、没有图标和质感的换新。客户明确说这是版本更新，视觉还要更优雅。</li>
-</ul>
-</section>
-
-<section class="section" id="sources" aria-labelledby="sources-title">
-<h3 id="sources-title">来源</h3>
-<ul class="plain-list">
-<li><a href="feedback.html">客户意见</a>：2026-12-02 启动会，对接人武哲。</li>
-<li><a href="vi.html">天禧 VI</a>：标志、球体。色值是取样。</li>
-<li><a href="https://design.google/library/google-ai-era-visual-identity" target="_blank" rel="noopener">Designing Google for the AI Era<span class="sr-only">，新标签打开</span></a></li>
-<li><a href="https://design.google/library/gemini-ai-visual-design" target="_blank" rel="noopener">Gemini AI Visual Design<span class="sr-only">，新标签打开</span></a></li>
-<li><a href="https://blog.google/company-news/inside-google/company-announcements/gradient-g-logo-design/" target="_blank" rel="noopener">Google’s “G” gets a brighter look<span class="sr-only">，新标签打开</span></a>（2025-09-29）</li>
-<li><a href="https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/" target="_blank" rel="noopener">The Gemini app becomes more agentic<span class="sr-only">，新标签打开</span></a>（2026-05-19）</li>
-<li><a href="https://www.portorocha.com/gemini" target="_blank" rel="noopener">Porto Rocha × Gemini<span class="sr-only">，新标签打开</span></a></li>
-<li><a href="https://gemini.google.com/" target="_blank" rel="noopener">gemini.google.com<span class="sr-only">，新标签打开</span></a>（2026-12-03 截图）</li>
-<li><a href="https://design.google/library/google-sans-flex-font" target="_blank" rel="noopener">Making Google Sans Flex<span class="sr-only">，新标签打开</span></a></li>
-<li><a href="https://brandworld.lenovo.com/ch/visual-identity/typography/" target="_blank" rel="noopener">Lenovo Brand World · 字体<span class="sr-only">，新标签打开</span></a></li>
-<li>旁证，不是官方设计文：<a href="https://9to5google.com/2026/05/03/gemini-full-redesign/" target="_blank" rel="noopener">9to5Google，2026-05-03<span class="sr-only">，新标签打开</span></a>；<a href="https://9to5google.com/2026/05/19/gemini-app-google-io-2026/" target="_blank" rel="noopener">2026-05-19<span class="sr-only">，新标签打开</span></a></li>
-</ul>
-</section>
-
-<section id="script" aria-labelledby="script-title">
-<p class="eyebrow">12月3日晚</p>
+<section class="section" id="script" aria-labelledby="script-title">
 <h2 id="script-title">脚本建议修改</h2>
-<p class="lede">武哲《天禧 AI 4.7｜产品发布视频制作脚本 V2.0》里，结构表、结构图、19 镜头总览和文字版对不上。3 处是时长，2 处是表现形式。「任务模式前移」只是顺序建议，不是时长写错。</p>
-<p>结构图、总览、文字版都在 <a href="https://qcn3wi057vzm.feishu.cn/wiki/UngrwlktgiVUW9khs21cx0e7nlh" target="_blank" rel="noopener">同一份飞书文档<span class="sr-only">，新标签打开</span></a>里。对不上的是文档内部这几层，不是两份文件打架。下面是已核对的结论，不另作推断。</p>
-
-<section class="section" id="time" aria-labelledby="time-title">
-<h3 id="time-title">时长，3 处</h3>
-<h4>第 1 章</h4>
-<p>结构表（第 3 页）：00:00—00:20，20 秒。文字版 Chapter 01（第 4 页）：00:00—00:15，15 秒。中间 00:15—00:20，文字版空了 5 秒。</p>
-<h4>第 3 章</h4>
-<p>结构图 / 19 镜头总览在 01:37—01:45 有「一体多端」。文字版生活场景（第 11 页）只写到 01:29—01:37，后面没有这一镜。这不只是秒数差，是四大卖点缺镜。</p>
-<h4>第 4 章</h4>
-<p>结构表（第 3 页）：01:45—02:00，15 秒。文字版 Chapter 04（第 15 页）：01:50—02:00，10 秒。文字版四镜是 2+2+4+2，刚好填满这 10 秒；不是「每个 2 秒、少 2 秒」。前面 01:45—01:50 这 5 秒，文字版没有接上。</p>
-</section>
-
-<section class="section" id="form" aria-labelledby="form-title">
-<h3 id="form-title">表现形式，2 处</h3>
-<p>两张图自己也不完全一致。</p>
-<h4>第 2 章</h4>
-<p>00:20—01:00，两边都是 40 秒，但切法不同。结构图把输入、多模型、应答、COT、产物、任务模式拆得很细。19 镜头总览是 6 个大镜头，切分不一样。</p>
-<h4>第 4 章</h4>
-<p>两张图都写 01:45—02:00、15 秒，但出场顺序相反。结构图：先卖点，后品牌收尾。19 镜头总览：先品牌主视觉，后九大 Spec。</p>
-</section>
-
-<section class="section" id="order" aria-labelledby="order-title">
-<h3 id="order-title">「任务模式前移」不是时长错误</h3>
-<p>这是顺序建议：把任务模式往输入、应答后面靠。结构图和 19 镜头总览上的橙箭头，说的是叙事，不是把时间写错了。</p>
-</section>
-
-<section class="section" id="figs" aria-labelledby="figs-title">
-<h3 id="figs-title">对照图</h3>
+<p>武哲《天禧 AI 4.7｜产品发布视频制作脚本 V2.0》里，结构表、结构图、19 镜头总览和文字版对不上：3 处时长，2 处表现形式。「任务模式前移」只是顺序建议，不是时长写错。都在 <a href="https://qcn3wi057vzm.feishu.cn/wiki/UngrwlktgiVUW9khs21cx0e7nlh" target="_blank" rel="noopener">同一份飞书文档<span class="sr-only">，新标签打开</span></a>里。</p>
+<ul>
+<li>第 1 章：结构表 00:00—00:20，20 秒；文字版 Chapter 01 00:00—00:15，15 秒。00:15—00:20 文字版空了 5 秒。</li>
+<li>第 3 章：结构图 / 19 镜头总览在 01:37—01:45 有「一体多端」；文字版只写到 01:29—01:37，缺这一镜（四大卖点缺镜）。</li>
+<li>第 4 章：结构表 01:45—02:00，15 秒；文字版 Chapter 04 01:50—02:00，10 秒。文字版四镜 2+2+4+2 填满这 10 秒，不是「每个 2 秒、少 2 秒」。01:45—01:50 文字版没接上。</li>
+<li>第 2 章表现形式：都是 40 秒，结构图切得细；19 镜头总览是 6 个大镜。</li>
+<li>第 4 章表现形式：都写 01:45—02:00、15 秒。结构图是卖点再品牌收尾；19 镜头总览是品牌主视觉再九大 Spec。</li>
+</ul>
+<div class="pic-grid">
 <figure>
-<img src="images/delivery/script/structure-vs-text.png" alt="对照飞书脚本 V2.0：结构表和文字版并排，红框标出第 1 章、第 3 章、第 4 章的时间差" width="1600" height="1200">
-<figcaption>同一份文档里，结构表和文字版的时间。红框是三处时长差。图下注明「任务模式前移」是顺序建议，不是时间写错。</figcaption>
+<img src="images/delivery/script/structure-vs-text.png" alt="结构表和文字版并排，红框标出三处时长差" width="1600" height="1200">
+<figcaption>结构表和文字版。红框是三处时长差。</figcaption>
 </figure>
 <figure>
-<img src="images/delivery/script/timeline.png" alt="时间轴对照：上半是三处时长差，下半是第 2 章切法和第 4 章出场顺序" width="1600" height="1000">
-<figcaption>时间轴。上半是第 1、3、4 章的时长差。下半是第 2 章切法不同，以及第 4 章结构图先卖点、19 镜头总览先品牌。橙字说明任务模式前移只是顺序建议。</figcaption>
+<img src="images/delivery/script/timeline.png" alt="时间轴：时长差，以及第 2 章切法和第 4 章顺序" width="1600" height="1000">
+<figcaption>时间轴。上半是时长差，下半是第 2 章切法和第 4 章顺序。</figcaption>
 </figure>
 <figure>
-<img src="images/delivery/script/overview-19.png" alt="天禧 AI 4.7 视频分镜 19 镜头总览，红框标出文字版缺的时间和镜头" width="1600" height="1200">
-<figcaption>19 镜头总览。红框标出：第 1 章文字版是 15 秒，第 3 章文字版没有「一体多端」，第 4 章文字版从 01:50 起。橙框是任务模式前移的建议。</figcaption>
+<img src="images/delivery/script/overview-19.png" alt="19 镜头总览，红框标出文字版缺的时间和镜头" width="1600" height="1200">
+<figcaption>19 镜头总览。红框是文字版缺的时间和「一体多端」。</figcaption>
 </figure>
 <figure>
-<img src="images/delivery/script/shot-path.png" alt="镜头衔接与演进路径图，红框和橙箭头标出同一组对不上的地方" width="1600" height="1100">
-<figcaption>镜头衔接与演进路径。红框和橙箭头标的是同一组问题：三处时长差、第 2 章顺序建议、第 3 章缺镜、第 4 章文字版起点不同。</figcaption>
+<img src="images/delivery/script/shot-path.png" alt="镜头衔接路径图，红框标出同一组问题" width="1600" height="1100">
+<figcaption>镜头衔接路径。同一组时长差和缺镜。</figcaption>
 </figure>
+</div>
 </section>
 
-<section id="demo" aria-labelledby="demo-title">
+<section class="section" id="demo" aria-labelledby="demo-title">
 <h2 id="demo-title">搜索框 Demo</h2>
 <p>天禧 Agent 单镜头搜索框小样。8 秒，1080p，60 帧，无声。2026-12-03。</p>
-<video class="demo-video" controls playsinline preload="metadata" width="1920" height="1080" src="media/天禧Agent_单镜头搜索框小样_20261203.mp4">
-<a href="media/天禧Agent_单镜头搜索框小样_20261203.mp4" download="天禧Agent_单镜头搜索框小样_20261203.mp4">下载视频</a>
-</video>
+<video class="demo-video" controls playsinline preload="metadata" width="1920" height="1080" src="media/天禧Agent_单镜头搜索框小样_20261203.mp4"></video>
 <p><a href="media/天禧Agent_单镜头搜索框小样_20261203.mp4" download="天禧Agent_单镜头搜索框小样_20261203.mp4">下载 天禧Agent_单镜头搜索框小样_20261203.mp4</a>（2.6 MB）</p>
 </section>
 </div>
 </main>
-<footer class="site-footer">
-<p>天禧 Agent 宣传片 · 2026-12-03</p>
-</footer>
 </body>
 </html>
