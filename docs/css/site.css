@@ -1272,3 +1272,134 @@ table.bench a { text-underline-offset: 0.16em; }
   border-radius: 10px;
   background: var(--panel-2);
 }
+
+.vi-grid {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.vi-card {
+  margin: 0;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.vi-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 168px;
+  padding: 22px 16px;
+}
+
+.vi-stage.light { background: #fff; }
+
+.vi-stage.dark { background: #1d1e20; }
+
+.vi-stage img { display: block; }
+
+.orb-only { width: min(148px, 62%); height: auto; }
+
+.wm-only { width: min(220px, 78%); height: auto; }
+
+.vi-lockup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vi-lockup.h {
+  width: min(100%, 360px);
+  gap: 7%;
+}
+
+.vi-lockup.h .orb { width: 27%; height: auto; }
+
+.vi-lockup.h .wm { width: 62%; height: auto; }
+
+.vi-lockup.v {
+  flex-direction: column;
+  width: min(58%, 168px);
+  gap: 14px;
+}
+
+.vi-lockup.v .orb,
+.vi-lockup.v .wm { width: 100%; height: auto; }
+
+.vi-card figcaption {
+  padding: 10px 14px 12px;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.vi-card figcaption span {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.vi-samples {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.vi-samples li {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  margin: 0;
+  padding: 10px;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.vi-samples .chip {
+  display: block;
+  height: 56px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+
+.vi-samples b {
+  display: inline;
+  font-weight: 600;
+}
+
+.vi-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--gold-soft);
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.7;
+  vertical-align: 1px;
+}
+
+.vi-samples .hex {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+@media (min-width: 640px) {
+  .vi-grid { grid-template-columns: 1fr 1fr; }
+  .vi-samples { grid-template-columns: 1fr 1fr; }
+}
