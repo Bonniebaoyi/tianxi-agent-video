@@ -8,7 +8,65 @@
 <meta name="theme-color" content="#f6f9fe">
 <title>当天交付 · 天禧 Agent 宣传片</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/site.css?v=20261203-1622">
+<style>
+.delivery-page{
+  width:calc(100% - clamp(32px, 2.4vw, 80px));
+  max-width:none;
+  margin:0 auto;
+  display:block;
+}
+.delivery-table-wrap{
+  overflow-x:auto;
+  margin-top:18px;
+  border:1px solid #d6dce7;
+  border-radius:12px;
+  background:#fff;
+}
+.delivery-table{
+  width:100%;
+  min-width:52rem;
+  border-collapse:collapse;
+  font-size:15px;
+  line-height:1.55;
+}
+.delivery-table th,
+.delivery-table td{
+  padding:14px 16px;
+  border-bottom:1px solid #d6dce7;
+  text-align:left;
+  vertical-align:middle;
+  font-weight:400;
+}
+.delivery-table thead th{
+  background:#f1f4fb;
+  color:#585c62;
+  font-size:14px;
+  font-weight:600;
+}
+.delivery-table tbody tr:last-child td{border-bottom:0}
+.delivery-table .when{
+  width:28%;
+  min-width:16rem;
+  white-space:normal;
+}
+.delivery-table .kind{
+  width:7.5rem;
+  min-width:7.5rem;
+  white-space:nowrap;
+}
+.delivery-tag{
+  display:inline-block;
+  padding:2px 8px;
+  border-radius:6px;
+  font-size:13px;
+  font-weight:600;
+  line-height:1.6;
+  white-space:nowrap;
+}
+.delivery-tag.video{background:#e6ecf6;color:#3658d7}
+.delivery-tag.lib{background:#e5f6ef;color:#0f8a64}
+</style>
 </head>
 <body>
 <a class="skip" href="#content">跳到正文</a>
@@ -19,8 +77,7 @@
 </header>
 <main id="content">
 
-<div class="page-shell delivery-schedule">
-<div class="page-main">
+<div class="delivery-page">
 <h1>当天交付</h1>
 <p class="lede">发布会 12月17日，成片 12月15日 交付。</p>
 <div class="delivery-table-wrap">
@@ -83,11 +140,10 @@
 </table>
 </div>
 </div>
-</div>
 
 </main>
 <footer class="site-footer">
-<p>最近更新：2026-12-03 16:16（亚洲/上海，UTC+8）</p>
+<p>最近更新：2026-12-03 16:22（亚洲/上海，UTC+8）</p>
 </footer>
 <script src="js/site.js" defer></script>
 </body>
