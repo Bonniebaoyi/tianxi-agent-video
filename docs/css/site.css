@@ -1425,17 +1425,22 @@ table.bench a { text-underline-offset: 0.16em; }
 
 .page-main { min-width: 0; }
 
+/* Homepage's last block is short. Extra room lets it reach the sticky-header spy line. */
+.page-shell.home-toc .page-main {
+  padding-bottom: max(1.5rem, calc(100dvh - 40rem));
+}
+
 .page-shell .narrow {
   width: auto;
   max-width: none;
   margin: 0;
 }
 
-body:has(.page-shell) {
+body:has(.page-shell):not(:has(.home-toc)) {
   line-height: 1.65;
 }
 
-body:has(.page-shell) main {
+body:has(.page-shell):not(:has(.home-toc)) main {
   padding: 12px 0 32px;
 }
 
@@ -1444,16 +1449,16 @@ body:has(.page-shell) .site-footer {
   max-width: none;
 }
 
-.page-shell h1 {
+.page-shell:not(.home-toc) h1 {
   margin-top: 2px;
   margin-bottom: 8px;
 }
 
-.page-shell .section { margin-top: 22px; }
+.page-shell:not(.home-toc) .section { margin-top: 22px; }
 
-.page-shell .lede,
+.page-shell:not(.home-toc) .lede,
 .page-shell .bench-intro :is(p, .lede),
-.page-shell .section :is(p, .plain-list, ol, .doc-card) {
+.page-shell .section :is(p, .plain-list, ol:not(.ep-index), .doc-card) {
   max-width: 47.5rem;
 }
 
@@ -1462,7 +1467,7 @@ body:has(.page-shell) .site-footer {
   max-width: none;
 }
 
-.page-shell .section > h3 { margin-top: 14px; }
+.page-shell:not(.home-toc) .section > h3 { margin-top: 14px; }
 
 .page-shell .quotes {
   max-width: none;
@@ -1640,4 +1645,86 @@ body:has(.page-shell) .site-footer {
 
 @keyframes page-toc-in {
   from { transform: translateX(-16px); }
+}
+
+.fig-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+}
+
+.fig-card {
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 12px 14px;
+}
+
+.fig-card h3 {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.fig-badge {
+  display: inline-block;
+  padding: 0 6px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.7;
+}
+
+.fig-badge.ref {
+  background: #e5f6ef;
+  color: var(--green);
+}
+
+.fig-badge.none {
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+
+.fig-card p {
+  margin: 4px 0 0;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.fig-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fig-links a {
+  text-decoration: none;
+}
+
+.fig-links a:hover,
+.fig-links a:focus-visible {
+  text-decoration: underline;
+}
+
+.fig-links a[target="_blank"]::after {
+  content: " ↗";
+}
+
+.mat-list span.fig-badge {
+  display: inline-block;
+  width: fit-content;
+  margin-top: 6px;
 }
