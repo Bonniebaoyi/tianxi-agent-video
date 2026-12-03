@@ -1422,6 +1422,11 @@ table.bench a { text-underline-offset: 0.16em; }
 
 .page-main { min-width: 0; }
 
+/* Homepage's last block is short. Extra room lets it reach the sticky-header spy line. */
+.page-shell.home-toc .page-main {
+  padding-bottom: max(1.5rem, calc(100dvh - 40rem));
+}
+
 .page-shell .narrow {
   width: min(760px, 100%);
   margin: 0;
