@@ -8,8 +8,9 @@
 <meta name="theme-color" content="#ffffff">
 <title>12月3日晚 · 天禧 Agent 宣传片</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/site.css?v=20261203-1724">
+<link rel="stylesheet" href="css/site.css?v=20261203-1736">
 <style>
+html{scroll-behavior:auto !important}
 body{background:#fff;font-size:14px;line-height:1.5}
 .client-bar{
   position:sticky;top:0;z-index:20;
@@ -20,7 +21,7 @@ body{background:#fff;font-size:14px;line-height:1.5}
 .client-bar .brand{color:#1d1e20;font-weight:600;text-decoration:none;font-size:15px}
 .client-anchors{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
 .client-anchors a{color:#3658d7;text-decoration:none;font-size:14px}
-.client-anchors a:hover{text-decoration:underline}
+.client-anchors a[aria-current="true"]{color:#1d1e20;font-weight:650}
 .client-page{
   width:min(1080px, calc(100% - 32px));
   margin:16px auto 40px;
@@ -28,13 +29,9 @@ body{background:#fff;font-size:14px;line-height:1.5}
   font-size:14px;
   line-height:1.5;
 }
-.client-page h1{margin:0 0 12px;font-size:23px;line-height:1.3;font-weight:650;letter-spacing:0}
-.client-page h2{margin:0 0 8px;font-size:19px;line-height:1.35;font-weight:650;scroll-margin-top:64px}
-.client-page h3{margin:14px 0 6px;font-size:15px;line-height:1.4;font-weight:650}
+.client-page h2{margin:0 0 8px;font-size:19px;line-height:1.35;font-weight:650}
 .client-page p,.client-page li{font-size:14px;line-height:1.5}
-.client-page .lede{margin:0 0 8px;max-width:none;font-size:14px;line-height:1.5}
-.client-page .section{margin-top:20px;scroll-margin-top:64px}
-.client-page ul{margin:6px 0 0;padding-left:1.15em}
+.client-page ul{margin:8px 0 0;padding-left:1.15em}
 .client-page li+li{margin-top:4px}
 .pic-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin-top:12px}
 .client-page figure{margin:0}
@@ -57,7 +54,7 @@ body{background:#fff;font-size:14px;line-height:1.5}
 <header class="client-bar">
 <a class="brand" href="#style">天禧 Agent 宣传片</a>
 <nav class="client-anchors" aria-label="本页">
-<a href="#style">风格定义</a>
+<a href="#style" aria-current="true">风格定义</a>
 <a href="#script">脚本建议修改</a>
 <a href="#demo">搜索框 Demo</a>
 <a class="day-download" href="downloads/天禧-2026-12-03交付.zip" download="天禧-2026-12-03交付.zip">下载本日交付</a>
@@ -65,43 +62,33 @@ body{background:#fff;font-size:14px;line-height:1.5}
 </header>
 <main id="content">
 <div class="client-page">
-<h1>12月3日晚</h1>
 
-<section class="section" id="style" aria-labelledby="style-title">
+<section id="style" aria-labelledby="style-title">
 <h2 id="style-title">风格定义</h2>
-<p>客户要 Gemini 那种发布片：白、干净，搜索框做主角。不要把 Google 四色 Spark 或 Google Sans 搬进天禧。</p>
-<ul>
-<li>浅色底。用天禧自己的浅色球体和浅色 logo；深色 logo 客户说很像 Kimi。</li>
-<li>搜索框居中，大圆角白色胶囊，周围留白充足。</li>
-<li>渐变和光只用在状态上：输入、思考、出结果，不要铺满画面。</li>
-<li>动效要有起点和终点。一镜里看清：输入了什么，产品有什么变化，最后拿到什么。</li>
-<li>字：中文思源黑体（强调 Heavy，说明 Normal）；英文用已授权 Gotham。logo 放矢量，不要用字体重打「天禧」。不要用 Google Sans。</li>
-<li>视觉还要更优雅，不是只演示功能；这是版本更新，图标和质感也要换新。第二章要能看到质感、图标和冲击。</li>
-</ul>
+<p>风格对齐 Gemini 发布片：画面白、干净，搜索框做主角。用天禧自己的浅色球体和浅色 logo，不要用深色 logo，也不要把 Google 的四色 Spark 或 Google Sans 搬进来。搜索框居中，做成大圆角白色胶囊，周围留白。光和渐变只出现在输入、思考、出结果时；动效有起点和终点，一镜讲清输入、变化和结果。中文用思源黑体（强调 Heavy，说明 Normal），英文用已授权的 Gotham，logo 用矢量。视觉还要更优雅，图标和质感一起更新。</p>
 <div class="pic-grid">
 <figure>
 <img src="images/delivery/style/gemini-video-neural-expressive-ask.jpg" alt="白底发布片：Neural Expressive，手机里是星标和圆角 Ask Gemini" width="1920" height="1080">
-<figcaption>视频截帧。Neural Expressive 介绍片，白底，手机里是 Spark 和圆角「Ask Gemini」。原片 <a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/smallNeuralExpressiveAvailPadding_a9QdufQ.mp4" target="_blank" rel="noopener">在此<span class="sr-only">，新标签打开</span></a>，博文 <a href="https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/" target="_blank" rel="noopener">2026-05-19<span class="sr-only">，新标签打开</span></a>。</figcaption>
+<figcaption>视频截帧。Neural Expressive 介绍片。</figcaption>
 </figure>
 <figure>
 <img src="images/delivery/style/gemini-video-spark-ui-result.jpg" alt="浅色结果页：请求之后出现清单和商品卡片" width="1920" height="1080">
-<figcaption>视频截帧。同一篇博文的 Gemini Spark 演示片，浅色结果页，输入之后出现清单和卡片。原片 <a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/UI_Gemini_GeminiSpark_v16.mp4" target="_blank" rel="noopener">在此<span class="sr-only">，新标签打开</span></a>。</figcaption>
+<figcaption>视频截帧。Gemini Spark 演示片。</figcaption>
 </figure>
 <figure>
 <img src="images/delivery/style/gemini-site-io2026-bento-hero.jpg" alt="白底圆角卡片，中间是星标和 Gemini 字标" width="1300" height="731">
-<figcaption>官网主视觉，不是视频截帧。白底、圆角卡片、星标和字标。<a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Geminiapp_Bento_hero.width-1300.jpg" target="_blank" rel="noopener">博文主图<span class="sr-only">，新标签打开</span></a>。</figcaption>
+<figcaption>官网截图。博文主视觉，白底圆角卡片。</figcaption>
 </figure>
 <figure>
 <img src="images/delivery/style/24-gemini-homepage.png" alt="gemini.google.com 未登录首页，浅白底，居中白色 Ask Gemini 胶囊" width="2880" height="2200">
-<figcaption>官网截图，不是视频截帧。2026-12-03 未登录 <a href="https://gemini.google.com/" target="_blank" rel="noopener">gemini.google.com<span class="sr-only">，新标签打开</span></a>：浅白底，居中白色「Ask Gemini」胶囊。</figcaption>
+<figcaption>官网截图。2026-12-03 未登录首页，居中白色胶囊。</figcaption>
 </figure>
 </div>
-<p>字体出处：<a href="https://brandworld.lenovo.com/ch/visual-identity/typography/" target="_blank" rel="noopener">联想 Brand World · 字体<span class="sr-only">，新标签打开</span></a>。天禧没有单独公开发布的字体；字标是矢量，不是活字。</p>
 </section>
 
-<section class="section" id="script" aria-labelledby="script-title">
+<section id="script" hidden aria-labelledby="script-title">
 <h2 id="script-title">脚本建议修改</h2>
-<p>武哲《天禧 AI 4.7｜产品发布视频制作脚本 V2.0》里，结构表、结构图、19 镜头总览和文字版对不上：3 处时长，2 处表现形式。「任务模式前移」只是顺序建议，不是时长写错。都在 <a href="https://qcn3wi057vzm.feishu.cn/wiki/UngrwlktgiVUW9khs21cx0e7nlh" target="_blank" rel="noopener">同一份飞书文档<span class="sr-only">，新标签打开</span></a>里。</p>
+<p>武哲《天禧 AI 4.7｜产品发布视频制作脚本 V2.0》里，结构表、结构图、19 镜头总览和文字版对不上：3 处时长，2 处表现形式。「任务模式前移」只是顺序建议，不是时长写错。都在同一份飞书文档里。</p>
 <ul>
 <li>第 1 章：结构表 00:00—00:20，20 秒；文字版 Chapter 01 00:00—00:15，15 秒。00:15—00:20 文字版空了 5 秒。</li>
 <li>第 3 章：结构图 / 19 镜头总览在 01:37—01:45 有「一体多端」；文字版只写到 01:29—01:37，缺这一镜（四大卖点缺镜）。</li>
@@ -129,13 +116,45 @@ body{background:#fff;font-size:14px;line-height:1.5}
 </div>
 </section>
 
-<section class="section" id="demo" aria-labelledby="demo-title">
+<section id="demo" hidden aria-labelledby="demo-title">
 <h2 id="demo-title">搜索框 Demo</h2>
 <p>天禧 Agent 单镜头搜索框小样。8 秒，1080p，60 帧，无声。2026-12-03。</p>
 <video class="demo-video" controls playsinline preload="metadata" width="1920" height="1080" src="media/天禧Agent_单镜头搜索框小样_20261203.mp4"></video>
 <p><a href="media/天禧Agent_单镜头搜索框小样_20261203.mp4" download="天禧Agent_单镜头搜索框小样_20261203.mp4">下载 天禧Agent_单镜头搜索框小样_20261203.mp4</a>（2.6 MB）</p>
 </section>
+
 </div>
 </main>
+<script>
+(function () {
+  var ids = ["style", "script", "demo"];
+  function show(id) {
+    if (ids.indexOf(id) === -1) id = "style";
+    ids.forEach(function (name) {
+      var panel = document.getElementById(name);
+      if (panel) panel.hidden = name !== id;
+    });
+    document.querySelectorAll(".client-anchors a[href^='#']").forEach(function (link) {
+      if (link.getAttribute("href") === "#" + id) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    });
+  }
+  function fromHash() {
+    show(location.hash.replace("#", ""));
+    window.scrollTo(0, 0);
+  }
+  document.querySelectorAll(".client-bar a[href^='#']").forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      var id = link.getAttribute("href").slice(1);
+      if (location.hash !== "#" + id) history.pushState(null, "", "#" + id);
+      show(id);
+      window.scrollTo(0, 0);
+    });
+  });
+  window.addEventListener("hashchange", fromHash);
+  fromHash();
+})();
+</script>
 </body>
 </html>
