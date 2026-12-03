@@ -3,4 +3,5 @@
 *.mov
 *.zip
 !docs/media/refs/*.mp4
+!docs/media/天禧Agent_单镜头搜索框小样_20261203.mp4
 !docs/trends/素材/动效原视频/*.mp4
