@@ -1469,11 +1469,6 @@ table.bench a { text-underline-offset: 0.16em; }
   padding-bottom: max(1.5rem, calc(100dvh - 40rem));
 }
 
-/* Delivery page is the schedule table, without a second date directory. */
-.page-shell.delivery-schedule {
-  grid-template-columns: minmax(0, 1fr);
-}
-
 .delivery-table-wrap {
   overflow-x: auto;
   margin-top: 18px;
@@ -1508,10 +1503,14 @@ table.bench a { text-underline-offset: 0.16em; }
 
 .delivery-table tbody tr:last-child td { border-bottom: 0; }
 
-.delivery-table .when { width: 24%; }
+.delivery-table .when {
+  width: 28%;
+  min-width: 16rem;
+}
 
 .delivery-table .kind {
   width: 7.5rem;
+  min-width: 7.5rem;
   white-space: nowrap;
 }
 
