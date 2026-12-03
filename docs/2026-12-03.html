@@ -94,6 +94,23 @@ main{padding:12px 0 28px}
 }
 .script-item .pic-grid{margin-top:14px}
 .script-item > figure{margin-top:14px}
+.client-page .style-rules{
+  margin:10px 0 12px;
+  padding:12px 14px;
+  display:grid;
+  grid-template-columns:6.5em minmax(0,1fr);
+  gap:6px 14px;
+  background:#f8fafd;
+  border:1px solid #d6dce7;
+  border-radius:10px;
+}
+.client-page .style-rules dt{margin:0;color:#585c62;font-weight:650}
+.client-page .style-rules dd{margin:0;color:#1d1e20}
+@media (max-width:720px){
+  .client-page .style-rules{grid-template-columns:1fr;gap:2px}
+  .client-page .style-rules dt{margin-top:6px}
+  .client-page .style-rules dt:first-child{margin-top:0}
+}
 </style>
 </head>
 <body>
@@ -111,7 +128,19 @@ main{padding:12px 0 28px}
 
 <section id="style" aria-labelledby="style-title">
 <h2 id="style-title">风格定义</h2>
-<p>天禧 Agent 发布片的风格要按整支片子来定。整体调子是白色、干净的，像 ChatGPT 或 Gemini 的发布片。拍法可以参考，但不要把 Google 的四色 Spark 或 Google Sans 搬进来。品牌用天禧自己的浅色球体和浅色字标，颜色是浅蓝色、浅紫色，浅色底上也不要用深色 logo。片子里出现模型名，写天禧 Pro、天禧 Flash。中文用思源黑体，强调用 Heavy，说明用 Normal；英文用已授权的 Gotham；logo 用矢量。每一帧尽量让人看清：输入了什么，产品有什么变化，最后能拿到什么。光和动效为这件事服务，要有起点和终点，不要当成装饰铺满画面。视觉还要更优雅，图标和质感一起更新。下面的搜索框小样是这一风格的样片，不是整片内容。</p>
+<p><b>白底、干净、浅蓝浅紫。</b>调子学 Gemini 发布片，品牌和界面用天禧自己的。</p>
+<dl class="style-rules">
+<dt>画面</dt><dd>白底，多留白。氛围色从浅色球里取：浅蓝、浅紫，暖橙只做点缀。不用饱和蓝紫。</dd>
+<dt>品牌</dt><dd>浅色球 + 黑色字标。字标用矢量原件，不重打、不变形、不换色。深色球只在「深浅模式跟随」那段出现，而且整套切成黑底白字。</dd>
+<dt>主线</dt><dd>天禧球、输入框、设备三样贯穿全片，用来接镜头。第 2 章以输入框为中心：居中的大圆角白色输入框。</dd>
+<dt>动效</dt><dd>每一镜讲清三件事：用户做了什么、产品怎么变、最后得到什么。光跟着动作走，有输入、思考、出结果时才亮。</dd>
+<dt>界面</dt><dd>以 Figma 产品稿为准，不自己编。输入框提示语、模型名单等甲方确认，小样里先用占位。</dd>
+<dt>字体</dt><dd>中文思源黑体，英文 Gotham。字幕用思源黑体 Normal + Gotham Book。Gotham 授权待甲方提供，暂用 Inter。</dd>
+<dt>借 Gemini</dt><dd>借：干净、以输入框为中心、镜头节奏。不借：四色星标、Google Sans、Google 配色。</dd>
+<dt>声音</dt><dd>无旁白，音乐和音效带节奏。</dd>
+<dt>规格</dt><dd>4K、16:9、60 帧。</dd>
+</dl>
+<p>下面的搜索框小样是这一风格的样片，不是整片内容。</p>
 <div class="pic-grid">
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：天禧搜索框小样，有问题尽管问天禧"><img src="images/delivery/style/tianxi-demo-ask.jpg?v=20261203e" alt="天禧搜索框小样，界面写有问题，尽管问天禧" width="1920" height="1080"></button>
@@ -125,11 +154,11 @@ main{padding:12px 0 28px}
 <div class="pic-grid vi-row">
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：天禧浅色球体"><img src="images/vi/orb-light.webp" alt="天禧浅色球体，浅蓝浅紫，边缘有暖橙光" width="508" height="511"></button>
-<figcaption>天禧浅色球体。浅蓝浅紫，暖橙高光。</figcaption>
+<figcaption>浅色球体：浅蓝浅紫，暖橙光边。</figcaption>
 </figure>
 <figure>
-<button type="button" class="pic-open on-dark" aria-label="放大查看：天禧浅色字标"><img src="images/vi/wordmark-light.svg" alt="天禧浅色字标，白字" width="238" height="70"></button>
-<figcaption>天禧浅色字标。白字，浅色模式。</figcaption>
+<button type="button" class="pic-open" aria-label="放大查看：天禧字标，浅色模式黑字"><img src="images/vi/wordmark-light-black.svg" alt="天禧字标，浅色模式用黑字" width="238" height="70"></button>
+<figcaption>字标：浅色模式用黑字。</figcaption>
 </figure>
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：天禧浅色球体动态"><img src="images/vi/orb-motion-light.webp" alt="天禧浅色球体动态，浅蓝浅紫，暖橙高光" width="480" height="480"></button>
@@ -161,17 +190,12 @@ main{padding:12px 0 28px}
 
 <article class="script-item">
 <h3>1. 时长对不上</h3>
-<p>武哲《天禧 AI 4.7｜产品发布视频制作脚本 V2.0》里，结构表、结构图、19 镜头总览和文字版有 3 处时长对不上。都在同一份飞书文档里。</p>
+<p>甲方脚本里，结构表、总览图、路径图和文字版有 3 章时间对不上，2 章画法不一样。建议以总览图和路径图的时间为准，改文字版。</p>
 <ul>
-<li>第 1 章：结构表 00:00—00:20，20 秒；文字版 Chapter 01 00:00—00:15，15 秒。00:15—00:20 文字版空了 5 秒。</li>
-<li>第 3 章：结构图 / 19 镜头总览在 01:37—01:45 有「一体多端」；文字版只写到 01:29—01:37，缺这一镜（四大卖点缺镜）。</li>
-<li>第 4 章：结构表 01:45—02:00，15 秒；文字版 Chapter 04 01:50—02:00，10 秒。文字版四镜 2+2+4+2 填满这 10 秒，不是「每个 2 秒、少 2 秒」。01:45—01:50 文字版没接上。</li>
-</ul>
-<p>建议以结构表、结构图和 19 镜头总览的时间轴为准，把文字版补齐。</p>
-<ul>
-<li>第 1 章：按结构表 20 秒执行，文字版补写 00:15—00:20 这 5 秒。</li>
-<li>第 3 章：文字版补上 01:37—01:45「一体多端」这一镜，四大卖点写全。</li>
-<li>第 4 章：按结构表 15 秒执行，文字版从 01:45 写起，补上 01:45—01:50；后面四镜保持 2+2+4+2，不要改成「每个 2 秒」。</li>
+<li><b>第 1 章（00:00—00:20）</b>：图上 4 镜是开场 3 秒、Harness 6 秒、跨端超级上下文 5 秒、One Memory 6 秒。文字版只写了 15 秒，少了「跨端超级上下文」，多了「一体融合」。按图重排 4 镜；「穿入 UI」的转场放在 One Memory 结尾。</li>
+<li><b>第 3 章（01:37—01:45）</b>：图上有「一体多端 · 任务持续在线」8 秒，文字版没写。这是四大卖点之一。补上这一镜。</li>
+<li><b>第 4 章（01:45—02:00）</b>：文档里有四种排法，文字版从 01:50 才开始，只有 10 秒。先定顺序：先卖点后品牌，还是先品牌后卖点。不管选哪种：Harness、上下文、记忆只讲一遍；九宫格排满后停 2—3 秒，方便截图；品牌落版至少 4 秒。</li>
+<li><b>第 2 章（00:20—01:00）</b>：总长都是 40 秒，但路径图切 9 段，总览图切 6 段；全局伴随一个给 14 秒，一个给 6 秒。拍之前定一种。</li>
 </ul>
 <div class="pic-grid">
 <figure>
