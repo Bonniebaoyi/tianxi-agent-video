@@ -49,8 +49,33 @@ main{padding:12px 0 28px}
 .pic-zoom-close{position:absolute;top:12px;right:12px;min-height:32px;padding:0 12px;border:0;border-radius:999px;background:#fff;color:#1d1e20;font-size:13px;font-weight:600;cursor:pointer}
 .client-page figcaption{margin-top:4px;color:#585c62;font-size:12px;line-height:1.45}
 .demo-video{display:block;width:100%;height:auto;margin:10px 0 8px;background:#111;border-radius:8px}
+.demo-section{margin-top:24px;padding-top:18px;border-top:1px solid #d6dce7}
+.demo-section h3{margin-top:0}
+.demo-meta{display:grid;grid-template-columns:6em minmax(0,1fr);gap:6px 14px;margin:10px 0 14px;padding:12px 14px;background:#f8fafd;border:1px solid #d6dce7;border-radius:10px}
+.demo-meta dt{color:#585c62;font-weight:600}
+.demo-meta dd{margin:0;color:#1d1e20}
+.demo-frames{display:grid;gap:12px;margin-top:12px}
+.demo-frames-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.demo-frames-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.demo-table-wrap{overflow-x:auto;margin-top:10px;border:1px solid #d6dce7;border-radius:10px;background:#fff}
+.demo-table{width:100%;min-width:36rem;border-collapse:collapse;font-size:13.5px;line-height:1.5}
+.demo-table th,.demo-table td{padding:10px 12px;border-bottom:1px solid #d6dce7;text-align:left;vertical-align:top}
+.demo-table thead th{background:#f1f4fb;color:#585c62;font-size:13px;font-weight:600}
+.demo-table tbody tr:last-child td{border-bottom:0}
+.demo-table td:first-child{width:12em;font-weight:600}
+.demo-table td:last-child{width:16em}
+.demo-swatches{margin-top:12px;padding:10px 12px;background:#f8fafd;border:1px solid #d6dce7;border-radius:10px;font-size:13.5px;line-height:1.7;color:#1d1e20}
+.demo-chip{display:inline-block;width:12px;height:12px;border-radius:3px;border:1px solid rgba(29,30,32,.16);vertical-align:-2px;margin:0 4px 0 6px}
+.demo-vi-orbs{display:grid;grid-template-columns:repeat(2,minmax(0,220px));gap:12px 14px;margin-top:12px}
+@media (max-width:900px){
+  .demo-frames-4,.demo-frames-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 @media (max-width:720px){
-  .pic-grid,.vi-row{grid-template-columns:1fr}
+  .pic-grid,.vi-row,.demo-frames-4,.demo-frames-3{grid-template-columns:1fr}
+  .demo-vi-orbs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .demo-meta{grid-template-columns:1fr;gap:2px}
+  .demo-meta dt{margin-top:6px}
+  .demo-meta dt:first-child{margin-top:0}
 }
 </style>
 </head>
@@ -158,6 +183,76 @@ main{padding:12px 0 28px}
 <p>天禧 Agent 单镜头搜索框小样。8 秒，1080p，60 帧，无声。2026-12-03。</p>
 <video class="demo-video" controls playsinline preload="metadata" width="1920" height="1080" src="media/天禧Agent_单镜头搜索框小样_20261203.mp4?v=20261203e"></video>
 <p><a href="media/天禧Agent_单镜头搜索框小样_20261203.mp4?v=20261203e" download="天禧Agent_单镜头搜索框小样_20261203.mp4">下载 天禧Agent_单镜头搜索框小样_20261203.mp4</a>（3.0 MB）</p>
+
+<div class="demo-section" id="demo-overview">
+<h3>成片一览</h3>
+<p>直接播放 v1.3，下面是 7 个关键时刻。</p>
+<dl class="demo-meta">
+<dt>版本</dt><dd>小样 v1.3（2026-12-03）</dd>
+<dt>片中位置</dt><dd>0:20–0:28，上接 S04（穿入天禧球核心），下接 S07-A（智能应答）</dd>
+<dt>规格</dt><dd>原片 1920×1080 · 60 帧（离线版里放的是 1280×720 预览，原文件在 03_成品）</dd>
+<dt>内容</dt><dd>S05 输入框能力增强 + S06 多模型灵活切换</dd>
+<dt>屏幕文案</dt><dd>输入体验增强</dd>
+</dl>
+<div class="demo-frames demo-frames-4">
+<figure>
+<button type="button" class="pic-open" aria-label="放大查看：0.1 秒 官方浅色球体（运动状态）"><img src="images/delivery/demo/chengpian-02.jpg" alt="0.1 秒 · 官方浅色球体（运动状态）" width="760" height="428"></button>
+<figcaption>0.1 秒 · 官方浅色球体（运动状态）</figcaption>
+</figure>
+<figure>
+<button type="button" class="pic-open" aria-label="放大查看：0.85 秒 标题 + 彩色光带沿边跑"><img src="images/delivery/demo/chengpian-03.jpg" alt="0.85 秒 · 标题 + 彩色光带沿边跑" width="760" height="428"></button>
+<figcaption>0.85 秒 · 标题 + 彩色光带沿边跑</figcaption>
+</figure>
+<figure>
+<button type="button" class="pic-open" aria-label="放大查看：1.9 秒 技能面板展开、选中"><img src="images/delivery/demo/chengpian-04.jpg" alt="1.9 秒 · 技能面板展开、选中" width="760" height="428"></button>
+<figcaption>1.9 秒 · 技能面板展开、选中</figcaption>
+</figure>
+<figure>
+<button type="button" class="pic-open" aria-label="放大查看：3.45 秒 知识库面板，标签已吸附"><img src="images/delivery/demo/chengpian-05.jpg" alt="3.45 秒 · 知识库面板，标签已吸附" width="760" height="428"></button>
+<figcaption>3.45 秒 · 知识库面板，标签已吸附</figcaption>
+</figure>
+</div>
+<div class="demo-frames demo-frames-3">
+<figure>
+<button type="button" class="pic-open" aria-label="放大查看：5.0 秒 模型列表上展、快速切换"><img src="images/delivery/demo/chengpian-06.jpg" alt="5.0 秒 · 模型列表上展、快速切换" width="760" height="428"></button>
+<figcaption>5.0 秒 · 模型列表上展、快速切换</figcaption>
+</figure>
+<figure>
+<button type="button" class="pic-open" aria-label="放大查看：6.05 秒 停在 AUTO，胶囊上跑小光带"><img src="images/delivery/demo/chengpian-07.jpg" alt="6.05 秒 · 停在 AUTO，胶囊上跑小光带" width="760" height="428"></button>
+<figcaption>6.05 秒 · 停在 AUTO，胶囊上跑小光带</figcaption>
+</figure>
+<figure>
+<button type="button" class="pic-open" aria-label="放大查看：7.3 秒 拉远、输入框收拢"><img src="images/delivery/demo/chengpian-08.jpg" alt="7.3 秒 · 拉远、输入框收拢" width="760" height="428"></button>
+<figcaption>7.3 秒 · 拉远、输入框收拢</figcaption>
+</figure>
+</div>
+</div>
+
+<div class="demo-section" id="demo-vi">
+<h3>本段用到的 VI 元素</h3>
+<div class="demo-table-wrap">
+<table class="demo-table">
+<thead><tr><th>元素</th><th>怎么用</th><th>出现在</th></tr></thead>
+<tbody>
+<tr><td>浅色模式</td><td>白底、浅色球体、黑字</td><td>全段</td></tr>
+<tr><td>浅色球体 · 官方动态</td><td>480×480、10 帧/秒、透明底，159 帧。本片按 60 帧播放：相邻两帧淡入淡出补帧，球一直在动</td><td>0–1.1 秒大球；之后缩成输入框左边的球标，全程</td></tr>
+<tr><td>球体取样色 → 氛围色</td><td>背景三团光晕用浅蓝、浅紫、浅粉；辉光光带用 浅蓝 rgb(122,162,255) → 浅紫 (164,138,255) → 粉 (243,152,200) → 暖橙 (255,186,122)</td><td>背景、输入框辉光、模型胶囊小光带</td></tr>
+<tr><td>字体</td><td>中文思源黑体（Normal 及更细），英文 Inter 暂代 Gotham Book</td><td>标题、界面全部文字</td></tr>
+</tbody>
+</table>
+</div>
+<div class="demo-swatches">辉光颜色：<span class="demo-chip" style="background:rgb(122,162,255)"></span>浅蓝 <span class="demo-chip" style="background:rgb(164,138,255)"></span>浅紫 <span class="demo-chip" style="background:rgb(243,152,200)"></span>粉 <span class="demo-chip" style="background:rgb(255,186,122)"></span>暖橙。对照 VI 取样：<span class="demo-chip" style="background:#A8B5F2"></span>#A8B5F2 <span class="demo-chip" style="background:#AD9BF3"></span>#AD9BF3 <span class="demo-chip" style="background:#EEA2D9"></span>#EEA2D9 <span class="demo-chip" style="background:#E7A686"></span>#E7A686</div>
+<div class="demo-vi-orbs">
+<figure>
+<button type="button" class="pic-open" aria-label="放大查看：官方浅色球体 · 静态（对照用，本段没用）"><img src="images/delivery/demo/vi-01.jpg" alt="官方浅色球体 · 静态（对照用，本段没用）" width="420" height="422"></button>
+<figcaption>官方浅色球体 · 静态（对照用，本段没用）</figcaption>
+</figure>
+<figure>
+<button type="button" class="pic-open" aria-label="放大查看：官方浅色球体 · 运动状态（本段用的）"><img src="images/delivery/demo/vi-02.jpg" alt="官方浅色球体 · 运动状态（本段用的）" width="420" height="420"></button>
+<figcaption>官方浅色球体 · 运动状态（本段用的）</figcaption>
+</figure>
+</div>
+</div>
 </section>
 
 </div>
