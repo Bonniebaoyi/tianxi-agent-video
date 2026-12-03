@@ -1081,6 +1081,45 @@ table.bench a { text-underline-offset: 0.16em; }
   margin: 0;
 }
 
+.key-points {
+  margin: 8px 0 12px;
+  padding: 8px 12px 10px 14px;
+  border-left: 3px solid var(--cinnabar);
+  background: var(--paper-2);
+  border-radius: 0 12px 12px 0;
+}
+
+.key-points .key-label {
+  margin: 0 0 4px;
+  color: var(--cinnabar);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.key-points ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.key-points li {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.key-points li + li { margin-top: 2px; }
+
+.hl {
+  color: var(--cinnabar);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--cinnabar);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  background: none;
+}
+
 .feedback-shots {
   display: grid;
   gap: 14px;
