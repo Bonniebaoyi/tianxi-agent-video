@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="googlebot" content="noindex, nofollow">
 <meta name="theme-color" content="#ffffff">
-<title>12月3日晚 · 天禧 Agent 宣传片</title>
+<title>天禧 Agent 宣传片 十二月三日晚交付</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/site.css?v=20261203-1736">
 <style>
@@ -35,15 +35,15 @@ body{background:#fff;font-size:14px;line-height:1.5}
 .client-page li+li{margin-top:4px}
 .pic-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin-top:12px}
 .client-page figure{margin:0}
+.pic-open{display:block;width:100%;margin:0;padding:0;border:0;background:none;cursor:zoom-in;text-align:left;color:inherit;font:inherit}
 .client-page figure img{display:block;width:100%;height:auto;border:1px solid #d6dce7;border-radius:8px;background:#fff}
+#pic-zoom{position:fixed;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;padding:56px 16px 16px;background:rgba(17,17,17,.92);transition:none;animation:none}
+#pic-zoom[hidden]{display:none !important}
+#pic-zoom img{display:block;max-width:100%;max-height:calc(100vh - 80px);width:auto;height:auto;object-fit:contain;background:#fff;border:0;border-radius:0;cursor:default;transition:none;animation:none}
+.pic-zoom-close{position:absolute;top:12px;right:12px;min-height:32px;padding:0 12px;border:0;border-radius:999px;background:#fff;color:#1d1e20;font-size:13px;font-weight:600;cursor:pointer}
 .client-page figcaption{margin-top:4px;color:#585c62;font-size:12px;line-height:1.45}
+.mark{text-decoration:underline;text-decoration-color:#e10600;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-skip-ink:none}
 .demo-video{display:block;width:100%;height:auto;margin:10px 0 8px;background:#111;border-radius:8px}
-.day-download{
-  display:inline-flex;align-items:center;justify-content:center;
-  min-height:32px;padding:0 12px;border-radius:999px;
-  background:#1d1e20;color:#fff;text-decoration:none;font-size:13px;font-weight:600;
-}
-.day-download:hover{color:#fff;text-decoration:none}
 @media (max-width:720px){
   .pic-grid{grid-template-columns:1fr}
 }
@@ -52,12 +52,11 @@ body{background:#fff;font-size:14px;line-height:1.5}
 <body>
 <a class="skip" href="#style">跳到正文</a>
 <header class="client-bar">
-<a class="brand" href="#style">天禧 Agent 宣传片</a>
+<span class="brand">天禧 Agent 宣传片 十二月三日晚交付</span>
 <nav class="client-anchors" aria-label="本页">
 <a href="#style" aria-current="true">风格定义</a>
 <a href="#script">脚本建议修改</a>
 <a href="#demo">搜索框 Demo</a>
-<a class="day-download" href="downloads/天禧-2026-12-03交付.zip" download="天禧-2026-12-03交付.zip">下载本日交付</a>
 </nav>
 </header>
 <main id="content">
@@ -65,22 +64,22 @@ body{background:#fff;font-size:14px;line-height:1.5}
 
 <section id="style" aria-labelledby="style-title">
 <h2 id="style-title">风格定义</h2>
-<p>风格对齐 Gemini 发布片：画面白、干净，搜索框做主角。用天禧自己的浅色球体和浅色 logo，不要用深色 logo，也不要把 Google 的四色 Spark 或 Google Sans 搬进来。搜索框居中，做成大圆角白色胶囊，周围留白。光和渐变只出现在输入、思考、出结果时；动效有起点和终点，一镜讲清输入、变化和结果。中文用思源黑体（强调 Heavy，说明 Normal），英文用已授权的 Gotham，logo 用矢量。视觉还要更优雅，图标和质感一起更新。</p>
+<p>风格对齐 Gemini 发布片：画面<span class="mark">白、干净，搜索框做主角</span>。用天禧自己的<span class="mark">浅色球体和浅色 logo</span>，<span class="mark">不要用深色 logo</span>，也<span class="mark">不要把 Google 的四色 Spark 或 Google Sans 搬进来</span>。搜索框居中，做成大圆角白色胶囊，周围留白。<span class="mark">光和渐变只出现在输入、思考、出结果时</span>；动效有起点和终点，<span class="mark">一镜讲清输入、变化和结果</span>。中文用思源黑体（强调 Heavy，说明 Normal），英文用已授权的 Gotham，logo 用矢量。<span class="mark">视觉还要更优雅</span>，图标和质感一起更新。</p>
 <div class="pic-grid">
 <figure>
-<img src="images/delivery/style/gemini-video-neural-expressive-ask.jpg" alt="白底发布片：Neural Expressive，手机里是星标和圆角 Ask Gemini" width="1920" height="1080">
+<button type="button" class="pic-open" aria-label="放大查看：白底发布片"><img src="images/delivery/style/gemini-video-neural-expressive-ask.jpg" alt="白底发布片：Neural Expressive，手机里是星标和圆角 Ask Gemini" width="1920" height="1080"></button>
 <figcaption>视频截帧。Neural Expressive 介绍片。</figcaption>
 </figure>
 <figure>
-<img src="images/delivery/style/gemini-video-spark-ui-result.jpg" alt="浅色结果页：请求之后出现清单和商品卡片" width="1920" height="1080">
+<button type="button" class="pic-open" aria-label="放大查看：浅色结果页"><img src="images/delivery/style/gemini-video-spark-ui-result.jpg" alt="浅色结果页：请求之后出现清单和商品卡片" width="1920" height="1080"></button>
 <figcaption>视频截帧。Gemini Spark 演示片。</figcaption>
 </figure>
 <figure>
-<img src="images/delivery/style/gemini-site-io2026-bento-hero.jpg" alt="白底圆角卡片，中间是星标和 Gemini 字标" width="1300" height="731">
+<button type="button" class="pic-open" aria-label="放大查看：白底圆角卡片"><img src="images/delivery/style/gemini-site-io2026-bento-hero.jpg" alt="白底圆角卡片，中间是星标和 Gemini 字标" width="1300" height="731"></button>
 <figcaption>官网截图。博文主视觉，白底圆角卡片。</figcaption>
 </figure>
 <figure>
-<img src="images/delivery/style/24-gemini-homepage.png" alt="gemini.google.com 未登录首页，浅白底，居中白色 Ask Gemini 胶囊" width="2880" height="2200">
+<button type="button" class="pic-open" aria-label="放大查看：未登录首页"><img src="images/delivery/style/24-gemini-homepage.png" alt="gemini.google.com 未登录首页，浅白底，居中白色 Ask Gemini 胶囊" width="2880" height="2200"></button>
 <figcaption>官网截图。2026-12-03 未登录首页，居中白色胶囊。</figcaption>
 </figure>
 </div>
@@ -90,27 +89,27 @@ body{background:#fff;font-size:14px;line-height:1.5}
 <h2 id="script-title">脚本建议修改</h2>
 <p>武哲《天禧 AI 4.7｜产品发布视频制作脚本 V2.0》里，结构表、结构图、19 镜头总览和文字版对不上：3 处时长，2 处表现形式。「任务模式前移」只是顺序建议，不是时长写错。都在同一份飞书文档里。</p>
 <ul>
-<li>第 1 章：结构表 00:00—00:20，20 秒；文字版 Chapter 01 00:00—00:15，15 秒。00:15—00:20 文字版空了 5 秒。</li>
-<li>第 3 章：结构图 / 19 镜头总览在 01:37—01:45 有「一体多端」；文字版只写到 01:29—01:37，缺这一镜（四大卖点缺镜）。</li>
-<li>第 4 章：结构表 01:45—02:00，15 秒；文字版 Chapter 04 01:50—02:00，10 秒。文字版四镜 2+2+4+2 填满这 10 秒，不是「每个 2 秒、少 2 秒」。01:45—01:50 文字版没接上。</li>
-<li>第 2 章表现形式：都是 40 秒，结构图切得细；19 镜头总览是 6 个大镜。</li>
-<li>第 4 章表现形式：都写 01:45—02:00、15 秒。结构图是卖点再品牌收尾；19 镜头总览是品牌主视觉再九大 Spec。</li>
+<li>第 1 章：结构表 00:00—00:20，<span class="mark">20 秒</span>；文字版 Chapter 01 00:00—00:15，<span class="mark">15 秒</span>。<span class="mark">00:15—00:20 文字版空了 5 秒</span>。</li>
+<li>第 3 章：结构图 / 19 镜头总览在 01:37—01:45 有<span class="mark">「一体多端」</span>；文字版只写到 01:29—01:37，<span class="mark">缺这一镜（四大卖点缺镜）</span>。</li>
+<li>第 4 章：结构表 01:45—02:00，<span class="mark">15 秒</span>；文字版 Chapter 04 01:50—02:00，<span class="mark">10 秒</span>。文字版四镜 2+2+4+2 填满这 10 秒，不是「每个 2 秒、少 2 秒」。<span class="mark">01:45—01:50 文字版没接上</span>。</li>
+<li>第 2 章表现形式：都是 40 秒，<span class="mark">结构图切得细</span>；<span class="mark">19 镜头总览是 6 个大镜</span>。</li>
+<li>第 4 章表现形式：都写 01:45—02:00、15 秒。<span class="mark">结构图是卖点再品牌收尾</span>；<span class="mark">19 镜头总览是品牌主视觉再九大 Spec</span>。</li>
 </ul>
 <div class="pic-grid">
 <figure>
-<img src="images/delivery/script/structure-vs-text.png" alt="结构表和文字版并排，红框标出三处时长差" width="1600" height="1200">
+<button type="button" class="pic-open" aria-label="放大查看：结构表和文字版"><img src="images/delivery/script/structure-vs-text.png" alt="结构表和文字版并排，红框标出三处时长差" width="1600" height="1200"></button>
 <figcaption>结构表和文字版。红框是三处时长差。</figcaption>
 </figure>
 <figure>
-<img src="images/delivery/script/timeline.png" alt="时间轴：时长差，以及第 2 章切法和第 4 章顺序" width="1600" height="1000">
+<button type="button" class="pic-open" aria-label="放大查看：时间轴"><img src="images/delivery/script/timeline.png" alt="时间轴：时长差，以及第 2 章切法和第 4 章顺序" width="1600" height="1000"></button>
 <figcaption>时间轴。上半是时长差，下半是第 2 章切法和第 4 章顺序。</figcaption>
 </figure>
 <figure>
-<img src="images/delivery/script/overview-19.png" alt="19 镜头总览，红框标出文字版缺的时间和镜头" width="1600" height="1200">
+<button type="button" class="pic-open" aria-label="放大查看：19 镜头总览"><img src="images/delivery/script/overview-19.png" alt="19 镜头总览，红框标出文字版缺的时间和镜头" width="1600" height="1200"></button>
 <figcaption>19 镜头总览。红框是文字版缺的时间和「一体多端」。</figcaption>
 </figure>
 <figure>
-<img src="images/delivery/script/shot-path.png" alt="镜头衔接路径图，红框标出同一组问题" width="1600" height="1100">
+<button type="button" class="pic-open" aria-label="放大查看：镜头衔接路径"><img src="images/delivery/script/shot-path.png" alt="镜头衔接路径图，红框标出同一组问题" width="1600" height="1100"></button>
 <figcaption>镜头衔接路径。同一组时长差和缺镜。</figcaption>
 </figure>
 </div>
@@ -125,6 +124,10 @@ body{background:#fff;font-size:14px;line-height:1.5}
 
 </div>
 </main>
+<div id="pic-zoom" hidden>
+<button type="button" class="pic-zoom-close">关闭</button>
+<img alt="">
+</div>
 <script>
 (function () {
   var ids = ["style", "script", "demo"];
@@ -154,6 +157,31 @@ body{background:#fff;font-size:14px;line-height:1.5}
   });
   window.addEventListener("hashchange", fromHash);
   fromHash();
+})();
+(function () {
+  var zoom = document.getElementById("pic-zoom");
+  var zoomImg = zoom.querySelector("img");
+  function openZoom(img) {
+    zoomImg.src = img.currentSrc || img.getAttribute("src");
+    zoomImg.alt = img.alt || "";
+    zoom.hidden = false;
+  }
+  function closeZoom() {
+    zoom.hidden = true;
+  }
+  document.querySelectorAll(".pic-open").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var img = button.querySelector("img");
+      if (img) openZoom(img);
+    });
+  });
+  zoom.addEventListener("click", function (event) {
+    if (event.target === zoomImg) return;
+    closeZoom();
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && !zoom.hidden) closeZoom();
+  });
 })();
 </script>
 </body>
