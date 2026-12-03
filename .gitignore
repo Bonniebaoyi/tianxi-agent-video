@@ -3,3 +3,4 @@
 *.mov
 *.zip
 !docs/media/refs/*.mp4
+!docs/trends/素材/动效原视频/*.mp4
