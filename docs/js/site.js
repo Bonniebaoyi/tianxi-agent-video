@@ -201,3 +201,139 @@
     if (event.key === "Escape") closeLightbox();
   });
 })();
+
+(function () {
+  var nav = document.querySelector(".page-toc");
+  if (!nav || nav.getAttribute("data-toc-ready") === "1") return;
+  nav.setAttribute("data-toc-ready", "1");
+  if (!nav.id) nav.id = "page-toc";
+
+  var closeBtn = document.createElement("button");
+  closeBtn.type = "button";
+  closeBtn.className = "page-toc-close";
+  closeBtn.textContent = "关闭";
+  var title = nav.querySelector(".page-toc-title");
+  if (title) title.after(closeBtn);
+  else nav.prepend(closeBtn);
+
+  var fab = document.createElement("button");
+  fab.type = "button";
+  fab.className = "page-toc-fab";
+  fab.textContent = "目录";
+  fab.setAttribute("aria-expanded", "false");
+  fab.setAttribute("aria-controls", nav.id);
+
+  var mask = document.createElement("div");
+  mask.className = "page-toc-mask";
+  mask.hidden = true;
+  document.body.appendChild(mask);
+  document.body.appendChild(fab);
+
+  var narrow = window.matchMedia("(max-width: 1100px)");
+
+  function openDrawer() {
+    nav.classList.add("is-open");
+    mask.classList.add("is-open");
+    mask.hidden = false;
+    fab.setAttribute("aria-expanded", "true");
+    document.body.classList.add("toc-open");
+    closeBtn.focus();
+    window.requestAnimationFrame(function () { spy(true); });
+  }
+
+  function closeDrawer(restoreFocus) {
+    if (!nav.classList.contains("is-open")) return;
+    nav.classList.remove("is-open");
+    mask.classList.remove("is-open");
+    mask.hidden = true;
+    fab.setAttribute("aria-expanded", "false");
+    document.body.classList.remove("toc-open");
+    if (restoreFocus) fab.focus();
+  }
+
+  fab.addEventListener("click", function () {
+    if (nav.classList.contains("is-open")) closeDrawer(false);
+    else openDrawer();
+  });
+  closeBtn.addEventListener("click", function () { closeDrawer(true); });
+  mask.addEventListener("click", function () { closeDrawer(true); });
+  nav.addEventListener("click", function (event) {
+    if (event.target.closest("a")) closeDrawer(false);
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") closeDrawer(true);
+  });
+  if (narrow.addEventListener) {
+    narrow.addEventListener("change", function () {
+      if (!narrow.matches) closeDrawer(false);
+    });
+  }
+
+  function links() {
+    return Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]')).filter(function (a) {
+      return a.getAttribute("href").length > 1;
+    });
+  }
+
+  function items() {
+    return links().map(function (a) {
+      var id = decodeURIComponent(a.getAttribute("href").slice(1));
+      return { a: a, el: document.getElementById(id) };
+    }).filter(function (item) { return item.el; });
+  }
+
+  var currentId = "";
+
+  function clearCurrent() {
+    links().forEach(function (a) {
+      a.classList.remove("is-current", "is-ancestor");
+      a.removeAttribute("aria-current");
+    });
+  }
+
+  function spy(force) {
+    var list = items();
+    if (!list.length) return;
+    var line = 96;
+    var hit = null;
+    list.forEach(function (item) {
+      var top = item.el.getBoundingClientRect().top;
+      if (top <= line && (!hit || top >= hit.top)) hit = { item: item, top: top };
+    });
+    if (!hit) {
+      if (currentId !== "") {
+        currentId = "";
+        clearCurrent();
+      }
+      return;
+    }
+    var id = hit.item.a.getAttribute("href");
+    if (id === currentId && !force) return;
+    currentId = id;
+    clearCurrent();
+    hit.item.a.classList.add("is-current");
+    hit.item.a.setAttribute("aria-current", "location");
+    if (hit.item.a.classList.contains("sub")) {
+      var group = hit.item.a.getAttribute("data-group");
+      if (group) {
+        var parent = nav.querySelector('a[href="#' + group + '"]');
+        if (parent && parent !== hit.item.a) parent.classList.add("is-ancestor");
+      }
+    }
+    var on = hit.item.a;
+    if (!on.offsetParent) return;
+    var row = on.getBoundingClientRect();
+    var box = nav.getBoundingClientRect();
+    if (row.top < box.top + 8 || row.bottom > box.bottom - 8) {
+      nav.scrollTop += row.top - box.top - box.height / 3;
+    }
+  }
+
+  var raf = 0;
+  document.addEventListener("scroll", function () {
+    if (!raf) raf = window.requestAnimationFrame(function () { raf = 0; spy(); });
+  }, { passive: true });
+  window.addEventListener("hashchange", function () { currentId = ""; spy(); });
+  window.addEventListener("resize", function () { currentId = ""; spy(); });
+  spy();
+})();
