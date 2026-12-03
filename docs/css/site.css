@@ -988,7 +988,7 @@ table.bench a { text-underline-offset: 0.16em; }
   margin: 8px 0 0;
 }
 
-.ref-section { margin-top: 36px; }
+.ref-section { margin-top: 20px; }
 
 .ref-grid {
   list-style: none;
@@ -1083,13 +1083,15 @@ table.bench a { text-underline-offset: 0.16em; }
 
 .feedback-shots {
   display: grid;
-  gap: 22px;
-  margin-top: 16px;
+  gap: 14px;
+  margin-top: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 360px));
+  justify-content: start;
 }
 
 .feedback-shot {
   margin: 0;
-  max-width: min(100%, 28rem);
+  max-width: none;
   border: 1px solid var(--line);
   border-radius: 14px;
   overflow: hidden;
@@ -1111,7 +1113,7 @@ table.bench a { text-underline-offset: 0.16em; }
   border-top: 1px solid var(--line);
 }
 
-.kickoff > h3 { margin-top: 28px; }
+.kickoff > h3 { margin-top: 18px; }
 
 .kickoff h4 {
   margin: 0 0 6px;
@@ -1189,7 +1191,7 @@ table.bench a { text-underline-offset: 0.16em; }
 }
 
 .mat-subhead {
-  margin: 22px 0 0;
+  margin: 14px 0 0;
   font-size: 1.05rem;
 }
 
@@ -1199,6 +1201,7 @@ table.bench a { text-underline-offset: 0.16em; }
   padding: 0;
   display: grid;
   gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
 }
 
 .mat-list > li > a,
@@ -1294,8 +1297,8 @@ table.bench a { text-underline-offset: 0.16em; }
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 168px;
-  padding: 22px 16px;
+  min-height: 140px;
+  padding: 14px 12px;
 }
 
 .vi-stage.light { background: #fff; }
@@ -1304,7 +1307,7 @@ table.bench a { text-underline-offset: 0.16em; }
 
 .vi-stage img { display: block; }
 
-.orb-only { width: min(148px, 62%); height: auto; }
+.orb-only { width: min(180px, 68%); height: auto; }
 
 .wm-only { width: min(220px, 78%); height: auto; }
 
@@ -1315,7 +1318,7 @@ table.bench a { text-underline-offset: 0.16em; }
 }
 
 .vi-lockup.h {
-  width: min(100%, 360px);
+  width: min(100%, 460px);
   gap: 7%;
 }
 
@@ -1401,23 +1404,23 @@ table.bench a { text-underline-offset: 0.16em; }
   line-height: 1.45;
 }
 
-@media (min-width: 640px) {
-  .vi-grid { grid-template-columns: 1fr 1fr; }
-  .vi-samples { grid-template-columns: 1fr 1fr; }
+.vi-grid,
+.vi-samples {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
 }
 
-/* Left directory + right article. Light site chrome, same job as the trends TOC. */
-.page-shell {
-  width: min(1080px, calc(100% - 32px));
+/* Left directory + right article. Light site chrome, same job as the trends TOC.
+   Width follows the viewport (trends --lt-max: none): no 1080/1600/760 cap.
+   Prose keeps a reading measure; cards and grids use the main column. */
+.page-shell,
+.page-shell.page-shell-wide {
+  width: calc(100% - clamp(32px, 2.4vw, 80px));
+  max-width: none;
   margin: 0 auto;
   display: grid;
   grid-template-columns: 220px minmax(0, 1fr);
-  gap: 32px;
+  gap: 24px;
   align-items: start;
-}
-
-.page-shell.page-shell-wide {
-  width: min(1600px, calc(100% - 32px));
 }
 
 .page-main { min-width: 0; }
@@ -1428,8 +1431,60 @@ table.bench a { text-underline-offset: 0.16em; }
 }
 
 .page-shell .narrow {
-  width: min(760px, 100%);
+  width: auto;
+  max-width: none;
   margin: 0;
+}
+
+body:has(.page-shell):not(:has(.home-toc)) {
+  line-height: 1.65;
+}
+
+body:has(.page-shell):not(:has(.home-toc)) main {
+  padding: 12px 0 32px;
+}
+
+body:has(.page-shell) .site-footer {
+  width: calc(100% - clamp(32px, 2.4vw, 80px));
+  max-width: none;
+}
+
+.page-shell:not(.home-toc) h1 {
+  margin-top: 2px;
+  margin-bottom: 8px;
+}
+
+.page-shell:not(.home-toc) .section { margin-top: 22px; }
+
+.page-shell:not(.home-toc) .lede,
+.page-shell .bench-intro :is(p, .lede),
+.page-shell .section :is(p, .plain-list, ol:not(.ep-index), .doc-card) {
+  max-width: 47.5rem;
+}
+
+.page-shell .section .doc-card :is(p, .plain-list, ol),
+.page-shell .section .quotes p {
+  max-width: none;
+}
+
+.page-shell:not(.home-toc) .section > h3 { margin-top: 14px; }
+
+.page-shell .quotes {
+  max-width: none;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  justify-content: start;
+  align-items: stretch;
+}
+
+.page-shell .quotes > li {
+  display: flex;
+  width: 100%;
+  max-width: 40rem;
+  justify-self: start;
+}
+
+.page-shell .quotes blockquote {
+  flex: 1 1 auto;
 }
 
 .page-shell :is(.section, h2, h3, .shot, .ch, .panel) {
@@ -1458,10 +1513,11 @@ table.bench a { text-underline-offset: 0.16em; }
 }
 
 .page-toc a {
-  display: block;
-  margin: 1px 0;
-  padding: 8px 10px;
-  min-height: 40px;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 4px 10px;
+  min-height: 36px;
   border-left: 2px solid transparent;
   border-radius: 0 8px 8px 0;
   color: var(--ink-soft);
@@ -1543,11 +1599,6 @@ table.bench a { text-underline-offset: 0.16em; }
   .page-shell,
   .page-shell.page-shell-wide {
     grid-template-columns: minmax(0, 1fr);
-    width: min(1120px, calc(100% - 32px));
-  }
-
-  .page-shell.page-shell-wide {
-    width: min(1320px, calc(100% - 24px));
   }
 
   .page-toc:not(.is-open) { display: none; }
@@ -1602,6 +1653,7 @@ table.bench a { text-underline-offset: 0.16em; }
   padding: 0;
   display: grid;
   gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
 }
 
 .fig-card {
