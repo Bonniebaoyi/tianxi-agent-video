@@ -1185,3 +1185,90 @@ table.bench a { text-underline-offset: 0.16em; }
 .video-lightbox-close:hover {
   background: #fff;
 }
+
+.mat-subhead {
+  margin: 22px 0 0;
+  font-size: 1.05rem;
+}
+
+.mat-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.mat-list > li > a,
+.mat-script {
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.mat-list > li > a,
+.mat-script > a,
+.mat-anchors a {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.mat-list > li > a,
+.mat-anchors a {
+  padding: 12px 14px;
+}
+
+.mat-script > a { padding: 12px 14px 0; }
+
+.mat-list a:hover,
+.mat-list a:focus-visible {
+  border-color: var(--celadon);
+}
+
+.mat-script:hover,
+.mat-script:focus-within {
+  border-color: var(--celadon);
+}
+
+.mat-list strong {
+  display: block;
+  font-weight: 600;
+  color: var(--celadon-strong);
+  line-height: 1.4;
+}
+
+.mat-list a[target="_blank"] strong::after {
+  content: " ↗";
+  font-weight: 400;
+}
+
+.mat-list span:not(.sr-only) {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.mat-from {
+  margin: 6px 0 0;
+  padding: 0 14px;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.mat-anchors {
+  list-style: none;
+  margin: 0;
+  padding: 8px 12px 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.mat-anchors a {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: var(--panel-2);
+}
