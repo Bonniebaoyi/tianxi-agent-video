@@ -47,7 +47,6 @@ main{padding:12px 0 28px}
 #pic-zoom img{display:block;max-width:100%;max-height:calc(100vh - 80px);width:auto;height:auto;object-fit:contain;background:#fff;border:0;border-radius:0;cursor:default;transition:none;animation:none}
 .pic-zoom-close{position:absolute;top:12px;right:12px;min-height:32px;padding:0 12px;border:0;border-radius:999px;background:#fff;color:#1d1e20;font-size:13px;font-weight:600;cursor:pointer}
 .client-page figcaption{margin-top:4px;color:#585c62;font-size:12px;line-height:1.45}
-.mark{text-decoration:underline;text-decoration-color:#e10600;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-skip-ink:none}
 .demo-video{display:block;width:100%;height:auto;margin:10px 0 8px;background:#111;border-radius:8px}
 @media (max-width:720px){
   .pic-grid,.vi-row{grid-template-columns:1fr}
@@ -69,7 +68,17 @@ main{padding:12px 0 28px}
 
 <section id="style" aria-labelledby="style-title">
 <h2 id="style-title">风格定义</h2>
-<p>风格对齐 Gemini 发布片：画面<span class="mark">白、干净，搜索框做主角</span>。用天禧自己的<span class="mark">浅色球体和浅色 logo</span>，<span class="mark">不要用深色 logo</span>，也<span class="mark">不要把 Google 的四色 Spark 或 Google Sans 搬进来</span>。搜索框居中，做成大圆角白色胶囊，周围留白。<span class="mark">光和渐变只出现在输入、思考、出结果时</span>；动效有起点和终点，<span class="mark">一镜讲清输入、变化和结果</span>。中文用思源黑体（强调 Heavy，说明 Normal），英文用已授权的 Gotham，logo 用矢量。<span class="mark">视觉还要更优雅</span>，图标和质感一起更新。</p>
+<p>天禧 Agent 发布片用自己的品牌和界面：画面白、干净，搜索框做主角。品牌用天禧浅色球体和浅色字标，浅蓝色、浅紫色；界面写「有问题，尽管问天禧」，模型名用天禧 Pro、天禧 Flash，不要用深色 logo。搜索框居中，做成大圆角白色胶囊，周围留白。光和渐变只出现在输入、思考、出结果时；动效有起点和终点，一镜讲清输入、变化和结果。这种干净、以搜索框为中心的方法可以参考 Gemini 发布片，但不要把 Google 的四色 Spark 或 Google Sans 搬进来。中文用思源黑体（强调 Heavy，说明 Normal），英文用已授权的 Gotham，logo 用矢量。视觉还要更优雅，图标和质感一起更新。</p>
+<div class="pic-grid">
+<figure>
+<button type="button" class="pic-open" aria-label="放大查看：天禧搜索框小样，有问题尽管问天禧"><img src="images/delivery/style/tianxi-demo-ask.jpg" alt="天禧搜索框小样，界面写有问题，尽管问天禧" width="1920" height="1080"></button>
+<figcaption>天禧搜索框小样。有问题，尽管问天禧。</figcaption>
+</figure>
+<figure>
+<button type="button" class="pic-open" aria-label="放大查看：天禧搜索框小样，选择模型"><img src="images/delivery/style/tianxi-demo-models.jpg" alt="天禧搜索框小样，选择模型天禧 Pro 和天禧 Flash" width="1920" height="1080"></button>
+<figcaption>天禧搜索框小样。选择模型：天禧 Pro、天禧 Flash。</figcaption>
+</figure>
+</div>
 <div class="pic-grid vi-row">
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：天禧浅色球体"><img src="images/vi/orb-light.webp" alt="天禧浅色球体，浅蓝浅紫，边缘有暖橙光" width="508" height="511"></button>
@@ -87,19 +96,19 @@ main{padding:12px 0 28px}
 <div class="pic-grid">
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：白底发布片"><img src="images/delivery/style/gemini-video-neural-expressive-ask.jpg" alt="白底发布片：Neural Expressive，手机里是星标和圆角 Ask Gemini" width="1920" height="1080"></button>
-<figcaption>视频截帧。Neural Expressive 介绍片。</figcaption>
+<figcaption>参考。视频截帧。Neural Expressive 介绍片。</figcaption>
 </figure>
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：浅色结果页"><img src="images/delivery/style/gemini-video-spark-ui-result.jpg" alt="浅色结果页：请求之后出现清单和商品卡片" width="1920" height="1080"></button>
-<figcaption>视频截帧。Gemini Spark 演示片。</figcaption>
+<figcaption>参考。视频截帧。Gemini Spark 演示片。</figcaption>
 </figure>
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：白底圆角卡片"><img src="images/delivery/style/gemini-site-io2026-bento-hero.jpg" alt="白底圆角卡片，中间是星标和 Gemini 字标" width="1300" height="731"></button>
-<figcaption>官网截图。博文主视觉，白底圆角卡片。</figcaption>
+<figcaption>参考。官网截图。博文主视觉，白底圆角卡片。</figcaption>
 </figure>
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：未登录首页"><img src="images/delivery/style/24-gemini-homepage.png" alt="gemini.google.com 未登录首页，浅白底，居中白色 Ask Gemini 胶囊" width="2880" height="2200"></button>
-<figcaption>官网截图。2026-12-03 未登录首页，居中白色胶囊。</figcaption>
+<figcaption>参考。官网截图。2026-12-03 未登录首页，居中白色胶囊。</figcaption>
 </figure>
 </div>
 </section>
@@ -108,20 +117,20 @@ main{padding:12px 0 28px}
 <h2 id="script-title">脚本建议修改</h2>
 <p>武哲《天禧 AI 4.7｜产品发布视频制作脚本 V2.0》里，结构表、结构图、19 镜头总览和文字版对不上：3 处时长，2 处表现形式。「任务模式前移」只是顺序建议，不是时长写错。都在同一份飞书文档里。</p>
 <ul>
-<li>第 1 章：结构表 00:00—00:20，<span class="mark">20 秒</span>；文字版 Chapter 01 00:00—00:15，<span class="mark">15 秒</span>。<span class="mark">00:15—00:20 文字版空了 5 秒</span>。</li>
-<li>第 3 章：结构图 / 19 镜头总览在 01:37—01:45 有<span class="mark">「一体多端」</span>；文字版只写到 01:29—01:37，<span class="mark">缺这一镜（四大卖点缺镜）</span>。</li>
-<li>第 4 章：结构表 01:45—02:00，<span class="mark">15 秒</span>；文字版 Chapter 04 01:50—02:00，<span class="mark">10 秒</span>。文字版四镜 2+2+4+2 填满这 10 秒，不是「每个 2 秒、少 2 秒」。<span class="mark">01:45—01:50 文字版没接上</span>。</li>
-<li>第 2 章表现形式：都是 40 秒，<span class="mark">结构图切得细</span>；<span class="mark">19 镜头总览是 6 个大镜</span>。</li>
-<li>第 4 章表现形式：都写 01:45—02:00、15 秒。<span class="mark">结构图是卖点再品牌收尾</span>；<span class="mark">19 镜头总览是品牌主视觉再九大 Spec</span>。</li>
+<li>第 1 章：结构表 00:00—00:20，20 秒；文字版 Chapter 01 00:00—00:15，15 秒。00:15—00:20 文字版空了 5 秒。</li>
+<li>第 3 章：结构图 / 19 镜头总览在 01:37—01:45 有「一体多端」；文字版只写到 01:29—01:37，缺这一镜（四大卖点缺镜）。</li>
+<li>第 4 章：结构表 01:45—02:00，15 秒；文字版 Chapter 04 01:50—02:00，10 秒。文字版四镜 2+2+4+2 填满这 10 秒，不是「每个 2 秒、少 2 秒」。01:45—01:50 文字版没接上。</li>
+<li>第 2 章表现形式：都是 40 秒，结构图切得细；19 镜头总览是 6 个大镜。</li>
+<li>第 4 章表现形式：都写 01:45—02:00、15 秒。结构图是卖点再品牌收尾；19 镜头总览是品牌主视觉再九大 Spec。</li>
 </ul>
 <h3>建议改法</h3>
-<p><span class="mark">以结构表、结构图和 19 镜头总览的时间轴为准，把文字版补齐</span>。</p>
+<p>以结构表、结构图和 19 镜头总览的时间轴为准，把文字版补齐。</p>
 <ul>
-<li>第 1 章：<span class="mark">按结构表 20 秒执行，文字版补写 00:15—00:20 这 5 秒</span>。</li>
-<li>第 3 章：<span class="mark">文字版补上 01:37—01:45「一体多端」这一镜，四大卖点写全</span>。</li>
-<li>第 4 章：<span class="mark">按结构表 15 秒执行，文字版从 01:45 写起，补上 01:45—01:50</span>；后面四镜<span class="mark">保持 2+2+4+2，不要改成「每个 2 秒」</span>。</li>
-<li>第 2 章切法、第 4 章出场顺序：<span class="mark">结构图和 19 镜头总览还没统一，拍摄前选定一种作为执行稿</span>。</li>
-<li><span class="mark">「任务模式前移」可按顺序建议采纳，不当时长错误改</span>。</li>
+<li>第 1 章：按结构表 20 秒执行，文字版补写 00:15—00:20 这 5 秒。</li>
+<li>第 3 章：文字版补上 01:37—01:45「一体多端」这一镜，四大卖点写全。</li>
+<li>第 4 章：按结构表 15 秒执行，文字版从 01:45 写起，补上 01:45—01:50；后面四镜保持 2+2+4+2，不要改成「每个 2 秒」。</li>
+<li>第 2 章切法、第 4 章出场顺序：结构图和 19 镜头总览还没统一，拍摄前选定一种作为执行稿。</li>
+<li>「任务模式前移」可按顺序建议采纳，不当时长错误改。</li>
 </ul>
 <div class="pic-grid">
 <figure>
