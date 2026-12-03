@@ -64,6 +64,13 @@
 .page-shell.delivery-schedule .page-main{
   padding-bottom:calc(100dvh - 180px);
 }
+.day-download{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:32px;margin-top:8px;padding:0 12px;border-radius:999px;
+  background:#1d1e20;color:#fff;text-decoration:none;font-size:13px;font-weight:600;
+}
+.day-download:hover{color:#fff}
+
 </style>
 </head>
 <body>
@@ -98,10 +105,11 @@
 <tr><th>时间</th><th>类型</th><th>节点</th></tr>
 </thead>
 <tbody>
+<!-- 某日有交付包时，在该行加上「下载本日交付」，指向 downloads/天禧-YYYY-MM-DD交付.zip。没有包就不要放按钮。 -->
 <tr id="d1203">
 <td class="when">12月3日晚（有可能比较晚，实际第二天早上看片，下同）</td>
 <td class="kind"><span class="delivery-tag video">视频</span></td>
-<td><a href="2026-12-03.html">风格定义、脚本建议修改、搜索框 Demo</a></td>
+<td><a href="2026-12-03.html">风格定义、脚本建议修改、搜索框 Demo</a><br><a class="day-download" href="downloads/天禧-2026-12-03交付.zip" download="天禧-2026-12-03交付.zip">下载本日交付</a></td>
 </tr>
 <tr id="d1204">
 <td class="when">12月4日晚</td>
