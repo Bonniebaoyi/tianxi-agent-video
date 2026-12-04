@@ -22,6 +22,16 @@
 .m-badge.live{background:#e5f6ef;color:#0f8a64}
 .m-badge.link{background:#e6ecf6;color:#3658d7}
 .m-badge.reg{background:#f2f3f5;color:#585c62}
+.mat-subcat{margin:16px 0 8px;font-size:14px;font-weight:600;color:var(--ink-2)}
+.mat-media-card{margin:12px 0 14px;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow)}
+.mat-media-title{margin:0 0 4px;font-size:15px;font-weight:600;color:var(--ink)}
+.mat-media-meta{margin:0 0 12px;font-size:13px;color:var(--ink-2)}
+.mat-video-player{display:block;width:100%;max-width:720px;height:auto;aspect-ratio:16/9;border-radius:12px;background:#f4f4f8;box-shadow:0 0 0 1px var(--line),var(--shadow-sm)}
+.mat-audio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:12px}
+.mat-audio-card{margin:0;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--card);box-shadow:var(--shadow-sm)}
+.mat-audio-card .mat-media-title{font-size:14.5px;margin:0 0 3px}
+.mat-audio-card .mat-media-meta{font-size:12.5px;margin:0 0 10px}
+.mat-audio-card audio{display:block;width:100%;height:38px}
 </style>
 </head>
 <body>
@@ -45,6 +55,7 @@
 <a class="sub" data-group="group-materials" href="#gm-ref-analysis">参考拆解</a>
 <a class="sub" data-group="group-materials" href="#gm-s05-spec">S05-06 规范</a>
 <a class="sub" data-group="group-materials" href="#gm-latest-demo">最新小样</a>
+<a class="sub" data-group="group-materials" href="#gm-dec4-new">12月4日晚群内新稿</a>
 <a href="#group-manifest">群文件清单</a>
 <a class="sub" data-group="group-manifest" href="#mf-shots">分镜与对照表</a>
 <a class="sub" data-group="group-manifest" href="#mf-reports">拆解、核对与规范</a>
@@ -106,7 +117,8 @@
 
 <h3 class="mat-subhead" id="gm-ref-analysis">参考拆解</h3>
 <ul class="mat-list">
-<li><a href="reports/DeepSeekHarness参考片_叙事逻辑拆解_v1.0.html"><strong>DeepSeek Harness 参考片：叙事逻辑拆解 v1.0</strong><span>参考片逐段叙事逻辑拆解（单页完整版）</span></a></li>
+<li><a href="reports/DeepSeekHarness参考片_叙事逻辑拆解_v1.2_单文件.html"><strong>DeepSeek Harness 参考片：叙事逻辑拆解 v1.2（当前最新）</strong><span>按甲方三个问题与逐段结构拆解参考片叙事逻辑（单文件完整版）</span></a></li>
+<li><a href="reports/DeepSeekHarness参考片_叙事逻辑拆解_v1.0.html"><strong>DeepSeek Harness 参考片：叙事逻辑拆解 v1.0（历史版）</strong><span>早期单页完整版，最新请看上面的 v1.2</span></a></li>
 <li><a href="reports/天禧AI片_DS叙事逻辑的启发_v1.0.html"><strong>天禧 AI 片：DS 参考片叙事逻辑的启发 v1.0</strong><span>DeepSeek 参考片叙事逻辑对天禧 AI 4.7 发布片的启发</span></a></li>
 </ul>
 
@@ -117,10 +129,75 @@
 </ul>
 
 <h3 class="mat-subhead" id="gm-latest-demo">最新小样</h3>
+<figure class="mat-media-card">
+<figcaption class="mat-media-title">S05–06 输入体验增强小样 v3.2（最新）</figcaption>
+<p class="mat-media-meta">19.9 秒 · 1920×1080 · 60fps · 无音轨 · 8.6 MB</p>
+<video class="mat-video-player" controls playsinline preload="metadata" width="1920" height="1080" src="media/S05-06_输入体验增强_小样_v3.2.mp4?v=20261204"></video>
+</figure>
 <ul class="mat-list">
-<li><a href="2026-12-03.html#demo"><strong>搜索框小样展示页（最新 v2.2，12月4日）</strong><span>在线播放按对照表纠正后的 v2.2 最新小样，并保留 12月3日旧版</span></a></li>
-<li><a href="media/S05-06_输入体验增强_小样_v2.2.mp4" target="_blank" rel="noopener"><strong>S05-06 输入体验增强小样 v2.2（MP4）</strong><span>1080p，约 15 秒，8.4 MB，12-04 16:03 周峻杰按对照表纠正后的最新小样</span><span class="sr-only">，新标签打开</span></a></li>
+<li><a href="media/S05-06_输入体验增强_小样_v3.2.mp4" target="_blank" rel="noopener"><strong>S05-06 输入体验增强小样 v3.2（MP4）</strong><span>1080p 60fps，19.9 秒，8.6 MB，无音轨，当前最新小样</span><span class="sr-only">，新标签打开</span></a></li>
+<li><a href="media/S05-06_输入体验增强_小样_v2.2.mp4" target="_blank" rel="noopener"><strong>S05-06 输入体验增强小样 v2.2（保留历史版 MP4）</strong><span>1080p，约 15 秒，8.4 MB，12-04 16:03 周峻杰按对照表调整版</span><span class="sr-only">，新标签打开</span></a></li>
+<li><a href="2026-12-03.html#demo"><strong>搜索框小样展示页（含 v2.2 与 12月3日旧版）</strong><span>查看 12月3日晚交付页中保留的 v2.2 与 12月3日旧版展示</span></a></li>
 </ul>
+
+<h3 class="mat-subhead" id="gm-dec4-new">12月4日晚群内新稿</h3>
+<p class="note">12 月 4 日晚群内同步的新版分析、创意脚本、视觉样张、对照表与配乐参考，点标题即可打开。</p>
+
+<h4 class="mat-subcat">会议与脚本</h4>
+<ul class="mat-list">
+<li><a href="reports/天禧AI片_1204会议意见和改进方案_v1.0_单文件.html"><strong>12-04 会议意见和改进方案 v1.0</strong><span>12 月 4 日晚对片会武哲五大块意见原话、优化清单、视觉关键词、新结构与音乐律动参考</span></a></li>
+<li><a href="reports/天禧AI片_新创意脚本_v0.1_单文件.html"><strong>新创意脚本 v0.1</strong><span>12 月 5 日晚上要和武哲对的就是这一版，含全片一览与三处重点写透</span></a></li>
+<li><a href="reports/天禧AI片_逐镜关键文案表_v0.1_单文件.html"><strong>逐镜关键文案表 v0.1</strong><span>逐镜屏幕关键文案、待武哲确认项与内部起稿审稿记录</span></a></li>
+</ul>
+
+<h4 class="mat-subcat">视觉样张与配色</h4>
+<ul class="mat-list">
+<li><a href="reports/天禧AI片_视觉样张和转场小样_v1.0_单文件.html"><strong>视觉样张和转场小样 v1.0</strong><span>12-04 改进方案配套的视觉方向样张对比与转场演示</span></a></li>
+<li><a href="reports/搜索框高级配色方案_v1.1_单文件.html"><strong>搜索框高级配色方案 v1.1</strong><span>S05–06 输入框镜头中性低饱和底色、光边与柔影配色方案</span></a></li>
+</ul>
+
+<h4 class="mat-subcat">素材缺口</h4>
+<ul class="mat-list">
+<li><a href="reports/天禧AI片_素材缺口和待办_v1.2_单文件.html"><strong>素材缺口和待办 v1.2</strong><span>21 镜逐镜素材盘点、待甲方提供素材与待确认事项</span></a></li>
+</ul>
+
+<h4 class="mat-subcat">对照表</h4>
+<ul class="mat-list">
+<li><a href="shots/脚本逐镜对照_天禧AI4.7_v1.1_只有Figma.html"><strong>脚本逐镜对照 v1.1（只有 Figma）</strong><span>甲方脚本 V2.0 原文与分镜 v1.2 逐镜对照，附对应 Figma 画面跳转</span></a></li>
+</ul>
+
+<h4 class="mat-subcat">参考拆解</h4>
+<ul class="mat-list">
+<li><a href="reports/DeepSeekHarness参考片_叙事逻辑拆解_v1.2_单文件.html"><strong>DeepSeek Harness 参考片：叙事逻辑拆解 v1.2（当前最新）</strong><span>按甲方三个问题与逐段结构拆解参考片叙事逻辑（单文件完整版）</span></a></li>
+<li><a href="reports/DeepSeekHarness参考片_叙事逻辑拆解_v1.0.html"><strong>DeepSeek Harness 参考片：叙事逻辑拆解 v1.0（历史版）</strong><span>早期拆解版保留对照</span></a></li>
+</ul>
+
+<h4 class="mat-subcat">最新小样</h4>
+<ul class="mat-list">
+<li><a href="#gm-latest-demo"><strong>S05–06 输入体验增强小样 v3.2（页面内播放）</strong><span>19.9 秒，1920×1080，60fps，无音轨；点此跳到上方播放器（同栏保留 v2.2）</span></a></li>
+</ul>
+
+<h4 class="mat-subcat" id="gm-dec4-audio">配乐</h4>
+<ul class="mat-list">
+<li><a href="reports/配乐音效风格说明_v1.0.html"><strong>配乐音效风格说明 v1.0</strong><span>107 秒无旁白科技电子乐风格说明、120 BPM 段落结构与音效提示词</span></a></li>
+</ul>
+<div class="mat-audio-grid">
+<figure class="mat-audio-card">
+<figcaption class="mat-media-title">Final Impact（配乐参考）</figcaption>
+<p class="mat-media-meta">约 1 分 59 秒 · 有声 · 2.8 MB</p>
+<audio controls preload="metadata" src="media/Final_Impact.mp3"></audio>
+</figure>
+<figure class="mat-audio-card">
+<figcaption class="mat-media-title">Final Hit（配乐参考）</figcaption>
+<p class="mat-media-meta">约 1 分 59 秒 · 有声 · 2.8 MB</p>
+<audio controls preload="metadata" src="media/Final_Hit.mp3"></audio>
+</figure>
+<figure class="mat-audio-card">
+<figcaption class="mat-media-title">Glassy Final Hit（配乐参考）</figcaption>
+<p class="mat-media-meta">约 1 分 59 秒 · 有声 · 2.8 MB</p>
+<audio controls preload="metadata" src="media/Glassy_Final_Hit.mp3"></audio>
+</figure>
+</div>
 </section>
 
 <section class="section" id="group-manifest" aria-labelledby="group-manifest-title">
@@ -141,6 +218,7 @@
 <tr><td>天禧AI片_改后分镜时间线_v1.0_单文件.html</td><td>群内同步</td><td class="m-time">2026-12-04</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="shots/天禧AI片_改后分镜时间线_v1.0.html">打开站内页</a></td></tr>
 <tr><td>天禧AI片_三个问题版修改单_v1.0_单文件.html</td><td>群内同步</td><td class="m-time">2026-12-04 16:35</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="shots/天禧AI片_三个问题版修改单_v1.0.html">打开站内页</a>（两处必改与可选 2 已采纳入 v1.2）</td></tr>
 <tr><td>全片分镜_三个问题版_v1.2.html</td><td>群内同步</td><td class="m-time">2026-12-04 16:47</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="shots/全片分镜_三个问题版_v1.2.html">打开最新 v1.2</a>（重排第二章 28–39 秒，镜 07 补报告/视频预览两张 Figma 稿，明确 120 秒分配）</td></tr>
+<tr><td>脚本逐镜对照_天禧AI4.7_v1.1_只有Figma.html（2.3 MB）</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="shots/脚本逐镜对照_天禧AI4.7_v1.1_只有Figma.html">打开站内页</a>（甲方脚本 V2.0 原文与分镜 v1.2 逐镜对照，只含 Figma 画面）</td></tr>
 </tbody>
 </table>
 </div>
@@ -153,8 +231,16 @@
 <tr><td>风格定义与脚本核对_v1.0_离线版.html</td><td>群内同步</td><td class="m-time">2026-12-03</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="reports/风格定义与脚本核对_v1.0.html">离线查阅入口</a>；最新风格与脚本结论已吸收至 <a href="2026-12-03.html">12月3日晚交付页</a>（另见 <a href="style.html">风格定义</a> · <a href="script-notes.html">脚本建议修改</a>）</td></tr>
 <tr><td>S05-06_输入体验增强_参考与规范汇报_v1.1_离线版.html</td><td>群内同步</td><td class="m-time">2026-12-03</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge reg">仅登记</span>旧版，已由 v1.2 替代，见下一行</td></tr>
 <tr><td>S05-06_输入体验增强_参考与规范汇报_v1.2_离线版.html</td><td>群内同步</td><td class="m-time">2026-12-03</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="reports/S05-06_输入体验增强_参考与规范汇报_v1.2.html">打开最新 v1.2</a></td></tr>
-<tr><td>DeepSeekHarness参考片_叙事逻辑拆解_v1.0_单文件.html（约 14 MB）</td><td>群内同步</td><td class="m-time">2026-12-04</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="reports/DeepSeekHarness参考片_叙事逻辑拆解_v1.0.html">打开站内页</a></td></tr>
+<tr><td>DeepSeekHarness参考片_叙事逻辑拆解_v1.0_单文件.html（约 14 MB）</td><td>群内同步</td><td class="m-time">2026-12-04</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="reports/DeepSeekHarness参考片_叙事逻辑拆解_v1.0.html">打开站内页（历史版）</a>，最新见下方 v1.2</td></tr>
+<tr><td>DeepSeekHarness参考片_叙事逻辑拆解_v1.2_单文件.html（约 15 MB）</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="reports/DeepSeekHarness参考片_叙事逻辑拆解_v1.2_单文件.html">打开最新 v1.2</a></td></tr>
 <tr><td>天禧AI片_DS叙事逻辑的启发_v1.0_单文件.html</td><td>群内同步</td><td class="m-time">2026-12-04</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="reports/天禧AI片_DS叙事逻辑的启发_v1.0.html">打开站内页</a></td></tr>
+<tr><td>天禧AI片_1204会议意见和改进方案_v1.0_单文件.html（4.4 MB）</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="reports/天禧AI片_1204会议意见和改进方案_v1.0_单文件.html">打开站内页</a>（另见 <a href="feedback.html#evening-1204">客户意见页 · 12-04 客户晚会</a>）</td></tr>
+<tr><td>天禧AI片_新创意脚本_v0.1_单文件.html（3.1 MB）</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="reports/天禧AI片_新创意脚本_v0.1_单文件.html">打开站内页</a>（12 月 5 日晚上要和武哲对的就是这一版）</td></tr>
+<tr><td>天禧AI片_逐镜关键文案表_v0.1_单文件.html（211 KB）</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="reports/天禧AI片_逐镜关键文案表_v0.1_单文件.html">打开站内页</a></td></tr>
+<tr><td>天禧AI片_视觉样张和转场小样_v1.0_单文件.html（17 MB）</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="reports/天禧AI片_视觉样张和转场小样_v1.0_单文件.html">打开站内页</a></td></tr>
+<tr><td>天禧AI片_素材缺口和待办_v1.2_单文件.html（3.2 MB）</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="reports/天禧AI片_素材缺口和待办_v1.2_单文件.html">打开站内页</a></td></tr>
+<tr><td>搜索框高级配色方案_v1.1_单文件.html（1.0 MB）</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="reports/搜索框高级配色方案_v1.1_单文件.html">打开站内页</a>（文件内 title 写 v1.0，以文件名 v1.1 为准）</td></tr>
+<tr><td>配乐音效风格说明_v1.0.html（4.7 KB）</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="reports/配乐音效风格说明_v1.0.html">打开站内页</a>（配套三支配乐参考见 <a href="#gm-dec4-audio">配乐参考</a>）</td></tr>
 </tbody>
 </table>
 </div>
@@ -166,10 +252,12 @@
 <tbody>
 <tr><td>炼丹科技_追波设计趋势库_交接包_v1.2_20261202.zip（约 719 MB）</td><td>群内同步</td><td class="m-time">2026-12-02</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge link">已有入口</span>站内已上线 <a href="trends/index.html">趋势库</a>；原 zip 体积过大不提交进仓</td></tr>
 <tr><td>天禧Agent宣传片-12月3日晚交付.zip</td><td>群内同步</td><td class="m-time">2026-12-03</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge link">已有入口</span>现站已有对应 <a href="2026-12-03.html">12月3日晚交付页</a> 与 <a href="delivery.html#d1203">当天交付</a>，不重复上传原 zip</td></tr>
-<tr><td>S05-06 搜索框小样 v1.0 / v1.3 / v1.5（含 12-03 旧版 MP4）</td><td>群内同步</td><td class="m-time">2026-12-03</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge link">已有入口</span>12-03 旧版 MP4 保留在 <a href="2026-12-03.html#demo">12月3日晚交付页 Demo 栏</a>；v1.0、v1.5 仅登记，主播放已切至 v2.2</td></tr>
+<tr><td>S05-06 搜索框小样 v1.0 / v1.3 / v1.5（含 12-03 旧版 MP4）</td><td>群内同步</td><td class="m-time">2026-12-03</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge link">已有入口</span>12-03 旧版 MP4 保留在 <a href="2026-12-03.html#demo">12月3日晚交付页 Demo 栏</a>；v1.0、v1.5 仅登记，当前最新小样见下方 v3.2</td></tr>
 <tr><td>4.7 灵感&amp;COT.zip（约 22 MB）</td><td>武哲</td><td class="m-time">2026-12-03 22:42</td><td class="m-group">客户群-天禧4.7ai视频</td><td><span class="m-badge live">已上站</span>已解压为站内可浏览页：<a href="demos/tianxi-workbench/linggan-cot.html" target="_blank" rel="noopener">4.7 灵感 &amp; COT Demo</a> · <a href="demos/tianxi-workbench/demos/scene-switch-demo.html" target="_blank" rel="noopener">任务场景切换</a>（不提交原 zip）</td></tr>
 <tr><td>4.7首页框架.zip（约 17 MB）</td><td>武哲</td><td class="m-time">2026-12-03 22:42</td><td class="m-group">客户群-天禧4.7ai视频</td><td><span class="m-badge live">已上站</span>已解压为站内可浏览页：<a href="demos/tianxi-workbench/home-framework.html" target="_blank" rel="noopener">4.7 首页框架 Demo</a>（不提交原 zip）</td></tr>
-<tr><td>S05-06_输入体验增强_小样_v2.2.mp4（8.4 MB）</td><td>周峻杰</td><td class="m-time">2026-12-04 16:03</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="2026-12-03.html#demo">在线播放（最新 v2.2，12月4日）</a> · <a href="media/S05-06_输入体验增强_小样_v2.2.mp4" target="_blank" rel="noopener">MP4 直链</a></td></tr>
+<tr><td>S05-06_输入体验增强_小样_v2.2.mp4（8.4 MB）</td><td>周峻杰</td><td class="m-time">2026-12-04 16:03</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="2026-12-03.html#demo">保留展示页入口</a> · <a href="media/S05-06_输入体验增强_小样_v2.2.mp4" target="_blank" rel="noopener">MP4 直链</a>（历史版保留，最新见下方 v3.2）</td></tr>
+<tr><td>S05-06_输入体验增强_小样_v3.2.mp4（8.6 MB，19.9 秒，1080p 60fps，无音轨）</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="#gm-latest-demo">物料页在线播放（当前最新 v3.2）</a> · <a href="media/S05-06_输入体验增强_小样_v3.2.mp4" target="_blank" rel="noopener">MP4 直链</a></td></tr>
+<tr><td>Final_Impact.mp3、Final_Hit.mp3、Glassy_Final_Hit.mp3（各约 2.8 MB，1 分 59 秒，有声）</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="#gm-dec4-audio">配乐参考在线试听</a> · <a href="media/Final_Impact.mp3" target="_blank" rel="noopener">Final_Impact.mp3</a> · <a href="media/Final_Hit.mp3" target="_blank" rel="noopener">Final_Hit.mp3</a> · <a href="media/Glassy_Final_Hit.mp3" target="_blank" rel="noopener">Glassy_Final_Hit.mp3</a></td></tr>
 <tr><td>天禧AI_全片小样_Demo_AI制作版_20261204.mp4（34.5 MB，1 分 49 秒，无声）</td><td>群内同步</td><td class="m-time">2026-12-04</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="delivery.html#d1204">当天交付页在线播放（12月4日晚）</a> · 全片小样 Demo（AI制作版），无声</td></tr>
 <tr><td>天禧AI_输入框_技能与项目_小样_20261204.mp4（7.7 MB，14 秒，无声）</td><td>群内同步</td><td class="m-time">2026-12-04</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge live">已上站</span><a href="delivery.html#d1204">当天交付页在线播放（12月4日晚）</a> · 输入框小样（技能、文件与项目），无声</td></tr>
 <tr><td>天禧AI_武哲粗剪参考片_20261204.mp4（8.7 MB，56 秒，有声）</td><td>武哲</td><td class="m-time">2026-12-04</td><td class="m-group">客户会议</td><td><span class="m-badge live">已上站</span><a href="delivery.html#ref-wuzhe-roughcut">当天交付页·甲方参考在线播放</a> · 客户武哲粗剪参考片，给关键镜头找感觉，不是已定成片</td></tr>
@@ -187,6 +275,9 @@
 <tr><td>交付页_美化版_v1.1_离线版.html（12.5 MB）及交付页_美化版_交接包_v1.0.zip</td><td>群内同步</td><td class="m-time">2026-12-03</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge reg">仅登记</span>这是浏览站样式来源，美化已按 v1.1 上线，离线包不整页替换进仓</td></tr>
 <tr><td>HYQiHei-75W.otf、HYQiHei-60S.otf</td><td>黎宝谊</td><td class="m-time">2026-12-04 11:43</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge reg">仅登记</span>商业字体文件不上公开仓库</td></tr>
 <tr><td>S05-06_输入体验增强_代码交接包_v2.2.zip</td><td>群内同步</td><td class="m-time">2026-12-04</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge reg">仅登记</span>源码交接包，公开站不提供下载</td></tr>
+<tr><td>S05-06_输入体验增强_代码交接包_v2.8.zip</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge reg">仅登记</span>源码交接包，公开站不提供下载</td></tr>
+<tr><td>联想天禧AI片_初稿代码交接包_v1.0_20261204.zip</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge reg">仅登记</span>初稿源码交接包，公开站不提供下载</td></tr>
+<tr><td>分镜表_V2.0版_v1.5_高清素材包.zip</td><td>群内同步</td><td class="m-time">2026-12-04 晚</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge reg">仅登记</span>高清素材压缩包，体积较大，公开站不提供下载</td></tr>
 <tr><td>炼丹科技_Claude规则与skill起步包_v1.0_20261204.zip（约 29 MB，3732 个文件）</td><td>黄忠忠（起步包）</td><td class="m-time">2026-12-04</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge reg">仅登记</span>Claude 规则与 skill 内部起步包；README 写明公司内部资料、不要转发到公司以外，不提交公开仓、不提供公开下载</td></tr>
 <tr><td>炼丹科技内部大包：AgentUI 去卡顿完整包（v2.4）、AI 动效代码版剪映开发交接包、网页制作规范与案例 zip、AgentUI 复刻审查 skill 与反馈总结 zip、Gemini 复刻代码包、无限画布 ThreeJS 包</td><td>群内同步</td><td class="m-time">2026-12-02 / 12-03</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge reg">仅登记</span>公司内部工具与代码包，且体积达数 GB，只在此登记不提交进仓</td></tr>
 <tr><td>Agent参考20261201 大量参考 MP4、炼丹 Agent 宣传片整片、对照_原片vs复刻、Kimi / MiniMax 参考文件夹、屏幕录像 2026-12-04 02-24-50.mov</td><td>群内同步</td><td class="m-time">2026-12-02 / 12-04</td><td class="m-group">联想天禧agent视频</td><td><span class="m-badge reg">仅登记</span>大批参考原片、复刻成片与录屏不上 GitHub；参考视频封面卡片整理见 <a href="benchmark.html">对标</a></td></tr>
@@ -249,7 +340,7 @@
 <li><a href="index.html"><strong>首页</strong><span>镜头路径和全片结构</span></a></li>
 <li><a href="benchmark.html"><strong>对标</strong><span>参考视频封面卡片</span></a></li>
 <li><a href="trends/index.html"><strong>趋势库</strong><span>追波设计趋势</span></a></li>
-<li><a href="feedback.html"><strong>客户意见</strong><span>微信截图和启动会约定</span></a></li>
+<li><a href="feedback.html"><strong>客户意见</strong><span>微信截图、启动会约定与 12-04 客户晚会</span></a></li>
 <li><a href="vi.html"><strong>VI</strong><span>天禧标志、球体、官方运动状态和设计稿入口</span></a></li>
 <li><a href="figma.html"><strong>Figma 对照</strong><span>S01–S23 和 Figma 画板，可参考或暂无对应</span></a></li>
 <li><a href="delivery.html"><strong>当天交付</strong><span>制作方 2026-12-02 给出的视频排期和组件库排期</span></a></li>
@@ -263,8 +354,17 @@
 <li><a href="shots/全片分镜_三个问题版_v1.0.html"><strong>全片分镜（三个问题版）v1.0（旧版）</strong><span>早期 107 秒 A 版讨论稿</span></a></li>
 <li><a href="shots/天禧AI片_三个问题版修改单_v1.0.html"><strong>三个问题版修改单 v1.0</strong><span>给三个问题版分镜的修改建议单</span></a></li>
 <li><a href="shots/天禧AI片_改后分镜时间线_v1.0.html"><strong>改后分镜时间线 v1.0</strong><span>按八条建议改过的分镜时间线</span></a></li>
-<li><a href="reports/DeepSeekHarness参考片_叙事逻辑拆解_v1.0.html"><strong>DeepSeek Harness 参考片叙事逻辑拆解 v1.0</strong><span>参考片叙事结构逐段拆解</span></a></li>
+<li><a href="reports/DeepSeekHarness参考片_叙事逻辑拆解_v1.2_单文件.html"><strong>DeepSeek Harness 参考片叙事逻辑拆解 v1.2（最新）</strong><span>参考片叙事结构最新逐段拆解</span></a></li>
+<li><a href="reports/DeepSeekHarness参考片_叙事逻辑拆解_v1.0.html"><strong>DeepSeek Harness 参考片叙事逻辑拆解 v1.0（历史版）</strong><span>参考片叙事结构早期拆解版</span></a></li>
 <li><a href="reports/天禧AI片_DS叙事逻辑的启发_v1.0.html"><strong>DS 叙事逻辑的启发 v1.0</strong><span>对天禧 AI 4.7 发布片的叙事借鉴</span></a></li>
+<li><a href="reports/天禧AI片_1204会议意见和改进方案_v1.0_单文件.html"><strong>12-04 会议意见和改进方案 v1.0</strong><span>12 月 4 日晚对片会意见整理与改进方案</span></a></li>
+<li><a href="reports/天禧AI片_新创意脚本_v0.1_单文件.html"><strong>新创意脚本 v0.1</strong><span>12 月 5 日晚上要和武哲对的新创意脚本</span></a></li>
+<li><a href="reports/天禧AI片_逐镜关键文案表_v0.1_单文件.html"><strong>逐镜关键文案表 v0.1</strong><span>逐镜屏幕关键文案与待确认项</span></a></li>
+<li><a href="reports/天禧AI片_视觉样张和转场小样_v1.0_单文件.html"><strong>视觉样张和转场小样 v1.0</strong><span>12-04 改进方案配套视觉样张与转场演示</span></a></li>
+<li><a href="reports/搜索框高级配色方案_v1.1_单文件.html"><strong>搜索框高级配色方案 v1.1</strong><span>输入框镜头背景、光边与柔影配色方案</span></a></li>
+<li><a href="reports/天禧AI片_素材缺口和待办_v1.2_单文件.html"><strong>素材缺口和待办 v1.2</strong><span>21 镜逐镜素材盘点与待确认事项</span></a></li>
+<li><a href="reports/配乐音效风格说明_v1.0.html"><strong>配乐音效风格说明 v1.0</strong><span>科技电子乐风格说明、段落结构与音效提示词</span></a></li>
+<li><a href="shots/脚本逐镜对照_天禧AI4.7_v1.1_只有Figma.html"><strong>脚本逐镜对照 v1.1（只有 Figma）</strong><span>甲方脚本 V2.0 与分镜 v1.2 逐镜对照</span></a></li>
 <li><a href="reports/S05-06_输入体验增强_参考与规范汇报_v1.2.html"><strong>S05–06 参考与规范汇报 v1.2</strong><span>输入体验增强小样的参考与 VI 规范</span></a></li>
 <li><a href="reports/风格定义与脚本核对_v1.0.html"><strong>风格定义与脚本核对 v1.0（离线查阅）</strong><span>群内早期核对稿，最新结论已合入 12月3日晚交付页</span></a></li>
 </ul>

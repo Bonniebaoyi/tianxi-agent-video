@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天禧 AI 4.7 发布片 · 配乐音效风格说明 v1.0</title>
+<style>
+body{margin:0;background:#f4f5f7;color:#1b1d22;font:16px/1.75 "PingFang SC","Microsoft YaHei",sans-serif}
+.页{max-width:900px;margin:0 auto;padding:40px 24px 60px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 10px}
+.副{color:#6b6f7a;margin:0 0 20px}
+.卡{background:#fff;border-radius:12px;padding:18px 22px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+pre{background:#1b1d22;color:#e8eaf0;border-radius:10px;padding:16px 18px;white-space:pre-wrap;font:14px/1.6 Menlo,Consolas,monospace;margin:0}
+button{margin:8px 0 0;border:0;background:#345eff;color:#fff;border-radius:8px;padding:6px 14px;font-size:14px;cursor:pointer}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+td,th{padding:8px 12px;border-bottom:1px solid #e3e5ea;text-align:left;font-size:14px;vertical-align:top}
+th{background:#fafafb;color:#6b6f7a;font-weight:500}td:first-child{white-space:nowrap;color:#6b6f7a}
+</style></head><body><div class="页">
+<h1>天禧 AI 4.7 发布片 · 配乐音效风格</h1>
+<p class="副">联想天禧个人超级智能体发布会大屏片，107 秒，无旁白无歌词，全靠音乐和界面音效。</p>
+
+<h2>一句话风格</h2>
+<div class="卡"><b>轻快、干净的科技电子乐，带“AI 智能体在干活”的感觉</b>：清脆的数字拨弦、16 分音符跳动琶音、细小的数据“哔哔”声当打击乐、弹跳的贝斯。开头像 AI 在思考，滴答滴答；越往后越亮，最后推到发布会高潮，用一个明亮的长和弦收尾。整体冷、通透、高级，像 Google Gemini、苹果那种产品发布片：不要电影感和史诗感，不要人声，不要躁，也不要俗气的企业宣传片味。界面音效全部清脆、轻、短，属于同一个家族。</div>
+
+<h2>直接贴给 AI 的提示词</h2>
+<pre id="p1">upbeat tech electronic, light and bouncy, instrumental, 120 bpm, E major, crisp digital plucks, 16th-note synth arpeggio, tiny glitchy data blips as percussion, playful bouncy bass, snappy claps, clean premium modern production, smart nimble optimistic AI agent feel, starts like an AI thinking and builds to a bright joyful launch finale, ends on one bright sustained chord</pre>
+<button onclick="navigator.clipboard.writeText(document.getElementById('p1').innerText);this.textContent='已复制'">复制</button>
+<p class="副" style="margin-top:14px">不要：</p>
+<pre id="p2">vocals, choir, cinematic, epic orchestral, slow, dark, ambient drone, dubstep, heavy EDM drop, trap, guitar, piano ballad, lo-fi, 8-bit, aggressive, distorted, cheesy corporate</pre>
+<button onclick="navigator.clipboard.writeText(document.getElementById('p2').innerText);this.textContent='已复制'">复制</button>
+<p class="副" style="margin-top:14px">音效统一用这句打底，后面接具体动作（点击、展开、发送、完成…）：</p>
+<pre id="p3">crisp light digital UI sound, clean, short, almost no reverb, premium tech, AI agent processing data</pre>
+<button onclick="navigator.clipboard.writeText(document.getElementById('p3').innerText);this.textContent='已复制'">复制</button>
+
+<h2>段落结构（120 拍每分钟，一拍 0.5 秒，画面切点都在拍上）</h2>
+<table><tr><th>时间</th><th>画面</th><th>音乐</th></tr>
+<tr><td>0–16 秒</td><td>品牌开场、内核、记忆，穿进输入框</td><td>轻：数字微光 + 滴答脉冲 + 数据哔哔声，16 秒上扬后切断</td></tr>
+<tr><td>16–28 秒</td><td>输入框：技能、连接器、知识库、项目、权限、模型</td><td>轻弹律动，音量压低，给点击声让路；27.5 秒“发送”</td></tr>
+<tr><td>28–51 秒</td><td>图表回答、任务过程、产物、电脑和手机随处唤起</td><td>琶音变密像数据流，39 秒底鼓进来；<b>50.5–51 秒停一拍</b></td></tr>
+<tr><td>51–56 秒</td><td>新首页亮相</td><td>第一拍回来，干净明亮</td></tr>
+<tr><td>56–84 秒</td><td>生态数字、办公 / 创作 / 编程 / 生活四个场景</td><td>全编制轻快律动，56、57、58 秒三下重拍，每个场景切换一个重拍</td></tr>
+<tr><td>84–90 秒</td><td>一体多端</td><td>快速上扬，<b>89.5–90 秒停一拍</b></td></tr>
+<tr><td>90–100 秒</td><td>九大卖点卡片</td><td>全片最亮最满</td></tr>
+<tr><td>100–107 秒</td><td>品牌落版</td><td>一个明亮长和弦，干净收尾</td></tr>
+</table>
+
+<h2>交付</h2>
+<div class="卡">WAV，48 kHz，24 位；整体响度 −16 LUFS，峰值不超过 −1 dBTP；交混音成品 1 条，加配乐、音效两条分轨（从 0 秒对齐）。</div>
+</div></body></html>
