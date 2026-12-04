@@ -13,6 +13,60 @@
 .page-shell.delivery-schedule .page-main{
   padding-bottom:calc(100dvh - 180px);
 }
+.delivery-table{
+  table-layout:fixed;
+}
+.delivery-table th:nth-child(1){
+  width:max(28%,16rem);
+}
+.delivery-table th:nth-child(2){
+  width:7.5rem;
+}
+.delivery-table tr#d1204 td{
+  border-bottom:0;
+  padding-bottom:10px;
+}
+.delivery-table tr.delivery-media-row td{
+  padding:6px 18px 20px;
+  background:linear-gradient(180deg,rgba(246,246,250,.32),rgba(246,246,250,.72));
+}
+.delivery-videos{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+  width:100%;
+  max-width:100%;
+}
+.delivery-video-card{
+  margin:0;
+  min-width:0;
+  padding:14px;
+  border-radius:var(--r-sm);
+  background:var(--card);
+  box-shadow:var(--shadow-sm),inset 0 0 0 1px var(--line);
+}
+.delivery-video-title{
+  margin:0 0 10px;
+  font-size:14px;
+  font-weight:500;
+  line-height:1.5;
+  color:var(--ink);
+}
+.delivery-video-player{
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:auto;
+  aspect-ratio:16/9;
+  border-radius:12px;
+  background:#f4f4f8;
+  box-shadow:0 0 0 1px var(--line),var(--shadow-sm);
+}
+@media (max-width:900px){
+  .delivery-videos{
+    grid-template-columns:1fr;
+  }
+}
 </style>
 </head>
 <body>
@@ -57,7 +111,21 @@
 <tr id="d1204">
 <td class="when">12月4日晚</td>
 <td class="kind"><span class="delivery-tag video">视频</span></td>
-<td>全片小样 Demo（ai制作版）；这两天沟通确定具体分镜</td>
+<td>全片小样 Demo（AI制作版）；这两天沟通确定具体分镜</td>
+</tr>
+<tr class="delivery-media-row">
+<td colspan="3">
+<div class="delivery-videos">
+<figure class="delivery-video-card">
+<figcaption class="delivery-video-title">全片小样 Demo（AI制作版） · 1 分 49 秒 · 无声</figcaption>
+<video class="delivery-video-player" controls playsinline preload="metadata" width="1920" height="1080" src="media/天禧AI_全片小样_Demo_AI制作版_20261204.mp4?v=20261204"></video>
+</figure>
+<figure class="delivery-video-card">
+<figcaption class="delivery-video-title">输入框小样：技能、文件与项目 · 14 秒 · 无声</figcaption>
+<video class="delivery-video-player" controls playsinline preload="metadata" width="1920" height="1080" src="media/天禧AI_输入框_技能与项目_小样_20261204.mp4?v=20261204"></video>
+</figure>
+</div>
+</td>
 </tr>
 <tr id="d1206">
 <td class="when">12月6日晚</td>
@@ -108,7 +176,7 @@
 </main>
 <footer class="site-footer">
 <span class="lockup" aria-label="天禧 AI"><img class="orb" src="images/vi/orb-light.webp" alt="" width="508" height="511"><img class="mark" src="images/vi/wordmark-light-black.svg" alt="天禧 AI" width="238" height="70"></span>
-<p>最近更新：2026-12-03 17:01（亚洲/上海，UTC+8）</p>
+<p>最近更新：2026-12-04（亚洲/上海，UTC+8）</p>
 </footer>
 <script src="js/site.js" defer></script>
 </body>
