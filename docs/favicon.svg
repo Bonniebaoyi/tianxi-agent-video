@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="7" fill="#f6f9fe"/>
-  <rect x="1" y="1" width="30" height="30" rx="6" fill="none" stroke="#d6dce7"/>
-  <rect x="15" y="5" width="2" height="22" fill="#3f63e6"/>
-  <circle cx="16" cy="16" r="4.5" fill="#3658d7"/>
+  <defs>
+    <radialGradient id="orb" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="38%" stop-color="#A8B5F2"/>
+      <stop offset="72%" stop-color="#AD9BF3"/>
+      <stop offset="92%" stop-color="#EEA2D9"/>
+      <stop offset="100%" stop-color="#E7A686"/>
+    </radialGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="#ffffff"/>
+  <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#1c2038" stroke-opacity="0.1"/>
+  <circle cx="16" cy="16" r="10.5" fill="url(#orb)"/>
 </svg>
