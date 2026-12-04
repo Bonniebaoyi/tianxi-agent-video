@@ -8,139 +8,239 @@
 <meta name="theme-color" content="#ffffff">
 <title>天禧 Agent 宣传片 12月3日晚交付</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/site.css?v=20261203-1736">
+<link rel="stylesheet" href="css/site.css?v=20261204-v11">
 <style>
 html{scroll-behavior:auto !important}
-body{background:#fff;font-size:14px;line-height:1.5}
+body{font-size:15px;line-height:1.7}
+a{color:inherit}
+
+/* ── 顶栏：毛玻璃 + 官方横版组合 + 分段胶囊 ── */
 .client-bar{
-  position:sticky;top:0;z-index:20;
-  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
-  padding:10px clamp(16px, 2.4vw, 40px);
-  background:#fff;border-bottom:1px solid #d6dce7;
+  position:sticky;top:0;z-index:30;
+  background:rgba(255,255,255,.72);
+  -webkit-backdrop-filter:blur(20px) saturate(1.5);backdrop-filter:blur(20px) saturate(1.5);
+  border-bottom:1px solid var(--line);
 }
-.client-bar .brand{color:#1d1e20;font-weight:600;text-decoration:none;font-size:15px}
-.client-bar .brand-sub{color:var(--quiet,#6b7078)}
-.client-anchors{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
-.client-anchors a{color:#3658d7;text-decoration:none;font-size:14px}
-.client-anchors a[aria-current="true"]{color:#1d1e20;font-weight:650}
-main{padding:12px 0 28px}
-.client-page{
-  width:auto;
-  max-width:none;
-  margin:0 clamp(16px, 2.4vw, 40px) 28px;
-  display:block;
-  font-size:14px;
-  line-height:1.5;
+.bar-in{
+  max-width:calc(var(--wrap) + 2*var(--gutter));margin:0 auto;padding:12px var(--gutter);
+  display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;
 }
-.client-page h2{margin:0 0 8px;font-size:19px;line-height:1.35;font-weight:650}
-.client-page h3{margin:14px 0 6px;font-size:15px;line-height:1.35;font-weight:650}
-.client-page p,.client-page li{font-size:14px;line-height:1.5}
-.client-page ul{margin:8px 0 0;padding-left:1.15em}
-.client-page li+li{margin-top:4px}
-.pic-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin-top:12px}
-.vi-row{grid-template-columns:repeat(3, minmax(0, 1fr))}
+.client-bar .brand{display:flex;align-items:center;gap:14px;min-width:0;text-decoration:none;color:var(--ink)}
+.client-bar .lockup{--h:22px}
+.client-bar .brand-text{display:flex;align-items:baseline;gap:8px;padding-left:14px;border-left:1px solid var(--line-2);white-space:nowrap;font-size:14px}
+.client-bar .brand-text b{font-weight:500}
+.client-bar .brand-text span{color:var(--ink-3)}
+.client-anchors{
+  display:inline-flex;gap:2px;padding:4px;border-radius:999px;
+  background:rgba(238,239,246,.85);box-shadow:inset 0 0 0 1px var(--line);
+}
+.client-anchors a{
+  padding:7px 16px;border-radius:999px;text-decoration:none;
+  color:var(--ink-2);font-size:14px;line-height:1.4;white-space:nowrap;
+  transition:background .2s,color .2s,box-shadow .2s;
+}
+.client-anchors a:hover{color:var(--ink)}
+.client-anchors a[aria-current="true"]{background:#fff;color:var(--ink);font-weight:500;box-shadow:0 1px 2px rgba(30,36,80,.08),0 4px 12px -4px rgba(80,76,170,.22)}
+
+/* ── 版心 ── */
+main{padding:0 0 40px}
+.client-page{max-width:calc(var(--wrap) + 2*var(--gutter));margin:0 auto;padding:0 var(--gutter)}
+
+/* ── 每页开头：居中大标题，黑色细字 + 彩色流动关键词 ── */
+.client-page .hero{display:block;text-align:center;padding:clamp(48px,8vw,96px) 0 clamp(28px,4vw,44px)}
+.client-page .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:6px 14px 6px 8px;border-radius:999px;
+  background:rgba(255,255,255,.8);box-shadow:var(--shadow-sm),inset 0 0 0 1px var(--line);
+  font-size:13px;letter-spacing:.01em;color:var(--ink-2);
+}
+.client-page .eyebrow::before{display:none}
+.client-page .eyebrow img{width:20px;height:20px;display:block;object-fit:contain}
+.client-page h2{margin:0;font-size:clamp(34px,5.4vw,58px);line-height:1.18;font-weight:300;letter-spacing:.01em}
+.client-page .lede{max-width:40em;margin:18px auto 0;color:var(--ink-2);font-size:clamp(15px,1.6vw,17px);line-height:1.75}
+.client-page .lede b{color:var(--ink);font-weight:500}
+
+/* 分组小标题 */
+.group{display:flex;align-items:center;gap:12px;margin:56px 0 18px;font-size:13px;font-weight:500;letter-spacing:.06em;color:var(--ink-3)}
+.group::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ring);flex:none}
+.group::after{content:"";flex:1;height:1px;background:var(--line)}
+.group:first-child{margin-top:0}
+.client-page .note{margin:28px auto 0;text-align:center;color:var(--ink-3);font-size:14px}
+
+/* ── 风格规则：便当卡片 ── */
+.rule-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.client-page .rule{
+  position:relative;margin:0;border:0;padding:22px 24px 24px;border-radius:var(--r);
+  background:var(--card);box-shadow:var(--shadow),inset 0 0 0 1px var(--line);
+}
+.rule-k{display:inline-flex;align-items:center;gap:7px;margin-bottom:10px;padding:3px 11px 3px 9px;border-radius:999px;background:var(--tint);font-size:13px;font-weight:500;color:var(--ink)}
+.rule-k::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ring)}
+.client-page .rule p{margin:0;color:var(--ink-2);font-size:14.5px;line-height:1.75}
+.client-page .rule.wide{grid-column:span 2}
+
+/* ── 图片卡 ── */
 .client-page figure{margin:0}
-.pic-open{display:block;width:100%;margin:0;padding:0;border:0;background:none;cursor:zoom-in;text-align:left;color:inherit;font:inherit}
-.pic-open.on-dark,.pic-open.on-dark img{background:#1d1e20}
-.client-page figure img{display:block;width:100%;height:auto;border:1px solid #d6dce7;border-radius:8px;background:#fff}
-#pic-zoom{position:fixed;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;padding:56px 16px 16px;background:rgba(17,17,17,.92);transition:none;animation:none}
-#pic-zoom[hidden]{display:none !important}
-#pic-zoom img{display:block;max-width:100%;max-height:calc(100vh - 80px);width:auto;height:auto;object-fit:contain;background:#fff;border:0;border-radius:0;cursor:default;transition:none;animation:none}
-.pic-zoom-close{position:absolute;top:12px;right:12px;min-height:32px;padding:0 12px;border:0;border-radius:999px;background:#fff;color:#1d1e20;font-size:13px;font-weight:600;cursor:pointer}
-.client-page figcaption{margin-top:4px;color:#585c62;font-size:12px;line-height:1.45}
-.demo-video{display:block;width:100%;height:auto;margin:10px 0 8px;background:#111;border-radius:8px}
-.demo-section{margin-top:24px;padding-top:18px;border-top:1px solid #d6dce7}
-.demo-section h3{margin-top:0}
-.demo-meta{display:grid;grid-template-columns:6em minmax(0,1fr);gap:6px 14px;margin:10px 0 14px;padding:12px 14px;background:#f8fafd;border:1px solid #d6dce7;border-radius:10px}
-.demo-meta dt{color:#585c62;font-weight:600}
-.demo-meta dd{margin:0;color:#1d1e20}
-.demo-frames{display:grid;gap:12px;margin-top:12px}
+.pic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pic-open{
+  display:block;width:100%;margin:0;padding:0;border:0;background:var(--soft);
+  border-radius:var(--r);overflow:hidden;cursor:zoom-in;color:inherit;font:inherit;text-align:left;
+  box-shadow:var(--shadow),inset 0 0 0 1px var(--line);
+  transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;
+}
+.pic-open:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.pic-open img{display:block;width:100%;height:auto}
+.crop .pic-open img{aspect-ratio:16/9;height:auto;object-fit:cover;object-position:50% 0}
+.client-page figcaption{margin:12px 4px 0;color:var(--ink-2);font-size:13.5px;line-height:1.6}
+.tag{display:inline-block;margin-right:6px;padding:1px 8px;border-radius:999px;background:var(--soft);box-shadow:inset 0 0 0 1px var(--line);font-size:12px;color:var(--ink-3);vertical-align:1px}
+
+/* VI 三格：浅底方块里放原件，不拉伸 */
+.vi-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+.vi-row .pic-open{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:radial-gradient(70% 70% at 50% 45%, #fff 0%, #f7f6fc 60%, #f1f0f8 100%)}
+.vi-row .pic-open img{width:auto;max-width:62%;max-height:72%}
+.vi-row .pic-open.on-white{background:#fff}
+.vi-row .pic-open img.wm{height:44px;max-width:64%}
+
+/* ── 脚本建议：大圆角卡片 ── */
+.script-list{display:grid;gap:20px}
+.script-item{padding:clamp(22px,3vw,34px);border-radius:var(--r-lg);background:var(--card);box-shadow:var(--shadow),inset 0 0 0 1px var(--line)}
+.client-page .script-item h3{display:flex;align-items:center;gap:14px;margin:0 0 14px;font-size:clamp(19px,2vw,22px);line-height:1.35;font-weight:500}
+.num{
+  flex:none;display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;
+  border:1.5px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--ring) border-box;
+  font-size:15px;font-weight:500;font-family:"Inter",var(--font);
+}
+.script-item > p{margin:0;color:var(--ink-2)}
+.script-item ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.script-item li{position:relative;padding:14px 16px 14px 34px;border-radius:var(--r-sm);background:var(--soft);color:var(--ink-2);font-size:14.5px;line-height:1.75}
+.script-item li::before{content:"";position:absolute;left:16px;top:24px;width:6px;height:6px;border-radius:50%;background:var(--ring)}
+.script-item li b{color:var(--ink);font-weight:500}
+.script-item .pic-grid,.script-item > figure{margin-top:22px}
+.script-item .pic-open{border-radius:var(--r-sm);background:#fff}
+.script-item .pic-grid .pic-open img{aspect-ratio:4/3;object-fit:contain;background:#fff}
+
+/* ── Demo：视频外圈一道天禧配色的柔辉光 ── */
+@property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
+.video-glow{position:relative;margin:4px 0 0;isolation:isolate}
+.video-glow::before{
+  content:"";position:absolute;inset:-10px;z-index:-1;border-radius:calc(var(--r-lg) + 10px);
+  background:conic-gradient(from var(--a),var(--orb-blue),var(--orb-lilac),var(--orb-pink),var(--orb-warm),var(--orb-blue));
+  filter:blur(26px);opacity:.55;animation:spin 14s linear infinite;
+}
+@keyframes spin{to{--a:360deg}}
+.demo-video{display:block;width:100%;height:auto;border-radius:var(--r-lg);background:#f4f4f8;box-shadow:0 0 0 1px rgba(255,255,255,.7),var(--shadow-lg)}
+.dl-row{display:flex;justify-content:center;margin-top:28px}
+.dl-btn{
+  display:inline-flex;align-items:center;gap:10px;padding:10px 20px 10px 14px;border-radius:999px;
+  background:#fff;text-decoration:none;font-size:14px;color:var(--ink);
+  box-shadow:var(--shadow),inset 0 0 0 1px var(--line);transition:box-shadow .25s,transform .25s;
+}
+.dl-btn:hover{color:var(--ink);transform:translateY(-1px);box-shadow:var(--shadow-lg),inset 0 0 0 1px var(--line-2)}
+.dl-btn i{display:grid;place-items:center;width:28px;height:28px;flex:none;border-radius:50%;background:var(--tint);font-style:normal}
+.dl-btn small{color:var(--ink-3);font-size:13px;white-space:nowrap;flex:none}
+
+.demo-section{margin-top:8px}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;align-items:start}
+.panel{padding:clamp(20px,2.6vw,28px);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow),inset 0 0 0 1px var(--line)}
+.panel > p{margin:0 0 6px;color:var(--ink-2)}
+.demo-meta{display:grid;grid-template-columns:6.5em minmax(0,1fr);margin:6px 0 0}
+.demo-meta dt,.demo-meta dd{padding:11px 0;border-top:1px solid var(--line);font-size:14px}
+.demo-meta dt{color:var(--ink-3)}
+.demo-meta dd{margin:0;color:var(--ink)}
+.demo-meta dt:first-of-type,.demo-meta dt:first-of-type + dd{border-top:0}
+.demo-frames{display:grid;gap:16px}
+.demo-frames + .demo-frames{margin-top:16px}
 .demo-frames-4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .demo-frames-3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.demo-table-wrap{overflow-x:auto;margin-top:10px;border:1px solid #d6dce7;border-radius:10px;background:#fff}
-.demo-table{width:100%;min-width:36rem;border-collapse:collapse;font-size:13.5px;line-height:1.5}
-.demo-table th,.demo-table td{padding:10px 12px;border-bottom:1px solid #d6dce7;text-align:left;vertical-align:top}
-.demo-table thead th{background:#f1f4fb;color:#585c62;font-size:13px;font-weight:600}
+.demo-frames .pic-open{border-radius:var(--r-sm)}
+.demo-frames figcaption{font-size:13px}
+
+.demo-table-wrap{overflow-x:auto;border-radius:var(--r);background:var(--card);box-shadow:var(--shadow),inset 0 0 0 1px var(--line)}
+.demo-table{width:100%;min-width:40rem;border-collapse:collapse;font-size:14px;line-height:1.7}
+.demo-table th,.demo-table td{padding:14px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.demo-table thead th{background:linear-gradient(90deg,rgba(168,181,242,.12),rgba(238,162,217,.10));color:var(--ink-2);font-size:13px;font-weight:500}
 .demo-table tbody tr:last-child td{border-bottom:0}
-.demo-table td:first-child{width:12em;font-weight:600}
+.demo-table td{color:var(--ink-2)}
+.demo-table td:first-child{width:12em;color:var(--ink);font-weight:500}
 .demo-table td:last-child{width:16em}
-.demo-swatches{margin-top:12px;padding:10px 12px;background:#f8fafd;border:1px solid #d6dce7;border-radius:10px;font-size:13.5px;line-height:1.7;color:#1d1e20}
-.demo-chip{display:inline-block;width:12px;height:12px;border-radius:3px;border:1px solid rgba(29,30,32,.16);vertical-align:-2px;margin:0 4px 0 6px}
-.demo-vi-orbs{display:grid;grid-template-columns:repeat(2,minmax(0,220px));gap:12px 14px;margin-top:12px}
-@media (max-width:900px){
+.demo-swatches{margin-top:16px;padding:16px 20px;border-radius:var(--r);background:var(--soft);font-size:14px;line-height:2.1;color:var(--ink-2)}
+.demo-chip{display:inline-block;width:16px;height:16px;border-radius:50%;margin:0 5px 0 10px;vertical-align:-3px;box-shadow:inset 0 0 0 1px rgba(28,32,56,.10),0 2px 6px -2px rgba(80,76,170,.3)}
+.demo-vi-orbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.demo-vi-orbs .pic-open{background:#fff;border-radius:var(--r-sm)}
+
+/* ── 页脚 ── */
+.foot{display:flex;flex-direction:column;align-items:center;gap:10px;margin:80px auto 0;padding:32px var(--gutter) 8px;color:var(--ink-3);font-size:13px}
+.foot .lockup{--h:18px}
+
+/* ── 放大看图：浅色毛玻璃底 ── */
+#pic-zoom{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:64px 20px 20px;background:rgba(244,244,250,.82);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+#pic-zoom img{display:block;max-width:100%;max-height:calc(100vh - 92px);width:auto;height:auto;object-fit:contain;background:#fff;border-radius:18px;box-shadow:var(--shadow-lg);cursor:default}
+.pic-zoom-close{position:absolute;top:14px;right:16px;min-height:36px;padding:0 16px;border:0;border-radius:999px;background:#fff;color:var(--ink);font:inherit;font-size:14px;cursor:pointer;box-shadow:var(--shadow),inset 0 0 0 1px var(--line)}
+
+/* ── 响应式 ── */
+@media (max-width:980px){
+  .rule-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .client-page .rule.wide{grid-column:auto}
+  .split{grid-template-columns:1fr}
   .demo-frames-4,.demo-frames-3{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:720px){
-  .pic-grid,.vi-row,.demo-frames-4,.demo-frames-3{grid-template-columns:1fr}
-  .demo-vi-orbs{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .demo-meta{grid-template-columns:1fr;gap:2px}
-  .demo-meta dt{margin-top:6px}
-  .demo-meta dt:first-child{margin-top:0}
+  .client-bar .brand-text{display:none}
+  .bar-in{justify-content:center}
+  .client-anchors a{padding:7px 12px}
+  .rule-grid,.pic-grid{grid-template-columns:1fr}
+  .vi-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .vi-row figcaption{font-size:12px}
+  .demo-meta{grid-template-columns:5.5em minmax(0,1fr)}
 }
-.script-item{
-  margin-top:16px;
-  padding:16px 18px 18px;
-  border:1px solid #d6dce7;
-  border-radius:10px;
-  background:#fff;
+@media (max-width:440px){
+  .vi-row{grid-template-columns:1fr}
+  .demo-frames-4,.demo-frames-3{grid-template-columns:1fr}
 }
-.client-page .script-item h3{
-  margin:0 0 10px;
-  padding-bottom:10px;
-  border-bottom:1px solid #d6dce7;
-  font-size:17px;
-  line-height:1.35;
-  font-weight:650;
-}
-.script-item .pic-grid{margin-top:14px}
-.script-item > figure{margin-top:14px}
-.client-page .style-rules{
-  margin:10px 0 12px;
-  padding:12px 14px;
-  display:grid;
-  grid-template-columns:6.5em minmax(0,1fr);
-  gap:6px 14px;
-  background:#f8fafd;
-  border:1px solid #d6dce7;
-  border-radius:10px;
-}
-.client-page .style-rules dt{margin:0;color:#585c62;font-weight:650}
-.client-page .style-rules dd{margin:0;color:#1d1e20}
-@media (max-width:720px){
-  .client-page .style-rules{grid-template-columns:1fr;gap:2px}
-  .client-page .style-rules dt{margin-top:6px}
-  .client-page .style-rules dt:first-child{margin-top:0}
+@media (prefers-reduced-motion:reduce){
+  .kw,.video-glow::before{animation:none}
+  .pic-open,.dl-btn{transition:none}
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#style">跳到正文</a>
 <header class="client-bar">
-<span class="brand">天禧 Agent 宣传片 <span class="brand-sub">12月3日晚交付</span></span>
+<div class="bar-in">
+<span class="brand">
+<span class="lockup" aria-label="天禧 AI"><img class="orb" src="images/vi/orb-light.webp" alt="" width="508" height="511"><img class="mark" src="images/vi/wordmark-light-black.svg" alt="天禧 AI" width="238" height="70"></span>
+<span class="brand-text"><b>Agent 宣传片</b><span>12月3日晚交付</span></span>
+</span>
 <nav class="client-anchors" aria-label="本页">
 <a href="#style" aria-current="true">风格定义</a>
 <a href="#script">脚本建议修改</a>
 <a href="#demo">搜索框 Demo</a>
 </nav>
+</div>
 </header>
 <main id="content">
 <div class="client-page">
 
 <section id="style" aria-labelledby="style-title">
-<h2 id="style-title">风格定义</h2>
-<p><b>白底、干净、浅蓝浅紫。</b>调子学 Gemini 发布片，品牌和界面用天禧自己的。</p>
-<dl class="style-rules">
-<dt>画面</dt><dd>白底，多留白。氛围色从浅色球里取：浅蓝、浅紫，暖橙只做点缀。不用饱和蓝紫。</dd>
-<dt>品牌</dt><dd>浅色球 + 黑色字标。字标用矢量原件，不重打、不变形、不换色。深色球只在「深浅模式跟随」那段出现，而且整套切成黑底白字。</dd>
-<dt>主线</dt><dd>天禧球、输入框、设备三样贯穿全片，用来接镜头。第 2 章以输入框为中心：居中的大圆角白色输入框。</dd>
-<dt>动效</dt><dd>每一镜讲清三件事：用户做了什么、产品怎么变、最后得到什么。光跟着动作走，有输入、思考、出结果时才亮。</dd>
-<dt>界面</dt><dd>以 Figma 产品稿为准，不自己编。输入框提示语、模型名单等甲方确认，小样里先用占位。</dd>
-<dt>字体</dt><dd>中文思源黑体，英文 Gotham。字幕用思源黑体 Normal + Gotham Book。Gotham 授权待甲方提供，暂用 Inter。</dd>
-<dt>借 Gemini</dt><dd>借：干净、以输入框为中心、镜头节奏。不借：四色星标、Google Sans、Google 配色。</dd>
-<dt>声音</dt><dd>无旁白，音乐和音效带节奏。</dd>
-<dt>规格</dt><dd>4K、16:9、60 帧。</dd>
-</dl>
-<p>下面的搜索框小样是这一风格的样片，不是整片内容。</p>
+<div class="hero">
+<p class="eyebrow"><img src="images/vi/orb-light.webp" alt="" width="20" height="20">12月3日晚交付 · 1 / 3</p>
+<h2 id="style-title">风格<span class="kw">定义</span></h2>
+<p class="lede"><b>白底、干净、浅蓝浅紫。</b>调子学 Gemini 发布片，品牌和界面用天禧自己的。</p>
+</div>
+
+<div class="rule-grid">
+<div class="rule"><span class="rule-k">画面</span><p>白底，多留白。氛围色从浅色球里取：浅蓝、浅紫，暖橙只做点缀。不用饱和蓝紫。</p></div>
+<div class="rule wide"><span class="rule-k">品牌</span><p>浅色球 + 黑色字标。字标用矢量原件，不重打、不变形、不换色。深色球只在「深浅模式跟随」那段出现，而且整套切成黑底白字。</p></div>
+<div class="rule wide"><span class="rule-k">主线</span><p>天禧球、输入框、设备三样贯穿全片，用来接镜头。第 2 章以输入框为中心：居中的大圆角白色输入框。</p></div>
+<div class="rule"><span class="rule-k">动效</span><p>每一镜讲清三件事：用户做了什么、产品怎么变、最后得到什么。光跟着动作走，有输入、思考、出结果时才亮。</p></div>
+<div class="rule"><span class="rule-k">界面</span><p>以 Figma 产品稿为准，不自己编。输入框提示语、模型名单等甲方确认，小样里先用占位。</p></div>
+<div class="rule"><span class="rule-k">字体</span><p>中文思源黑体，英文 Gotham。字幕用思源黑体 Normal + Gotham Book。Gotham 授权待甲方提供，暂用 Inter。</p></div>
+<div class="rule"><span class="rule-k">借 Gemini</span><p>借：干净、以输入框为中心、镜头节奏。不借：四色星标、Google Sans、Google 配色。</p></div>
+<div class="rule"><span class="rule-k">声音</span><p>无旁白，音乐和音效带节奏。</p></div>
+<div class="rule wide"><span class="rule-k">规格</span><p>4K、16:9、60 帧。</p></div>
+</div>
+
+<p class="note">下面的搜索框小样是这一风格的样片，不是整片内容。</p>
+
+<h3 class="group">天禧搜索框小样</h3>
 <div class="pic-grid">
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：天禧搜索框小样，有问题尽管问天禧"><img src="images/delivery/style/tianxi-demo-ask.jpg?v=20261203e" alt="天禧搜索框小样，界面写有问题，尽管问天禧" width="1920" height="1080"></button>
@@ -151,13 +251,15 @@ main{padding:12px 0 28px}
 <figcaption>天禧搜索框小样。选择模型：天禧 Pro、天禧 Flash。</figcaption>
 </figure>
 </div>
+
+<h3 class="group">VI 元素</h3>
 <div class="pic-grid vi-row">
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：天禧浅色球体"><img src="images/vi/orb-light.webp" alt="天禧浅色球体，浅蓝浅紫，边缘有暖橙光" width="508" height="511"></button>
 <figcaption>浅色球体：浅蓝浅紫，暖橙光边。</figcaption>
 </figure>
 <figure>
-<button type="button" class="pic-open" aria-label="放大查看：天禧字标，浅色模式黑字"><img src="images/vi/wordmark-light-black.svg" alt="天禧字标，浅色模式用黑字" width="238" height="70"></button>
+<button type="button" class="pic-open on-white" aria-label="放大查看：天禧字标，浅色模式黑字"><img class="wm" src="images/vi/wordmark-light-black.svg" alt="天禧字标，浅色模式用黑字" width="238" height="70"></button>
 <figcaption>字标：浅色模式用黑字。</figcaption>
 </figure>
 <figure>
@@ -165,31 +267,37 @@ main{padding:12px 0 28px}
 <figcaption>天禧浅色球体动态。浅色底上循环。</figcaption>
 </figure>
 </div>
-<div class="pic-grid">
+
+<h3 class="group">参考</h3>
+<div class="pic-grid crop">
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：白底发布片"><img src="images/delivery/style/gemini-video-neural-expressive-ask.jpg" alt="白底发布片：Neural Expressive，手机里是星标和圆角 Ask Gemini" width="1920" height="1080"></button>
-<figcaption>参考。视频截帧。Neural Expressive 介绍片。</figcaption>
+<figcaption><span class="tag">视频截帧</span>Neural Expressive 介绍片。</figcaption>
 </figure>
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：浅色结果页"><img src="images/delivery/style/gemini-video-spark-ui-result.jpg" alt="浅色结果页：请求之后出现清单和商品卡片" width="1920" height="1080"></button>
-<figcaption>参考。视频截帧。Gemini Spark 演示片。</figcaption>
+<figcaption><span class="tag">视频截帧</span>Gemini Spark 演示片。</figcaption>
 </figure>
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：白底圆角卡片"><img src="images/delivery/style/gemini-site-io2026-bento-hero.jpg" alt="白底圆角卡片，中间是星标和 Gemini 字标" width="1300" height="731"></button>
-<figcaption>参考。官网截图。博文主视觉，白底圆角卡片。</figcaption>
+<figcaption><span class="tag">官网截图</span>博文主视觉，白底圆角卡片。</figcaption>
 </figure>
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：未登录首页"><img src="images/delivery/style/24-gemini-homepage.png" alt="gemini.google.com 未登录首页，浅白底，居中白色 Ask Gemini 胶囊" width="2880" height="2200"></button>
-<figcaption>参考。官网截图。2026-12-03 未登录首页，居中白色胶囊。</figcaption>
+<figcaption><span class="tag">官网截图</span>2026-12-03 未登录首页，居中白色胶囊。</figcaption>
 </figure>
 </div>
 </section>
 
 <section id="script" hidden aria-labelledby="script-title">
-<h2 id="script-title">脚本建议修改</h2>
+<div class="hero">
+<p class="eyebrow"><img src="images/vi/orb-light.webp" alt="" width="20" height="20">12月3日晚交付 · 2 / 3</p>
+<h2 id="script-title">脚本建议<span class="kw">修改</span></h2>
+</div>
 
+<div class="script-list">
 <article class="script-item">
-<h3>1. 时长对不上</h3>
+<h3><span class="num">1</span>时长对不上</h3>
 <p>甲方脚本里，结构表、总览图、路径图和文字版有 3 章时间对不上，2 章画法不一样。建议以总览图和路径图的时间为准，改文字版。</p>
 <ul>
 <li><b>第 1 章（00:00—00:20）</b>：图上 4 镜是开场 3 秒、Harness 6 秒、跨端超级上下文 5 秒、One Memory 6 秒。文字版只写了 15 秒，少了「跨端超级上下文」，多了「一体融合」。按图重排 4 镜；「穿入 UI」的转场放在 One Memory 结尾。</li>
@@ -210,7 +318,7 @@ main{padding:12px 0 28px}
 </article>
 
 <article class="script-item">
-<h3>2. 先输入，后选任务模式</h3>
+<h3><span class="num">2</span>先输入，后选任务模式</h3>
 <p>05「输入体验增强」和 08「任务模式 · 灵活可控」是一块的：先输入，后选任务模式。</p>
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：05 和 08 是一块，先输入后选任务模式"><img src="images/delivery/script/part2-05-08-task-mode.png" alt="19 镜头总览标注：05 输入体验增强指向 08 任务模式，二者是一块，先输入后选任务模式" width="1580" height="1120"></button>
@@ -219,23 +327,34 @@ main{padding:12px 0 28px}
 </article>
 
 <article class="script-item">
-<h3>3. 生活、办公、创作、编程的顺序和时长</h3>
+<h3><span class="num">3</span>生活、办公、创作、编程的顺序和时长</h3>
 <p>顺序建议按范围从大到小：生活、办公、创作、编程。秒数建议从 8 秒改为 4 秒，不然太长，像 PPT。</p>
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：生活、办公、创作、编程的顺序和时长建议"><img src="images/delivery/script/part3-scene-order-duration.png" alt="19 镜头总览标注：生活、办公、创作、编程建议按范围从大到小排列，时长从 8 秒改为 4 秒" width="1474" height="1110"></button>
 <figcaption>顺序建议：生活、办公、创作、编程。时长建议从 8 秒改为 4 秒。</figcaption>
 </figure>
 </article>
+</div>
 </section>
 
 <section id="demo" hidden aria-labelledby="demo-title">
-<h2 id="demo-title">搜索框 Demo</h2>
-<p>天禧 Agent 单镜头搜索框小样。8 秒，1080p，60 帧，无声。2026-12-03。</p>
+<div class="hero">
+<p class="eyebrow"><img src="images/vi/orb-light.webp" alt="" width="20" height="20">12月3日晚交付 · 3 / 3</p>
+<h2 id="demo-title">搜索框 <span class="kw">Demo</span></h2>
+<p class="lede">天禧 Agent 单镜头搜索框小样。8 秒，1080p，60 帧，无声。2026-12-03。</p>
+</div>
+
+<div class="video-glow">
 <video class="demo-video" controls playsinline preload="metadata" width="1920" height="1080" src="media/天禧Agent_单镜头搜索框小样_20261203.mp4?v=20261203e"></video>
-<p><a href="media/天禧Agent_单镜头搜索框小样_20261203.mp4?v=20261203e" download="天禧Agent_单镜头搜索框小样_20261203.mp4">下载 天禧Agent_单镜头搜索框小样_20261203.mp4</a>（3.0 MB）</p>
+</div>
+<div class="dl-row">
+<a class="dl-btn" href="media/天禧Agent_单镜头搜索框小样_20261203.mp4?v=20261203e" download="天禧Agent_单镜头搜索框小样_20261203.mp4"><i aria-hidden="true">↓</i>下载 天禧Agent_单镜头搜索框小样_20261203.mp4 <small>3.0 MB</small></a>
+</div>
 
 <div class="demo-section" id="demo-overview">
-<h3>成片一览</h3>
+<h3 class="group" style="margin-top:64px">成片一览</h3>
+<div class="split">
+<div class="panel">
 <p>直接播放 v1.3，下面是 7 个关键时刻。</p>
 <dl class="demo-meta">
 <dt>版本</dt><dd>小样 v1.3（2026-12-03）</dd>
@@ -244,7 +363,8 @@ main{padding:12px 0 28px}
 <dt>内容</dt><dd>S05 输入框能力增强 + S06 多模型灵活切换</dd>
 <dt>屏幕文案</dt><dd>输入体验增强</dd>
 </dl>
-<div class="demo-frames demo-frames-4">
+</div>
+<div class="demo-frames" style="grid-template-columns:repeat(2,minmax(0,1fr))">
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：0.1 秒 官方浅色球体（运动状态）"><img src="images/delivery/demo/chengpian-02.jpg" alt="0.1 秒 · 官方浅色球体（运动状态）" width="760" height="428"></button>
 <figcaption>0.1 秒 · 官方浅色球体（运动状态）</figcaption>
@@ -261,6 +381,7 @@ main{padding:12px 0 28px}
 <button type="button" class="pic-open" aria-label="放大查看：3.45 秒 知识库面板，标签已吸附"><img src="images/delivery/demo/chengpian-05.jpg" alt="3.45 秒 · 知识库面板，标签已吸附" width="760" height="428"></button>
 <figcaption>3.45 秒 · 知识库面板，标签已吸附</figcaption>
 </figure>
+</div>
 </div>
 <div class="demo-frames demo-frames-3">
 <figure>
@@ -279,7 +400,7 @@ main{padding:12px 0 28px}
 </div>
 
 <div class="demo-section" id="demo-vi">
-<h3>本段用到的 VI 元素</h3>
+<h3 class="group" style="margin-top:64px">本段用到的 VI 元素</h3>
 <div class="demo-table-wrap">
 <table class="demo-table">
 <thead><tr><th>元素</th><th>怎么用</th><th>出现在</th></tr></thead>
@@ -292,7 +413,7 @@ main{padding:12px 0 28px}
 </table>
 </div>
 <div class="demo-swatches">辉光颜色：<span class="demo-chip" style="background:rgb(122,162,255)"></span>浅蓝 <span class="demo-chip" style="background:rgb(164,138,255)"></span>浅紫 <span class="demo-chip" style="background:rgb(243,152,200)"></span>粉 <span class="demo-chip" style="background:rgb(255,186,122)"></span>暖橙。对照 VI 取样：<span class="demo-chip" style="background:#A8B5F2"></span>#A8B5F2 <span class="demo-chip" style="background:#AD9BF3"></span>#AD9BF3 <span class="demo-chip" style="background:#EEA2D9"></span>#EEA2D9 <span class="demo-chip" style="background:#E7A686"></span>#E7A686</div>
-<div class="demo-vi-orbs">
+<div class="demo-vi-orbs" style="margin-top:16px;max-width:520px">
 <figure>
 <button type="button" class="pic-open" aria-label="放大查看：官方浅色球体 · 静态（对照用，本段没用）"><img src="images/delivery/demo/vi-01.jpg" alt="官方浅色球体 · 静态（对照用，本段没用）" width="420" height="422"></button>
 <figcaption>官方浅色球体 · 静态（对照用，本段没用）</figcaption>
@@ -306,6 +427,10 @@ main{padding:12px 0 28px}
 </section>
 
 </div>
+<footer class="foot">
+<span class="lockup" aria-label="天禧 AI"><img class="orb" src="images/vi/orb-light.webp" alt="" width="508" height="511"><img class="mark" src="images/vi/wordmark-light-black.svg" alt="天禧 AI" width="238" height="70"></span>
+<span>Agent 宣传片 · 12月3日晚交付</span>
+</footer>
 </main>
 <div id="pic-zoom" hidden>
 <button type="button" class="pic-zoom-close">关闭</button>
@@ -323,6 +448,9 @@ main{padding:12px 0 28px}
     document.querySelectorAll(".client-anchors a[href^='#']").forEach(function (link) {
       if (link.getAttribute("href") === "#" + id) link.setAttribute("aria-current", "true");
       else link.removeAttribute("aria-current");
+    });
+    document.querySelectorAll("video").forEach(function (v) {
+      if (!v.closest("#" + id)) v.pause();
     });
   }
   function fromHash() {
@@ -347,7 +475,7 @@ main{padding:12px 0 28px}
   function openZoom(img) {
     zoomImg.src = img.currentSrc || img.getAttribute("src");
     zoomImg.alt = img.alt || "";
-    zoomImg.style.background = img.closest(".on-dark") ? "#1d1e20" : "#fff";
+    zoomImg.style.background = img.closest(".on-dark") ? "#1b1c1f" : "#fff";
     zoom.hidden = false;
   }
   function closeZoom() {
