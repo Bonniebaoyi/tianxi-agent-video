@@ -22,9 +22,62 @@
 .delivery-table th:nth-child(2){
   width:7.5rem;
 }
-.delivery-table tr#d1204 td{
+.delivery-table tr.has-media td{
   border-bottom:0;
   padding-bottom:10px;
+}
+.delivery-tag.review{
+  background:var(--soft);
+  color:var(--ink-2);
+}
+.music-block{
+  margin:4px 0 32px;
+}
+.music-block h2{
+  margin-bottom:8px;
+}
+.music-zip{
+  margin:0 0 16px;
+}
+.mat-audio-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));
+  gap:12px;
+  margin-top:8px;
+}
+.mat-audio-card{
+  margin:0;
+  padding:14px 16px;
+  border:1px solid var(--line);
+  border-radius:var(--r-sm);
+  background:#fff;
+  box-shadow:var(--shadow-sm);
+}
+.mat-audio-card .mat-media-title{
+  font-size:14.5px;
+  margin:0 0 3px;
+  font-weight:600;
+}
+.mat-audio-card .mat-media-meta{
+  font-size:12.5px;
+  margin:0 0 10px;
+  color:var(--ink-2);
+}
+.mat-audio-card audio{
+  display:block;
+  width:100%;
+  height:38px;
+}
+.ref-day{
+  margin:22px 0 8px;
+  font-size:16px;
+}
+.ref-register{
+  margin:8px 0 0;
+  padding-left:1.2em;
+}
+.ref-register li{
+  margin:4px 0;
 }
 .delivery-table tr.delivery-media-row td{
   padding:6px 18px 20px;
@@ -130,37 +183,118 @@
 <div class="page-shell delivery-schedule">
 <nav class="page-toc" aria-label="本页目录">
 <p class="page-toc-title">目录</p>
-<a href="#d1203">12月3日晚</a>
-<a href="#d1204">12月4日晚</a>
+<a href="#music">配乐试听</a>
+<a href="#d1207">12月7日</a>
 <a href="#d1206">12月6日晚</a>
-<a href="#d1207">12月7日晚</a>
-<a href="#d1208">12月8日晚</a>
-<a href="#d1209">12月9日晚</a>
-<a href="#d1212">12月12日晚</a>
-<a href="#d1213">12月13日晚</a>
-<a href="#d1215">12月15日</a>
-<a href="#d1215e">12月15日晚</a>
+<a href="#d1206am">12月6日上午</a>
+<a href="#d1204">12月4日晚</a>
+<a href="#d1203">12月3日晚</a>
+<a href="#later">后续排期</a>
+<a class="sub" data-group="later" href="#d1208">12月8日晚</a>
+<a class="sub" data-group="later" href="#d1209">12月9日晚</a>
+<a class="sub" data-group="later" href="#d1212">12月12日晚</a>
+<a class="sub" data-group="later" href="#d1213">12月13日晚</a>
+<a class="sub" data-group="later" href="#d1215">12月15日</a>
+<a class="sub" data-group="later" href="#d1215e">12月15日晚</a>
 <a href="#client-refs">甲方参考</a>
+<a class="sub" data-group="client-refs" href="#ref-transcript-1207">12月7日逐字稿</a>
+<a class="sub" data-group="client-refs" href="#ref-keynote-1207">12月7日 Keynote</a>
+<a class="sub" data-group="client-refs" href="#ref-overseas-1206">12月6日谷歌与海外</a>
 <a class="sub" data-group="client-refs" href="#ref-wuzhe-roughcut">武哲粗剪参考片</a>
 <a class="sub" data-group="client-refs" href="#ref-deepseek-harness">DeepSeek Harness 创造模式</a>
+<a class="sub" data-group="client-refs" href="#ref-beat-map">分镜对得上的</a>
 <a href="#group-new-1204">12月4日晚群内新稿</a>
 </nav>
 <div class="page-main">
 <h1>当天交付</h1>
-<p class="lede">发布会 12月17日，成片 12月15日 交付。</p>
+<p class="lede">发布会 12月17日，成片 12月15日交付。下面按日期从新到旧。12月7日是客户评审和校准，当晚没有新成片。</p>
+
+<section class="music-block" id="music" aria-labelledby="music-title">
+<h2 id="music-title">配乐试听</h2>
+<p>客户 12月7日反馈：现在片子里的音乐略显平淡。每首都可以在这里听。六个文件也打成一个包。</p>
+<p class="music-zip"><a class="day-download" href="music/天禧AI片_配乐试听_20261207.zip" download="天禧AI片_配乐试听_20261207.zip">下载配乐试听包</a></p>
+<h3>12月4日三首 · 目前片子在用</h3>
+<p>毛竹祥 12月4日 21:28 的三首，偏平淡。现在片子里用的是这三首。</p>
+<div class="mat-audio-grid">
+<figure class="mat-audio-card">
+<figcaption class="mat-media-title">Final Impact</figcaption>
+<p class="mat-media-meta">12月4日 · 目前片子在用</p>
+<audio controls preload="metadata" src="music/Final%20Impact.mp3"></audio>
+</figure>
+<figure class="mat-audio-card">
+<figcaption class="mat-media-title">Final Hit</figcaption>
+<p class="mat-media-meta">12月4日 · 目前片子在用</p>
+<audio controls preload="metadata" src="music/Final%20Hit.mp3"></audio>
+</figure>
+<figure class="mat-audio-card">
+<figcaption class="mat-media-title">Glassy Final Hit</figcaption>
+<p class="mat-media-meta">12月4日 · 目前片子在用</p>
+<audio controls preload="metadata" src="music/Glassy%20Final%20Hit.mp3"></audio>
+</figure>
+</div>
+<h3>12月5日三首 · 活力版，尚未采用</h3>
+<p>毛竹祥 12月5日 19:25 起的三个活力版，待同步给客户。还没有用进片子。</p>
+<div class="mat-audio-grid">
+<figure class="mat-audio-card">
+<figcaption class="mat-media-title">Launchpad Groove</figcaption>
+<p class="mat-media-meta">12月5日 · 活力版 · 尚未采用</p>
+<audio controls preload="metadata" src="music/Launchpad%20Groove.mp3"></audio>
+</figure>
+<figure class="mat-audio-card">
+<figcaption class="mat-media-title">Strictly Pure Instrumental</figcaption>
+<p class="mat-media-meta">12月5日 · 活力版 · 尚未采用</p>
+<audio controls preload="metadata" src="music/Strictly%20Pure%20Instrumental.mp3"></audio>
+</figure>
+<figure class="mat-audio-card">
+<figcaption class="mat-media-title">活力版 3</figcaption>
+<p class="mat-media-meta">从视频「新3.mp4」抽出 · 约 2 分 00 秒 · 尚未采用</p>
+<audio controls preload="metadata" src="music/活力版3_来自新3视频抽轨.mp3"></audio>
+</figure>
+</div>
+</section>
+
 <div class="delivery-table-wrap">
 <table class="delivery-table">
 <thead>
 <tr><th>时间</th><th>类型</th><th>节点</th></tr>
 </thead>
 <tbody>
-<!-- 某日有交付包时，在该行加上「下载本日交付」，指向 downloads/天禧-YYYY-MM-DD交付.zip。没有包就不要放按钮。 -->
-<tr id="d1203">
-<td class="when">12月3日晚（有可能比较晚，实际第二天早上看片，下同）</td>
-<td class="kind"><span class="delivery-tag video">视频</span></td>
-<td><a href="2026-12-03.html">风格定义、脚本建议修改、搜索框 Demo</a><br><a class="day-download" href="downloads/天禧-2026-12-03交付.zip" download="天禧-2026-12-03交付.zip">下载本日交付</a></td>
+<tr id="d1207">
+<td class="when">12月7日</td>
+<td class="kind"><span class="delivery-tag review">评审</span></td>
+<td>客户评审和校准。当晚没有新成片。界面要按 Figma「全局 AI 的设计稿 4.7」改，见 <a href="feedback.html#review-1207-ui-wrong">片子里的界面用错了</a>。</td>
 </tr>
-<tr id="d1204">
+<tr id="d1206" class="has-media">
+<td class="when">12月6日晚</td>
+<td class="kind"><span class="delivery-tag video">视频</span></td>
+<td>实际交付稿 11：天禧AI片_全片demo_稿11_v1.13_带配乐_1080p.mp4。118.5 秒，1080p，带配乐。周峻杰交给客户，12月7日评审看的是这一版。与过程版1206.mp4 是同一文件。</td>
+</tr>
+<tr class="delivery-media-row">
+<td colspan="3">
+<div class="delivery-videos">
+<figure class="delivery-video-card">
+<figcaption class="delivery-video-title">稿 11 · 全片 demo v1.13 · 118.5 秒 · 1080p · 带配乐</figcaption>
+<video class="delivery-video-player" controls playsinline preload="metadata" width="1920" height="1080" src="media/天禧AI片_全片demo_稿11_v1.13_带配乐_1080p.mp4"></video>
+</figure>
+</div>
+</td>
+</tr>
+<tr id="d1206am" class="has-media">
+<td class="when">12月6日上午</td>
+<td class="kind"><span class="delivery-tag video">视频</span></td>
+<td>上午客户会上用过稿 10：天禧AI片_全片demo_稿10_v1.0_带配乐_1080p.mp4。也是 118.5 秒，1080p，带配乐。这是会上那一版，不是当晚交付。</td>
+</tr>
+<tr class="delivery-media-row">
+<td colspan="3">
+<div class="delivery-videos">
+<figure class="delivery-video-card">
+<figcaption class="delivery-video-title">稿 10 · 上午会上版本 · 118.5 秒 · 1080p · 带配乐</figcaption>
+<video class="delivery-video-player" controls playsinline preload="metadata" width="1920" height="1080" src="media/天禧AI片_全片demo_稿10_v1.0_带配乐_1080p.mp4"></video>
+</figure>
+</div>
+</td>
+</tr>
+<tr id="d1204" class="has-media">
 <td class="when">12月4日晚</td>
 <td class="kind"><span class="delivery-tag video">视频</span></td>
 <td>全片小样 Demo（AI制作版）；这两天沟通确定具体分镜</td>
@@ -179,16 +313,24 @@
 </div>
 </td>
 </tr>
-<tr id="d1206">
-<td class="when">12月6日晚</td>
-<td class="kind"><span class="delivery-tag lib">组件库</span></td>
-<td>以小样 demo 为基础用 ds（DeepSeek）跑的效果</td>
-</tr>
-<tr id="d1207">
-<td class="when">12月7日晚</td>
+<tr id="d1203">
+<td class="when">12月3日晚（有可能比较晚，实际第二天早上看片，下同）</td>
 <td class="kind"><span class="delivery-tag video">视频</span></td>
-<td>根据 Demo 反馈和分镜优化核心镜头</td>
+<td><a href="2026-12-03.html">风格定义、脚本建议修改、搜索框 Demo</a><br><a class="day-download" href="downloads/天禧-2026-12-03交付.zip" download="天禧-2026-12-03交付.zip">下载本日交付</a></td>
 </tr>
+</tbody>
+</table>
+</div>
+
+<section class="section" id="later" aria-labelledby="later-title">
+<h2 id="later-title">后续排期</h2>
+<p>下面是还没到的节点，不是已经交付。</p>
+<div class="delivery-table-wrap">
+<table class="delivery-table">
+<thead>
+<tr><th>时间</th><th>类型</th><th>节点</th></tr>
+</thead>
+<tbody>
 <tr id="d1208">
 <td class="when">12月8日晚</td>
 <td class="kind"><span class="delivery-tag video">视频</span></td>
@@ -222,10 +364,32 @@
 </tbody>
 </table>
 </div>
+</section>
 
 <section class="section client-refs" id="client-refs" aria-labelledby="client-refs-title">
 <h2 id="client-refs-title">甲方参考</h2>
-<p class="lede">以下两支为甲方提供或点名的参考片，单列在排期表之后便于对照回看，不属于 12月4日晚交付小样。</p>
+<p class="lede">最新的在前。能打开的放在站内；太大的包只登记。</p>
+
+<h3 class="ref-day" id="ref-transcript-1207">2026-12-07 · 寒促逐字稿</h3>
+<p>武哲 12月7日发的《寒促天禧AI部分逐字稿》。书面产品名是天禧 AI 4.7。用来校准标题和功能描述。</p>
+<p><a href="client-refs/寒促天禧AI部分逐字稿.pdf">打开阅读</a> · <a href="client-refs/寒促天禧AI部分逐字稿.pdf" download="寒促天禧AI部分逐字稿.pdf">下载 PDF</a></p>
+
+<h3 class="ref-day" id="ref-keynote-1207">2026-12-07 · Keynote 画面指导</h3>
+<p>黎宝谊 12月7日 15:46 发的画面指导。文件名保持原样。页面上的产品名写天禧 AI 4.7。</p>
+<p><a href="client-refs/天禧AI4.7_寒促发布会_Keynote大画面指导.pdf">打开阅读</a> · <a href="client-refs/天禧AI4.7_寒促发布会_Keynote大画面指导.pdf" download="天禧AI4.7_寒促发布会_Keynote大画面指导.pdf">下载 PDF</a></p>
+
+<h3 class="ref-day" id="ref-overseas-1206">2026-12-06 · 谷歌与海外参考</h3>
+<p>黄忠忠 12月6日收集的大包只登记，不上传。站内没有从这些包里抽出的可播精选。</p>
+<ul class="ref-register">
+<li>谷歌官方AI宣传片_天禧相关精选</li>
+<li>新天禧参考片-包括海外和谷歌新收集</li>
+<li>G619、G616、G549、G541、G484、G482</li>
+<li>AgentUI_海外三星参考片合集</li>
+<li>Gemini发布片_高级感拆解（最新版）</li>
+</ul>
+
+<h3 class="ref-day">更早的可播参考</h3>
+<p>下面两支不是 12月4日晚的交付小样。</p>
 <div class="delivery-videos">
 <figure class="delivery-video-card" id="ref-wuzhe-roughcut">
 <figcaption class="delivery-video-title">武哲粗剪参考片（2026-12-04 晚会上发出）</figcaption>
@@ -249,6 +413,14 @@
 </div>
 </figure>
 </div>
+
+<h3 class="ref-day" id="ref-beat-map">分镜对得上的</h3>
+<p>只列已经对上的。对不上的不写进去。</p>
+<ul class="ref-register">
+<li>输入体验 S05–S06：站内 <a href="reports/S05-06_输入体验增强_参考与规范汇报_v1.2.html">输入体验增强参考与规范汇报 v1.2</a> 写明输入框边框光借谷歌搜索片 V010_C01。原片在内部资料库，大包不上站。</li>
+<li>叙事：DeepSeek Harness 创造模式。武哲说过叙事达到了。上面可以播放，拆解用 v1.2。</li>
+<li>章节大字转场：12月6日会上说场景切换可参考群里已发的 Mini 高级感拆解。这部原片没有单独上站。</li>
+</ul>
 </section>
 
 <section class="section" id="group-new-1204" aria-labelledby="group-new-1204-title">
@@ -267,7 +439,7 @@
 </main>
 <footer class="site-footer">
 <span class="lockup" aria-label="天禧 AI"><img class="orb" src="images/vi/orb-light.webp" alt="" width="508" height="511"><img class="mark" src="images/vi/wordmark-light-black.svg" alt="天禧 AI" width="238" height="70"></span>
-<p>最近更新：2026-12-04（亚洲/上海，UTC+8）</p>
+<p>最近更新：2026-12-07（亚洲/上海，UTC+8）</p>
 </footer>
 <script src="js/site.js" defer></script>
 </body>
