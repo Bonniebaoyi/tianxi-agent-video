@@ -598,8 +598,8 @@ h3 {
 
 .entry-grid a {
   display: block;
-  min-height: 124px;
-  padding: 20px 22px;
+  min-height: 112px;
+  padding: 18px 20px;
   border-radius: var(--r);
   text-decoration: none;
   color: inherit;
@@ -626,6 +626,42 @@ h3 {
   color: var(--ink-2);
   font-size: 14px;
   line-height: 1.65;
+}
+
+.entry-groups > h2 {
+  margin-bottom: 18px;
+}
+
+.entry-group {
+  scroll-margin-top: calc(var(--header-h) + 18px);
+}
+
+.entry-group + .entry-group {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.entry-group-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.entry-group-head h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.entry-count {
+  color: var(--ink-3);
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .narrow { width: min(760px, 100%); margin: 0 auto; }
