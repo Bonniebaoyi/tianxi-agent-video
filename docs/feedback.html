@@ -23,6 +23,18 @@
 .change-quote{margin:8px 0 0}
 .change-ui{margin-bottom:16px}
 </style>
+<style>
+.fb-list{margin:8px 0 0;padding:0;list-style:none;counter-reset:fb}
+.fb-list li{counter-increment:fb;display:flex;gap:10px;align-items:baseline;padding:12px 0;border-bottom:1px solid #eceaf3;font-size:15px;line-height:1.55}
+.fb-list li::before{flex:0 0 1.6em}
+.fb-text{flex:1;min-width:0}
+.fb-list li::before{content:counter(fb) ".";font-weight:700}
+.fb-tag{display:inline-block;font-size:14px;font-weight:700;white-space:nowrap;color:#3d3480}
+.fb-tag::before{content:"【"}
+.fb-tag::after{content:"】"}
+.fb-old{margin-top:28px}
+.fb-old>summary{cursor:pointer;font-weight:650}
+</style>
 </head>
 <body>
 <a class="skip" href="#content">跳到正文</a>
@@ -49,6 +61,23 @@
 <div class="page-main">
 <p class="eyebrow">客户意见</p>
 <h1>客户意见</h1>
+<section class="section change-list" id="change-list" aria-labelledby="change-list-title">
+<h2 id="change-list-title">客户要改</h2>
+<p class="change-note">最新在前。12月14日，客户说<strong>先这样</strong>。</p>
+<ol class="fb-list">
+<li><span class="fb-tag">样式</span><span class="fb-text">章节大标题改成<strong>文字压在数字上</strong>。01 到 04 的数字位置不要动。</span></li>
+<li><span class="fb-tag">节奏</span><span class="fb-text">过渡页 <strong>1.5 秒</strong>，全片压到 <strong>1 分 30 秒内</strong>。不要太快。</span></li>
+<li><span class="fb-tag">字体</span><span class="fb-text">标题按 <strong>PDF 排版</strong>。去掉小灰字。</span></li>
+<li><span class="fb-tag">配乐</span><span class="fb-text">客户选定 <strong>Launchpad Groove</strong>。</span></li>
+<li><span class="fb-tag">界面</span><span class="fb-text">用天禧<strong>最新 UI</strong>，浅色，前后一致。</span></li>
+<li><span class="fb-tag">文案</span><span class="fb-text">名称统一 <strong>天禧 AI 4.7</strong>。片尾 slogan 是<strong>我的专属超能搭档</strong>。</span></li>
+<li><span class="fb-tag">画面</span><span class="fb-text">整体<strong>简洁清晰</strong>。设计部分去掉，太花。</span></li>
+<li><span class="fb-tag">场景</span><span class="fb-text">删减场景细节。创作去掉详情页，学习去掉「换种方式说」。</span></li>
+<li><span class="fb-tag">导出</span><span class="fb-text">下午要上大屏，导出 <strong>4K</strong>。</span></li>
+</ol>
+</section>
+<details class="fb-old">
+<summary>以往的详细记录</summary>
 <section class="section change-list" id="change-list" aria-labelledby="change-list-title">
 <h2 id="change-list-title">客户要改</h2>
 <p class="change-note">先看这份。对照的是稿 11。12月7日是客户评审，这些项还没有改成新片子交出去。状态只有未改、部分改、已改。</p>
@@ -992,10 +1021,11 @@
 </div>
 
 
+</details>
 </main>
 <footer class="site-footer">
 <span class="lockup" aria-label="天禧 AI"><img class="orb" src="images/vi/orb-light.webp" alt="" width="508" height="511"><img class="mark" src="images/vi/wordmark-light-black.svg" alt="天禧 AI" width="238" height="70"></span>
-<p>最近更新：2026-12-07（亚洲/上海，UTC+8）</p>
+<p>最近更新：2026-12-14（亚洲/上海，UTC+8）</p>
 </footer>
 <script src="js/site.js" defer></script>
 </body>
