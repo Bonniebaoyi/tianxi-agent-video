@@ -9,6 +9,17 @@
 <title>天禧 Agent 宣传片</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/site.css?v=20261214-v12">
+<style>
+.delivery-videos{display:grid;grid-template-columns:minmax(0,640px);gap:18px}
+.delivery-video-card{margin:0;padding:14px;border-radius:var(--r-sm);background:var(--card);box-shadow:var(--shadow-sm),inset 0 0 0 1px var(--line)}
+.delivery-video-title{margin:0 0 10px;font-size:14px;font-weight:500}
+.delivery-video-player{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;background:#f4f4f8}
+.delivery-video-notes{margin:10px 0 0;font-size:13.5px;color:var(--ink-2)}
+.mat-audio-card{margin:12px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-sm);background:#fff;max-width:420px}
+.mat-audio-card .mat-media-title{font-size:14.5px;margin:0 0 3px;font-weight:600}
+.mat-audio-card .mat-media-meta{font-size:12.5px;margin:0 0 10px;color:var(--ink-2)}
+.mat-audio-card audio{display:block;width:100%;height:38px}
+</style>
 </head>
 <body>
 <a class="skip" href="#content">跳到正文</a>
@@ -23,36 +34,19 @@
 <div class="page-shell home-toc">
 <nav class="page-toc" aria-label="本页目录">
 <p class="page-toc-title">目录</p>
-<a href="#path">镜头路径</a>
-<a class="sub" data-group="path" href="#ch-01">01 内核 + 一体</a>
-<a class="sub" data-group="path" href="#ch-02">02 设计 + 功能</a>
-<a class="sub" data-group="path" href="#ch-03">03 生态 + 多端场景</a>
-<a class="sub" data-group="path" href="#ch-04">04 核心卖点集</a>
-<a class="sub" data-group="path" href="#bridge">镜头衔接逻辑</a>
+<a href="#latest">最新交付</a>
+<a href="#music">选定配乐</a>
 <a href="#entries">入口</a>
-<a class="sub" data-group="entries" href="#group-delivery">交付与客户意见</a>
-<a class="sub" data-group="entries" href="#group-shots">分镜</a>
-<a class="sub" data-group="entries" href="#group-refs">参考</a>
-<a class="sub" data-group="entries" href="#group-materials">物料与 VI</a>
 </nav>
 <div class="page-main">
 <section class="hero">
 <div>
 <p class="eyebrow">联想天禧 · Agent 能力宣传片</p>
 <h1>联想天禧<br><span class="kw">Agent 宣传片</span></h1>
-<p class="lede">这是刚立项的天禧 Agent 能力宣传片。</p>
-<p>正片按「操作 → 响应 → 结果 → 延展」做成 2 分钟四段。客户意见是：叙事达到了，视觉还不太够，略显简单。</p>
+<p class="lede">最新交付是 12月14日的 1213-05，4K 版。客户：先这样。</p>
 <div class="hero-actions">
-<a class="btn primary" href="#path">查看镜头路径</a>
-<a class="btn" href="delivery.html">当天交付</a>
+<a class="btn primary" href="delivery.html">当天交付</a>
 <a class="btn" href="feedback.html">客户意见</a>
-<a class="btn" href="shots/分镜表_V2.0_v1.3.html">分镜-峻杰</a>
-<a class="btn" href="shots/全片分镜_三个问题版_v1.2.html">分镜-宝谊</a>
-<a class="btn" href="figma.html">Figma 对照</a>
-<a class="btn" href="benchmark.html">对标参考</a>
-<a class="btn" href="trends/index.html">趋势库</a>
-<a class="btn" href="materials.html">物料</a>
-<a class="btn" href="vi.html">VI</a>
 </div>
 </div>
 <aside class="poster" aria-hidden="true">
@@ -60,147 +54,42 @@
 <img class="poster-orb" src="images/vi/orb-light.webp" alt="" width="508" height="511">
 <p class="poster-kicker">天禧 AI 4.7</p>
 <p class="poster-title">Agent 宣传片</p>
-<p class="poster-sub">操作 → 响应 → 结果 → 延展</p>
+<p class="poster-sub">最新：12月14日 4K 版</p>
 </div>
 <div>
-<p class="poster-foot">全片 2 分钟 · 四段</p>
-<p class="poster-foot dim">正片尚未交付</p>
+<p class="poster-foot">1 分 30 秒</p>
+<p class="poster-foot dim">配乐：Launchpad Groove</p>
 </div>
 </aside>
 </section>
 
-
-<section class="section" id="path" aria-labelledby="path-title">
-<h2 id="path-title">镜头路径</h2>
-<figure class="shot-path">
-<picture>
-<source srcset="images/tianxi-ai-4.7-shot-path.webp" type="image/webp">
-<img src="images/tianxi-ai-4.7-shot-path.jpg" width="1280" height="720" alt="《天禧 AI 4.7》镜头衔接与演进路径图：四章分别是内核+一体、设计+功能、生态+多端场景、核心卖点集，全片 2 分钟。">
-</picture>
+<section class="section" id="latest" aria-labelledby="latest-title">
+<h2 id="latest-title">最新交付</h2>
+<p>12月14日下午，1213-05，4K 版。网页播放的是压缩预览。</p>
+<div class="delivery-videos">
+<figure class="delivery-video-card">
+<figcaption class="delivery-video-title">1213-05 · 4K 版 · 1 分 30 秒</figcaption>
+<video class="delivery-video-player" controls playsinline preload="metadata" width="1920" height="1080" src="media/天禧全片_1213-05_带配乐_4K源_1080p压缩.mp4"></video>
+<p class="delivery-video-notes">上一版的 4K 导出。客户：先这样。</p>
 </figure>
-<p class="shot-cap">图为群里发出的镜头路径。下面按图中章节和时间点整理，不另编镜头。</p>
-<p class="hero-actions" style="margin:12px 0 18px"><a class="btn primary" href="shots/分镜表_V2.0_v1.3.html">分镜-峻杰</a><a class="btn" href="shots/全片分镜_三个问题版_v1.2.html">分镜-宝谊</a></p>
-<ol class="ep-index">
-<li><a href="#ch-01"><span class="no">第 01 段</span><span>内核 + 一体</span><span class="dur">0:00–0:20</span></a></li>
-<li><a href="#ch-02"><span class="no">第 02 段</span><span>设计 + 功能</span><span class="dur">0:20–1:00</span></a></li>
-<li><a href="#ch-03"><span class="no">第 03 段</span><span>生态 + 多端场景</span><span class="dur">1:00–1:45</span></a></li>
-<li><a href="#ch-04"><span class="no">第 04 段</span><span>核心卖点集</span><span class="dur">1:45–2:00</span></a></li>
-</ol>
-
-<div class="section" id="ch-01">
-<h3>01 内核 + 一体　0:00–0:20（20 秒）</h3>
-<p>建立能力底座：多 Agent、跨端上下文、One Memory。</p>
-<ul class="beats">
-<li><span class="t">0:00–0:03</span><span>产品开场（旋引入）</span></li>
-<li><span class="t">0:03–0:09</span><span>Tianxi Harness 2.0，多 Agent 协同</span></li>
-<li><span class="t">0:09–0:14</span><span>跨端超级上下文：会话、任务、资料跨端接续</span></li>
-<li><span class="t">0:14–0:20</span><span>One Memory：统一记忆、持续积累</span></li>
-</ul>
 </div>
-
-<div class="ch" id="ch-02">
-<h3>02 设计 + 功能　0:20–1:00（40 秒）</h3>
-<p>产品体验升级：输入增强、智能应答、任务、全局伴随、设计焕新。</p>
-<ul class="beats">
-<li><span class="t">0:20–0:24</span><span>输入体验增强：添加技能、连接器、知识库</span></li>
-<li><span class="t">0:24–0:28</span><span>多模型切换：AUTO 与多模型选择</span></li>
-<li><span class="t">0:28–0:30</span><span>智能应答：结果可视化（GenUI）</span></li>
-<li><span class="t">0:30–0:32</span><span>任务处理（COT）：计划拆解、步骤推进</span></li>
-<li><span class="t">0:32–0:36</span><span>多元产物：专属预览与编辑</span></li>
-<li><span class="t">0:36–0:41</span><span>任务模式增强：项目锁定、权限配置</span></li>
-<li><span class="t">0:41–0:45</span><span>全局伴随（PC）：AI 栏、对话、悬浮球统一入口</span></li>
-<li><span class="t">0:45–0:55</span><span>全局伴随（Phone）：侧边伴随、屏幕理解、持续交互</span></li>
-<li><span class="t">0:55–1:00</span><span>设计体验焕新：新首页、视觉细节、三端快切</span></li>
-</ul>
-</div>
-
-<div class="ch" id="ch-03">
-<h3>03 生态 + 多端场景　1:00–1:45（45 秒）</h3>
-<p>开放生态与场景应用：连接器、技能、灵感模板；办公、创作、编程、生活；一体多端。</p>
-<ul class="beats">
-<li><span class="t">1:00–1:05</span><span>生态能力亮相：连接器、技能、灵感模板</span></li>
-<li><span class="t">1:05–1:13</span><span>办公场景：PPT、报表、研究报告、会议纪要</span></li>
-<li><span class="t">1:13–1:21</span><span>创作场景：宣传视频、营销海报、图像设计、播客</span></li>
-<li><span class="t">1:21–1:29</span><span>编程场景：网站开发、应用原型、数据工具、自动化</span></li>
-<li><span class="t">1:29–1:37</span><span>生活场景：旅行规划、聚餐安排、拍照指导、生活服务</span></li>
-<li><span class="t">1:37–1:45</span><span>一体多端与持续在线：PC、Pad、Phone、AI 主机，7×24h</span></li>
-</ul>
-</div>
-
-<div class="ch" id="ch-04">
-<h3>04 核心卖点集　1:45–2:00（15 秒）</h3>
-<p>九大核心卖点集中呈现，产品全景定格。</p>
-<ul class="beats">
-<li><span class="t">1:45–1:47</span><span>产品能力收拢：多端画面缩小归位</span></li>
-<li><span class="t">1:47–1:50</span><span>三大核心能力突出：Harness 2.0、跨端上下文、One Memory</span></li>
-<li><span class="t">1:50–1:54</span><span>九大卖点完整落版：其余六大能力依次归位</span></li>
-<li><span class="t">1:54–2:00</span><span>品牌收尾：产品定格、标语强化</span></li>
-</ul>
-</div>
-
-<h3 id="bridge">镜头衔接逻辑（关键转场）</h3>
-<ul class="plain-list">
-<li>内核能力（01）：抽象能力 → 真实输入框</li>
-<li>产品体验（02）：输入 → 应答 → 任务 → 伴随 → 设计</li>
-<li>能力释放（03）：三端界面 → 生态矩阵 → 四大场景 → 多端持续</li>
-<li>核心收束（04）：多端画面 → Bento 卖点区 → 品牌定格</li>
-</ul>
 </section>
 
+<section class="section music-block" id="music" aria-labelledby="music-title">
+<h2 id="music-title">选定配乐</h2>
+<p>客户最后选的是 <strong>Launchpad Groove</strong>。12月9日，客户说用第一个，并点名 launchpad。</p>
+<figure class="mat-audio-card">
+<figcaption class="mat-media-title">Launchpad Groove</figcaption>
+<p class="mat-media-meta">客户选定</p>
+<audio controls preload="metadata" src="music/Launchpad%20Groove.mp3"></audio>
+</figure>
+</section>
 
-<section class="section entry-groups" id="entries" aria-labelledby="entries-title">
+<section class="section" id="entries" aria-labelledby="entries-title">
 <h2 id="entries-title">入口</h2>
-
-<div class="entry-group" id="group-delivery">
-<div class="entry-group-head">
-<h3>交付与客户意见</h3>
-<span class="entry-count">2 项</span>
-</div>
 <div class="entry-grid">
-<a href="delivery.html"><strong>当天交付</strong><span>12 月 6 日晚稿 11 可播放；12 月 7 日是客户评审和校准，当晚没有新成片。</span></a>
-<a href="feedback.html"><strong>客户意见</strong><span>最上面是客户要改清单。最新评审在前，会议记录在清单下面。</span></a>
-</div>
-</div>
-
-<div class="entry-group" id="group-shots">
-<div class="entry-group-head">
-<h3>分镜</h3>
-<span class="entry-count">5 项</span>
-</div>
-<div class="entry-grid">
-<a href="shots/分镜表_V2.0_v1.3.html"><strong>分镜-峻杰</strong><span>120 秒，4 章 24 个镜头（正式分镜）。</span></a>
-<a href="shots/全片分镜_三个问题版_v1.2.html"><strong>分镜-宝谊</strong><span>三个问题版 v1.2，107 秒，21 个镜头。</span></a>
-<a href="shots/全片分镜与Figma界面对照表_v1.0.html"><strong>全片分镜与 Figma 界面对照表</strong><span>全片逐镜对应 Figma 节点，点图直达对应画板；另有 8 秒小样对照表。</span></a>
-<a href="shots/小样分镜与Figma界面对照表_v1.0.html"><strong>小样分镜与 Figma 界面对照表</strong><span>S05–S06 输入体验 8 秒小样逐镜与 Figma 界面对照，12-04 修复图后版。</span></a>
-<a href="figma.html"><strong>Figma 对照</strong><span>S01–S23 和 Figma 画板。标了可参考或暂无对应。</span></a>
-</div>
-</div>
-
-<div class="entry-group" id="group-refs">
-<div class="entry-group-head">
-<h3>参考</h3>
-<span class="entry-count">4 项</span>
-</div>
-<div class="entry-grid">
-<a href="benchmark.html"><strong>对标参考</strong><span>查看参考视频封面卡片。</span></a>
-<a href="trends/index.html"><strong>追波设计趋势库</strong><span>近一年 14 个界面趋势、9 个动效趋势，以及 39 条可点播动效。</span></a>
-<a href="reports/DeepSeekHarness参考片_叙事逻辑拆解_v1.2_单文件.html"><strong>DeepSeek 参考片叙事拆解（v1.2 最新）</strong><span>DeepSeek Harness 参考片最新逐段拆解，以及对天禧 AI 片的启发。</span></a>
-<a href="reports/S05-06_输入体验增强_参考与规范汇报_v1.2.html"><strong>S05–06 参考与规范汇报 v1.2</strong><span>输入体验增强小样的参考依据、VI 规则与对齐检查。</span></a>
-</div>
-</div>
-
-<div class="entry-group" id="group-materials">
-<div class="entry-group-head">
-<h3>物料与 VI</h3>
-<span class="entry-count">5 项</span>
-</div>
-<div class="entry-grid">
-<a href="materials.html"><strong>物料</strong><span>设计稿、客户操作 Demo、硬件素材精选包、群里公开资料、群文件清单和站内页面。</span></a>
-<a href="materials.html#gm-latest-demo"><strong>搜索框小样（最新 v3.2）</strong><span>S05–06 输入体验增强小样 v3.2（19.9 秒，1080p 60fps），并保留 v2.2 与 12 月 3 日晚 Demo。</span></a>
-<a href="materials.html#client-demos"><strong>客户操作 Demo</strong><span>4.7 灵感 &amp; COT、4.7 首页框架可交互操作演示。</span></a>
-<a href="materials.html#hardware-20261205"><strong>硬件素材精选包</strong><span>Yoga N1X、小新14 2027、小新平板、moto razr x、AI主机P7、AI主机MINI、小新27一体机网页预览与 P7 发布会短片。</span></a>
-<a href="vi.html"><strong>VI</strong><span>浅色、深色标志和球体。色值是取样，不是正式色板。</span></a>
-</div>
+<a href="delivery.html"><strong>当天交付</strong><span>各版成片，以及客户要求改了什么。</span></a>
+<a href="feedback.html"><strong>客户意见</strong><span>客户要改的内容。</span></a>
 </div>
 </section>
 </div>
