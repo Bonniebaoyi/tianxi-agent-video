@@ -1481,10 +1481,10 @@ a.ref-card.ref-link {
 
 .feedback-shots {
   display: grid;
-  gap: 16px;
+  gap: 12px;
   margin-top: 14px;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 360px));
-  justify-content: start;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  justify-content: stretch;
 }
 
 .feedback-shot {
