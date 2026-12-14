@@ -163,6 +163,7 @@ h2,h3{line-height:inherit;scroll-margin-top:0}
 .ch,.panel{scroll-margin-top:calc(var(--header-h, 60px) + 16px)}
 #lb{z-index:40}
 </style>
+<style>.fold-note{margin:12px 0 18px}.fold-note summary{cursor:pointer;font-weight:600}</style>
 </head>
 <body>
 <a class="skip" href="#content">跳到正文</a>
@@ -182,7 +183,8 @@ h2,h3{line-height:inherit;scroll-margin-top:0}
     <span>画面占比 <b>真实 UI 80% · 设备 CG 15% · 品牌抽象 5%</b></span>
   </div>
 
-  <div class="panel" style="border-color:#c9c6f5">
+  <details class="fold-note"><summary>说明</summary>
+<div class="panel" style="border-color:#c9c6f5">
     <h2>每镜的参考视频片段（点了就在页面里播）</h2>
     <p class="src" style="margin:0 0 8px">每个镜头卡最下面一栏「参考视频片段」：从参考选片器里挑的具体片段，标到秒，附三帧预览（入点 / 中间 / 出点）和挑的人写的「借什么」。第一段（紫框）最重要。<br>
     <b>点缩略图或「▶ 播放」就在原位置展开播放，只循环这一段</b>，不用跳走：同事参考的片段已经切好，随页面带着；离线版里 YouTube 的片段播的是缩略帧快放（每秒一张，YouTube 不允许在本地文件里嵌入）。「原片 ↗」打开完整原片（要联网）。</p>
@@ -219,6 +221,8 @@ h2,h3{line-height:inherit;scroll-margin-top:0}
     </div>
     <p class="src" style="margin:10px 0 0">每个镜头卡下面：黄底框写这一镜具体改了什么，绿底框表示这一镜没改动；左下是甲方原图，右下是我在 Pinterest 找的参考（点图放大，「动态」表示原图是动图或视频）。</p>
   </div>
+
+  </details>
 
   <div class="panel">
     <h2>甲方文档里的整体结构图</h2>
