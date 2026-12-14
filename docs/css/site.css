@@ -1407,6 +1407,11 @@ table.bench a { text-underline-offset: 0.16em; }
   overflow: hidden;
 }
 
+a.ref-card.ref-link {
+  color: inherit;
+  text-decoration: none;
+}
+
 .ref-meta {
   margin: 4px 12px 12px;
   color: var(--ink-3);
