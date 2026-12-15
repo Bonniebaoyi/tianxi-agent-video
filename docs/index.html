@@ -14,6 +14,8 @@
 .delivery-video-card{margin:0;padding:14px;border-radius:var(--r-sm);background:var(--card);box-shadow:var(--shadow-sm),inset 0 0 0 1px var(--line)}
 .delivery-video-title{margin:0 0 10px;font-size:14px;font-weight:500}
 .delivery-video-player{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;background:#f4f4f8}
+.delivery-video-player.ultrawide{aspect-ratio:4/1}
+.delivery-videos{grid-template-columns:minmax(0,1fr)!important}
 .delivery-video-notes{margin:10px 0 0;font-size:13.5px;color:var(--ink-2)}
 .mat-audio-card{margin:12px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-sm);background:#fff;max-width:420px}
 .mat-audio-card .mat-media-title{font-size:14.5px;margin:0 0 3px;font-weight:600}
@@ -27,7 +29,7 @@
 <header class="site-header">
 <div class="site-header-in">
 <a class="brand" href="index.html"><span class="lockup" aria-label="天禧 AI"><img class="orb" src="images/vi/orb-light.webp" alt="" width="508" height="511"><img class="mark" src="images/vi/wordmark-light-black.svg" alt="天禧 AI" width="238" height="70"></span><span class="brand-text"><b>Agent 宣传片</b></span></a>
-<nav class="nav" aria-label="站点"><a href="index.html" aria-current="page">首页</a><a href="delivery.html">当天交付</a><a href="feedback.html">客户意见</a><a href="figma.html">Figma 对照</a><a href="benchmark.html">对标</a><a href="trends/index.html">趋势库</a><a href="materials.html">物料</a><a href="other.html">其他</a></nav>
+<nav class="nav" aria-label="站点"><a href="index.html" aria-current="page">首页</a><a href="delivery.html">当天交付</a><a href="feedback.html">客户意见</a><a href="client.html">甲方资料</a><a href="benchmark.html">对标</a><a href="trends/index.html">趋势库</a><a href="other.html">其他</a></nav>
 </div>
 </header>
 <main id="content">
@@ -45,7 +47,7 @@
 <div>
 <p class="eyebrow">联想天禧 · Agent 能力宣传片</p>
 <h1>联想天禧<br><span class="kw">Agent 宣传片</span></h1>
-<p class="lede">最新交付是 12月14日的 1213-05，4K 版。客户：先这样。</p>
+<p class="lede">最新交付是 12月15日凌晨的 1214-13，LED 整屏浅色全尺寸。客户已收到。</p>
 <div class="hero-actions">
 <a class="btn primary" href="delivery.html">当天交付</a>
 <a class="btn" href="feedback.html">客户意见</a>
@@ -56,7 +58,7 @@
 <img class="poster-orb" src="images/vi/orb-light.webp" alt="" width="508" height="511">
 <p class="poster-kicker">天禧 AI 4.7</p>
 <p class="poster-title">Agent 宣传片</p>
-<p class="poster-sub">最新：12月14日 4K 版</p>
+<p class="poster-sub">最新：12月15日 LED 定稿</p>
 </div>
 <div>
 <p class="poster-foot">1 分 30 秒</p>
@@ -67,12 +69,12 @@
 
 <section class="section" id="latest" aria-labelledby="latest-title">
 <h2 id="latest-title">最新交付</h2>
-<p>12月14日下午，1213-05，4K 版。网页播放的是压缩预览。</p>
+<p>12月15日 01:44 交给客户的定稿：1214-13，LED 整屏浅色全尺寸 7392×1848。03:37 客户：ok 收到。网页播放的是压缩预览，保持超宽比例。</p>
 <div class="delivery-videos">
 <figure class="delivery-video-card">
-<figcaption class="delivery-video-title">1213-05 · 4K 版 · 1 分 30 秒</figcaption>
-<video class="delivery-video-player" controls playsinline preload="metadata" width="1920" height="1080" src="media/天禧全片_1213-05_带配乐_4K源_1080p压缩.mp4"></video>
-<p class="delivery-video-notes">上一版的 4K 导出。客户：先这样。</p>
+<figcaption class="delivery-video-title">1214-13 · LED 整屏浅色 · 全尺寸 · 1 分 30 秒</figcaption>
+<video class="delivery-video-player ultrawide" controls playsinline preload="metadata" width="3696" height="924" src="media/天禧全片_1214-13_LED整屏浅色_全尺寸_7392x1848压缩.mp4"></video>
+<p class="delivery-video-notes">定稿文件。内部另有 16:9 4K，未发客户群，这里不替换。</p>
 </figure>
 </div>
 </section>
@@ -101,6 +103,7 @@
 <div class="entry-grid">
 <a href="delivery.html"><strong>当天交付</strong><span>各版成片，以及客户要求改了什么。</span></a>
 <a href="feedback.html"><strong>客户意见</strong><span>客户要改的内容。</span></a>
+<a href="client.html"><strong>甲方资料</strong><span>甲方给的物料，以及 Figma / VI 对照。</span></a>
 </div>
 </section>
 </div>
@@ -109,7 +112,7 @@
 </main>
 <footer class="site-footer">
 <span class="lockup" aria-label="天禧 AI"><img class="orb" src="images/vi/orb-light.webp" alt="" width="508" height="511"><img class="mark" src="images/vi/wordmark-light-black.svg" alt="天禧 AI" width="238" height="70"></span>
-<p>最近更新：2026-12-14（亚洲/上海，UTC+8）</p>
+<p>最近更新：2026-12-15（亚洲/上海，UTC+8）</p>
 </footer>
 <script src="js/site.js" defer></script>
 </body>
